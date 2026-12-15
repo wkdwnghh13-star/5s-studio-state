@@ -2144,7 +2144,8 @@ function renderRunner(){
     } else if(i.kind === 'on'){
       meta.textContent = '확인 ' + runnerAgo(i.age) + ' · ' + runnerKST(i.t) + ' KST';
     } else if(i.kind === 'off' && i.last == null){
-      meta.textContent = '꺼져 있음 · ' + (i.age == null ? '—' : runnerAgo(i.age) + '에 확인');
+      meta.textContent = '꺼져 있음 · ' + (i.age == null ? '—'
+        : (i.age < 90000 ? '방금 확인' : runnerAgo(i.age) + '에 확인'));
     } else {
       meta.textContent = (i.age == null) ? '—'
         : ('마지막 신호 ' + runnerAgo(i.age) + ' · ' + runnerKST(i.t) + ' KST');
