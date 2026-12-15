@@ -1,0 +1,8 @@
+{
+  "last_seen": null,
+  "online": false,
+  "checked_at": "2026-12-15T09:05:00Z",
+  "runner": "5s-pc",
+  "source": "seed",
+  "note": "러너 신호 대기 — 러너 PC가 켜지면 10분마다 자동 갱신"
+}
