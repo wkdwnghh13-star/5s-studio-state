@@ -1,0 +1,58 @@
+{
+ "at": "2026-12-12T14:52:17+09:00",
+ "topic": "2004년 인도양 지진 해일",
+ "title": "2004년 인도양 지진 해일",
+ "job_id": "261212-143508-nag9",
+ "status": "done",
+ "mode": "full",
+ "channel": "accident",
+ "channel_name": null,
+ "duration": 41.73,
+ "elapsed_seconds": 1019.6,
+ "audio": {
+  "lufs": -14.1,
+  "true_peak": -3.0
+ },
+ "files": {
+  "final.mp4": {
+   "size": 11983210
+  },
+  "sheet.jpg": {
+   "size": 462506
+  },
+  "cover.jpg": {
+   "size": 11269
+  }
+ },
+ "artifact": "5s-render-261212-143508-nag9",
+ "run_url": "https://github.com/wkdwnghh13-star/5s-studio-cloud/actions/runs/48935000177",
+ "preview": "https://gofile.io/d/6dRmDd0h",
+ "preview_files": {
+  "final.mp4": "https://gofile.io/d/6dRmDd0h",
+  "sheet.jpg": "https://gofile.io/d/XZDIgnIZ",
+  "cover.jpg": "https://gofile.io/d/ETbQ7A8B"
+ },
+ "error": null,
+ "story_source": "gemini",
+ "hook": "사망자는 14개국에서 22만 명을 넘었습니다.",
+ "next_title": null,
+ "fact": null,
+ "description": "2004년 인도양 지진 해일의 기록과 피해 현황을 전합니다.\n#지진해일 #인도양 #역사사건 #그날의사고\n\n[이미지 출처 · 실제 자료]\n- 2007 Sumatra earthquake map.png, United States Geological Survey, Wikimedia Commons, Public domain (https://commons.wikimedia.org/wiki/File:2007_Sumatra_earthquake_map.png)\n- Reconstruction amid the ruins in banda Aceh after the 2004 Indian Ocean Tsunami. Indonesia, Department of Foreign Affairs and Trade, Wikimedia Commons, CC BY 2.0 (https://commons.wikimedia.org/wiki/File:Reconstruction_amid_the_ruins_in_banda_Aceh_after_the_2004_Indian_Ocean_Tsunami._Indonesia_2005._Photo-_AusAID_(10716869603).jpg)\n- Kristen Bauer hosts a reception to reflect on life in Aceh after the 2004 Indian Ocean ear, USAID Indonesia, Wikimedia Commons, Public domain (https://commons.wikimedia.org/wiki/File:Kristen_Bauer_hosts_a_reception_to_reflect_on_life_in_Aceh_after_the_2004_Indian_Ocean_earthquake_and_tsunami_disaster;_December_2014_(3).jpg)\n- Bodies in Banda Aceh after 2004 tsunami DD-SD-06-07373.JPEG, Michael L. Bak, Wikimedia Commons, Public domain (https://commons.wikimedia.org/wiki/File:Bodies_in_Banda_Aceh_after_2004_tsunami_DD-SD-06-07373.JPEG)\n- File:Kristen Bauer hosts a reception to reflect on life in Aceh after the 2004 Indian Ocean earthquake and tsunami disaster; December 2014 (1).jpg, commons (https://commons.wikimedia.org/wiki/File:Kristen_Bauer_hosts_a_reception_to_reflect_on_life_in_Aceh_after_the_2004_Indian_Ocean_earthquake_and_tsunami_disaster;_December_2014_(1).jpg)",
+ "tags": [
+  "인도양지진해일",
+  "2004년",
+  "수마트라",
+  "해일",
+  "역사기록"
+ ],
+ "comment": "경보 체계가 없었던 그날, 바다는 모든 것을 삼켰습니다.",
+ "news_cards": 0,
+ "news_cards_kind": {
+  "news": 0,
+  "community": 0
+ },
+ "direct_match_pct": 50,
+ "direct_match_cuts": 4,
+ "total_cuts": 8,
+ "direct_match_label": "직결 50% (4/8컷)"
+}

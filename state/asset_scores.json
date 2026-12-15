@@ -1,0 +1,639 @@
+{
+ "updated_at": "2026-12-12T10:40:14+09:00",
+ "channels": {
+  "accident": {
+   "1937년 힌덴부르크 비행선 화재": {
+    "a": 13,
+    "real": 13,
+    "grade": "S",
+    "entities": [
+     "Hindenburg disaster 1937",
+     "LZ 129 Hindenburg airship",
+     "Hindenburg Lakehurst mooring",
+     "Hindenburg wreckage 1937"
+    ]
+   },
+   "1986년 체르노빌 원자력 발전소 4호기 폭발": {
+    "a": 10,
+    "real": 10,
+    "grade": "S",
+    "entities": [
+     "Chernobyl disaster 1986",
+     "Chernobyl Nuclear Power Plant reactor 4",
+     "Pripyat evacuation 1986",
+     "Chernobyl sarcophagus"
+    ]
+   },
+   "1970년 아폴로 13호 산소탱크 폭발": {
+    "a": 6,
+    "real": 6,
+    "grade": "A",
+    "entities": [
+     "Apollo 13 mission control 1970",
+     "Apollo 13 spacecraft damage",
+     "Apollo 13 crew Lovell",
+     "Apollo 13 splashdown 1970"
+    ]
+   },
+   "1912년 타이타닉호 침몰": {
+    "a": 7,
+    "real": 7,
+    "grade": "S",
+    "entities": [
+     "Titanic sinking 1912",
+     "RMS Titanic ship",
+     "Titanic iceberg newspaper 1912",
+     "Titanic wreck 1985"
+    ]
+   },
+   "1986년 챌린저호 폭발": {
+    "a": 2,
+    "real": 6,
+    "grade": "B",
+    "entities": [
+     "Space Shuttle Challenger disaster 1986",
+     "Challenger launch 1986",
+     "Challenger crew McAuliffe",
+     "Challenger Rogers Commission"
+    ]
+   },
+   "2010년 칠레 산호세 광산 33인 매몰": {
+    "a": 0,
+    "real": 0,
+    "grade": "B",
+    "entities": [
+     "Copiapó mining accident 2010",
+     "San José mine Chile rescue",
+     "Chile miners Fénix capsule",
+     "Copiapó 33 miners"
+    ]
+   },
+   "1988년 파이퍼 알파 해상유전 화재": {
+    "a": 1,
+    "real": 1,
+    "grade": "B",
+    "entities": [
+     "Piper Alpha disaster 1988",
+     "Piper Alpha oil platform North Sea",
+     "Piper Alpha fire rescue",
+     "Piper Alpha Cullen inquiry"
+    ]
+   },
+   "1940년 타코마 내로우즈 다리 붕괴": {
+    "a": 13,
+    "real": 13,
+    "grade": "S",
+    "entities": [
+     "Tacoma Narrows Bridge collapse 1940",
+     "Galloping Gertie Tacoma",
+     "Tacoma Narrows Bridge 1940",
+     "Tacoma Narrows Bridge opening day"
+    ]
+   },
+   "1955년 르망 24시간 레이스 참사": {
+    "a": 9,
+    "real": 10,
+    "grade": "S",
+    "entities": [
+     "1955 Le Mans disaster",
+     "Le Mans 1955 crash Mercedes",
+     "Pierre Levegh 1955",
+     "Le Mans circuit 1955 crowd"
+    ]
+   },
+   "1944년 클리블랜드 액화가스 폭발": {
+    "a": 5,
+    "real": 5,
+    "grade": "A",
+    "entities": [
+     "Cleveland East Ohio Gas explosion 1944",
+     "Cleveland gas explosion 1944",
+     "East Ohio Gas Company tank",
+     "Cleveland 1944 disaster"
+    ]
+   },
+   "1947년 텍사스시티 항구 폭발": {
+    "a": 7,
+    "real": 7,
+    "grade": "S",
+    "entities": [
+     "Texas City disaster 1947",
+     "SS Grandcamp explosion",
+     "Texas City harbor 1947",
+     "Texas City disaster aftermath"
+    ]
+   },
+   "1919년 보스턴 당밀 홍수": {
+    "a": 9,
+    "real": 9,
+    "grade": "S",
+    "entities": [
+     "Great Molasses Flood 1919",
+     "Boston molasses tank 1919",
+     "Molasses flood North End Boston",
+     "Boston 1919 disaster"
+    ]
+   },
+   "1986년 카메룬 니오스 호 이산화탄소 분출": {
+    "a": 6,
+    "real": 6,
+    "grade": "A",
+    "entities": [
+     "Lake Nyos disaster 1986",
+     "Lake Nyos Cameroon limnic eruption",
+     "Lake Nyos victims village",
+     "Lake Nyos degassing"
+    ]
+   },
+   "1977년 테네리페 공항 참사": {
+    "a": 3,
+    "real": 3,
+    "grade": "B",
+    "entities": [
+     "Tenerife airport disaster 1977",
+     "Los Rodeos airport 1977",
+     "KLM 4805 Pan Am 1736",
+     "Tenerife runway collision"
+    ]
+   },
+   "1985년 일본항공 123편 추락": {
+    "a": 5,
+    "real": 5,
+    "grade": "A",
+    "entities": [
+     "Japan Airlines Flight 123 1985",
+     "JAL 123 crash Mount Takamagahara",
+     "JAL 123 wreckage",
+     "Japan Airlines 123 rescue 1985"
+    ]
+   },
+   "1983년 김리 글라이더 불시착": {
+    "a": 10,
+    "real": 10,
+    "grade": "S",
+    "entities": [
+     "Gimli Glider 1983",
+     "Air Canada Flight 143",
+     "Gimli Manitoba airstrip 1983",
+     "Boeing 767 Gimli glider"
+    ]
+   },
+   "1990년 영국항공 5390편 조종실 창문 이탈": {
+    "a": 0,
+    "real": 0,
+    "grade": "B",
+    "entities": [
+     "British Airways Flight 5390 1990",
+     "BA 5390 cockpit window",
+     "Tim Lancaster captain 1990",
+     "BAC One-Eleven 5390"
+    ]
+   },
+   "1981년 하얏트 리젠시 호텔 보도 붕괴": {
+    "a": 3,
+    "real": 3,
+    "grade": "B",
+    "entities": [
+     "Hyatt Regency walkway collapse 1981",
+     "Kansas City Hyatt 1981",
+     "Hyatt Regency lobby collapse",
+     "Hyatt walkway collapse aftermath"
+    ]
+   },
+   "1988년 알로하 항공 243편 동체 파열": {
+    "a": 6,
+    "real": 6,
+    "grade": "A",
+    "entities": [
+     "Aloha Airlines Flight 243 1988",
+     "Aloha 243 fuselage damage",
+     "Aloha Airlines Boeing 737 1988",
+     "Aloha Flight 243 landing"
+    ]
+   },
+   "1966년 애버판 학교 덮친 광산 폐석": {
+    "a": 12,
+    "real": 12,
+    "grade": "S",
+    "entities": [
+     "Aberfan disaster 1966",
+     "Aberfan Pantglas school",
+     "Aberfan coal tip collapse",
+     "Aberfan memorial"
+    ]
+   },
+   "1995년 삼풍백화점 붕괴": {
+    "a": 7,
+    "real": 8,
+    "grade": "S",
+    "entities": [
+     "Sampoong Department Store collapse 1995",
+     "Sampoong Department Store Seoul",
+     "Seoul Sampoong 1995 rescue",
+     "Sampoong collapse aftermath"
+    ]
+   },
+   "1994년 성수대교 붕괴": {
+    "a": 3,
+    "real": 3,
+    "grade": "B",
+    "entities": [
+     "Seongsu Bridge collapse 1994",
+     "Seongsu Bridge Seoul",
+     "Seoul bridge collapse 1994",
+     "Seongsu Bridge rescue"
+    ]
+   }
+  },
+  "crime": {
+   "1963 존 F. 케네디 암살 사건": {
+    "a": 14,
+    "real": 17,
+    "grade": "S",
+    "entities": [
+     "John F. Kennedy motorcade Dallas 1963",
+     "Texas School Book Depository",
+     "Lee Harvey Oswald 1963",
+     "Dealey Plaza 1963"
+    ]
+   },
+   "1920 월스트리트 폭탄 테러": {
+    "a": 9,
+    "real": 9,
+    "grade": "S",
+    "entities": [
+     "Wall Street bombing 1920",
+     "Wall Street damage 1920",
+     "JP Morgan building 1920",
+     "New York 1920 photograph"
+    ]
+   },
+   "1964 미시시피 자유여름 살인 사건": {
+    "a": 8,
+    "real": 8,
+    "grade": "S",
+    "entities": [
+     "Mississippi Burning murders 1964",
+     "Chaney Goodman Schwerner",
+     "Neshoba County Mississippi",
+     "Freedom Summer 1964"
+    ]
+   },
+   "1993 세계무역센터 폭탄 테러": {
+    "a": 9,
+    "real": 10,
+    "grade": "S",
+    "entities": [
+     "1993 World Trade Center bombing",
+     "World Trade Center garage 1993",
+     "Ramzi Yousef",
+     "World Trade Center 1990s"
+    ]
+   },
+   "2004 마드리드 열차 폭탄 테러": {
+    "a": 18,
+    "real": 18,
+    "grade": "S",
+    "entities": [
+     "2004 Madrid train bombings",
+     "Atocha station 2004",
+     "Madrid train bombings memorial",
+     "Madrid 2004 demonstration"
+    ]
+   },
+   "1978 존스타운 집단 사망 사건": {
+    "a": 16,
+    "real": 16,
+    "grade": "S",
+    "entities": [
+     "Jonestown 1978",
+     "Peoples Temple Guyana",
+     "Leo Ryan",
+     "Jonestown memorial"
+    ]
+   },
+   "1962 알카트라즈 탈옥 사건": {
+    "a": 3,
+    "real": 3,
+    "grade": "B",
+    "entities": [
+     "prison cell bars",
+     "island sea fog",
+     "boat night water"
+    ]
+   },
+   "1990 가드너 박물관 도난 사건": {
+    "a": 5,
+    "real": 6,
+    "grade": "A",
+    "entities": [
+     "museum hall empty",
+     "gallery painting wall",
+     "security door night"
+    ]
+   },
+   "1932 린드버그 유괴 사건": {
+    "a": 4,
+    "real": 4,
+    "grade": "B",
+    "entities": [
+     "window ladder night",
+     "nursery room dark",
+     "newspaper archive"
+    ]
+   },
+   "1978 루프트한자 현금 강탈 사건": {
+    "a": 2,
+    "real": 2,
+    "grade": "B",
+    "entities": [
+     "cargo terminal night",
+     "van loading street",
+     "airport hangar dark"
+    ]
+   },
+   "잭 더 리퍼": {
+    "a": 2,
+    "real": 3,
+    "grade": "B",
+    "entities": [
+     "foggy street lamp",
+     "cobblestone alley night",
+     "old newspaper archive"
+    ]
+   },
+   "조디악 킬러": {
+    "a": 3,
+    "real": 6,
+    "grade": "B",
+    "entities": [
+     "cipher paper closeup",
+     "police file desk",
+     "car night road"
+    ]
+   },
+   "1963 그레이트 트레인 강도 사건": {
+    "a": 11,
+    "real": 11,
+    "grade": "S",
+    "entities": [
+     "railway tracks night",
+     "mail train car",
+     "farmhouse countryside"
+    ]
+   },
+   "1947 블랙 달리아 사건": {
+    "a": 9,
+    "real": 12,
+    "grade": "S",
+    "entities": [
+     "vacant lot dusk",
+     "hollywood street night",
+     "police file desk"
+    ]
+   },
+   "1892 리지 보든 사건": {
+    "a": 10,
+    "real": 10,
+    "grade": "S",
+    "entities": [
+     "old house stairs",
+     "victorian bedroom dark",
+     "newspaper archive"
+    ]
+   },
+   "1982 시카고 타이레놀 사건": {
+    "a": 6,
+    "real": 7,
+    "grade": "A",
+    "entities": [
+     "pharmacy shelf night",
+     "pill bottle closeup",
+     "supermarket aisle"
+    ]
+   },
+   "2003 안트베르펜 다이아몬드 강도": {
+    "a": 1,
+    "real": 1,
+    "grade": "B",
+    "entities": [
+     "vault door steel",
+     "diamond closeup light",
+     "underground tunnel dark"
+    ]
+   },
+   "2019 드레스덴 그린 볼트 도난 사건": {
+    "a": 6,
+    "real": 6,
+    "grade": "A",
+    "entities": [
+     "museum glass case",
+     "royal jewels closeup",
+     "palace hall night"
+    ]
+   },
+   "1994 뭉크의 절규 도난 사건": {
+    "a": 0,
+    "real": 0,
+    "grade": "B",
+    "entities": [
+     "gallery wall empty",
+     "painting frame closeup",
+     "ladder window night"
+    ]
+   },
+   "1997 신창원 탈옥 사건": {
+    "a": 6,
+    "real": 6,
+    "grade": "A",
+    "entities": [
+     "prison wall night",
+     "train station night",
+     "rice sack hands"
+    ]
+   }
+  },
+  "knowledge": {
+   "심장이 멈춘 20분, 남아 있던 기억": {
+    "a": 0,
+    "real": 0,
+    "grade": "B",
+    "entities": [
+     "hospital emergency corridor",
+     "surgeon hands operating",
+     "heart monitor hospital"
+    ]
+   },
+   "거짓말하는 사람이 먼저 하는 행동": {
+    "a": 2,
+    "real": 2,
+    "grade": "B",
+    "entities": [
+     "interview office two people",
+     "nervous hands table",
+     "police interrogation room"
+    ]
+   },
+   "복권 1등이 3년 뒤 파산한 기록": {
+    "a": 4,
+    "real": 6,
+    "grade": "B",
+    "entities": [
+     "lottery ticket closeup",
+     "court papers desk",
+     "empty mansion rooms"
+    ]
+   },
+   "금붕어 기억은 3초가 아니다": {
+    "a": 6,
+    "real": 6,
+    "grade": "A",
+    "entities": [
+     "goldfish bowl closeup",
+     "aquarium tank fish",
+     "pond fish water"
+    ]
+   },
+   "눈을 감아도 손끝이 색을 알아본다": {
+    "a": 0,
+    "real": 0,
+    "grade": "B",
+    "entities": [
+     "hands touching texture",
+     "blind person walking hands",
+     "paint color closeup"
+    ]
+   },
+   "기억은 꺼낼 때마다 조금씩 바뀐다": {
+    "a": 0,
+    "real": 0,
+    "grade": "B",
+    "entities": [
+     "old photo album hands",
+     "attic boxes memory",
+     "person thinking window"
+    ]
+   },
+   "은행원이 12년 동안 훔친 돈의 행방": {
+    "a": 6,
+    "real": 12,
+    "grade": "A",
+    "entities": [
+     "bank vault door",
+     "accounting ledger desk",
+     "bank building city"
+    ]
+   },
+   "뇌의 10퍼센트만 쓴다는 말의 출처": {
+    "a": 6,
+    "real": 6,
+    "grade": "A",
+    "entities": [
+     "brain model anatomy",
+     "mri scan screen",
+     "old book library"
+    ]
+   },
+   "뇌는 사라진 손의 통증을 계속 만든다": {
+    "a": 0,
+    "real": 0,
+    "grade": "B",
+    "entities": [
+     "brain scan medical",
+     "hospital neurology ward",
+     "prosthetic hand clinic"
+    ]
+   },
+   "군중 속에서 판단이 사라지는 심리": {
+    "a": 0,
+    "real": 0,
+    "grade": "B",
+    "entities": [
+     "crowd street aerial",
+     "concert crowd hands",
+     "crowd walking city"
+    ]
+   },
+   "죽은 뒤에 도착한 편지 열두 통": {
+    "a": 1,
+    "real": 1,
+    "grade": "B",
+    "entities": [
+     "old letters envelope",
+     "mailbox snow morning",
+     "attic paper boxes"
+    ]
+   },
+   "빨간색에 뛰어드는 동물은 없다": {
+    "a": 9,
+    "real": 9,
+    "grade": "S",
+    "entities": [
+     "bullring spain",
+     "red cape closeup",
+     "cow field grass"
+    ]
+   },
+   "사람의 침에는 통증을 지우는 성분이 있다": {
+    "a": 10,
+    "real": 12,
+    "grade": "S",
+    "entities": [
+     "laboratory pipette sample",
+     "medical research lab",
+     "test tube rack"
+    ]
+   },
+   "웃음은 기쁨보다 위협을 먼저 배웠다": {
+    "a": 0,
+    "real": 0,
+    "grade": "B",
+    "entities": [
+     "people laughing closeup",
+     "theater audience dark",
+     "primate face closeup"
+    ]
+   },
+   "지도에 없던 섬을 100년간 믿은 사람들": {
+    "a": 3,
+    "real": 3,
+    "grade": "B",
+    "entities": [
+     "old nautical map",
+     "island cliff ocean",
+     "library map archive"
+    ]
+   },
+   "중세 사람들은 지구가 평평하다 믿지 않았다": {
+    "a": 8,
+    "real": 8,
+    "grade": "S",
+    "entities": [
+     "medieval manuscript page",
+     "antique globe library",
+     "starry sky night"
+    ]
+   },
+   "귀는 소리를 뼈로도 듣는다": {
+    "a": 0,
+    "real": 0,
+    "grade": "B",
+    "entities": [
+     "ear closeup hearing",
+     "audiology clinic test",
+     "sound wave speaker"
+    ]
+   },
+   "공포를 즐기는 사람의 뇌는 따로 반응한다": {
+    "a": 8,
+    "real": 8,
+    "grade": "S",
+    "entities": [
+     "roller coaster ride",
+     "horror theater screen",
+     "brain mri scan"
+    ]
+   }
+  }
+ }
+}

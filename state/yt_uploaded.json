@@ -1,0 +1,823 @@
+{
+ "updated_at": "2026-12-05T06:56:58+00:00",
+ "source": "yt-dlp 채널 탭(/shorts + /videos) + 영상별 메타데이터(업로드 시각·공개 상태)",
+ "channels": {
+  "just5s": {
+   "channel_id": "UCNwVqTbGT8a63zwOHwJAswg",
+   "name": "Just 5 Seconds",
+   "count": 1,
+   "last_upload_at": "2026-12-04T17:01:29+09:00",
+   "videos": [
+    {
+     "video_id": "xAhkRLAtJgs",
+     "title": "No Oxygen for 5 Seconds",
+     "published_at": "2026-12-04T17:01:29+09:00",
+     "privacyStatus": "public",
+     "url": "https://youtube.com/shorts/xAhkRLAtJgs",
+     "views": 998,
+     "duration": null,
+     "published_source": "rss",
+     "keywords": [
+      "oxygen"
+     ]
+    }
+   ],
+   "feed_published": 1,
+   "last_upload_title": "No Oxygen for 5 Seconds",
+   "published_known": 1
+  },
+  "knowledge": {
+   "channel_id": "UCnUe2-KZCBal9DCr4fc6xIQ",
+   "name": "1분 잡지식",
+   "count": 22,
+   "last_upload_at": "2026-12-05T15:17:34+09:00",
+   "videos": [
+    {
+     "video_id": "KgBQbogMCaA",
+     "title": "구름 위에서 먹는 기내식이 맛없는 이유 #shorts",
+     "published_at": "2026-12-05T15:17:34+09:00",
+     "privacyStatus": "public",
+     "url": "https://youtube.com/shorts/KgBQbogMCaA",
+     "views": 45,
+     "duration": null,
+     "published_source": "rss",
+     "keywords": [
+      "위에서",
+      "기내식"
+     ]
+    },
+    {
+     "video_id": "zTWxpIwSwwo",
+     "title": "39달러 드레스가 34달러보다 더 팔렸습니다 | 9로 끝나는 가격의 비밀",
+     "published_at": "2026-12-05T07:00:29+09:00",
+     "privacyStatus": "public",
+     "url": "https://youtube.com/shorts/zTWxpIwSwwo",
+     "views": 1200,
+     "duration": null,
+     "published_source": "rss",
+     "keywords": [
+      "39달러",
+      "드레스",
+      "34달러보다"
+     ]
+    },
+    {
+     "video_id": "wSVxtITvKbw",
+     "title": "미국 저작권청에 첫 등록된 영화는, 재채기 2초였습니다 | 1894 | 1분 잡지식 #shorts",
+     "published_at": "2026-12-04T17:00:17+09:00",
+     "privacyStatus": "public",
+     "url": "https://youtube.com/shorts/wSVxtITvKbw",
+     "views": 1200,
+     "duration": null,
+     "published_source": "rss",
+     "keywords": [
+      "저작권청",
+      "등록된",
+      "재채기",
+      "2초였습니다",
+      "1894"
+     ]
+    },
+    {
+     "video_id": "W50eeqJRpKs",
+     "title": "지진 4일 전, 사라질 도시를 찍은 영화가 남았습니다 | 1906 샌프란시스코 | 1분 잡지식 #shorts",
+     "published_at": "2026-12-04T06:50:09+09:00",
+     "privacyStatus": "public",
+     "url": "https://youtube.com/shorts/W50eeqJRpKs",
+     "views": 1300,
+     "duration": null,
+     "published_source": "rss",
+     "keywords": [
+      "사라질",
+      "1906",
+      "샌프란시스코"
+     ]
+    },
+    {
+     "video_id": "JWd9kR3Ib4Y",
+     "title": "새벽 두 시에 보낸 문자가 아침에 창피한 이유 | 1분 잡지식 #shorts",
+     "published_at": "2026-12-03T17:00:04+09:00",
+     "privacyStatus": "public",
+     "url": "https://youtube.com/shorts/JWd9kR3Ib4Y",
+     "views": 1100,
+     "duration": null,
+     "published_source": "rss",
+     "keywords": [
+      "창피한"
+     ]
+    },
+    {
+     "video_id": "vk1-d7yW5us",
+     "title": "사진 찍으면 그 그림은 기억에서 지워집니다 | 미술관 실험 | 1분 잡지식 #shorts",
+     "published_at": "2026-12-03T07:15:06+09:00",
+     "privacyStatus": "public",
+     "url": "https://youtube.com/shorts/vk1-d7yW5us",
+     "views": 389,
+     "duration": null,
+     "published_source": "rss",
+     "keywords": [
+      "찍으면",
+      "지워집니다",
+      "미술관"
+     ]
+    },
+    {
+     "video_id": "uocw5HKEPfs",
+     "title": "2000년 된 판테온이 아직 서 있는 이유, 로마 콘크리트의 비밀 | 1분 잡지식 #shorts",
+     "published_at": "2026-12-02T17:00:31+09:00",
+     "privacyStatus": "public",
+     "url": "https://youtube.com/shorts/uocw5HKEPfs",
+     "views": 1300,
+     "duration": null,
+     "published_source": "rss",
+     "keywords": [
+      "2000년",
+      "판테온",
+      "콘크리트"
+     ]
+    },
+    {
+     "video_id": "MvaSio6liuM",
+     "title": "사하라에서 하마 뼈가 쏟아졌습니다, 6000년 전 초록 초원의 흔적 | 1분 잡지식 #shorts",
+     "published_at": "2026-12-02T07:00:21+09:00",
+     "privacyStatus": "public",
+     "url": "https://youtube.com/shorts/MvaSio6liuM",
+     "views": 1200,
+     "duration": null,
+     "published_source": "rss",
+     "keywords": [
+      "사하라",
+      "쏟아졌",
+      "6000년"
+     ]
+    },
+    {
+     "video_id": "0n3hpuvlCvI",
+     "title": "달이 매년 3.8cm 멀어진다? 하루가 길어지는 진짜 이유 | 1분 잡지식",
+     "published_at": "2026-12-01T17:00:04+09:00",
+     "privacyStatus": "public",
+     "url": "https://youtube.com/shorts/0n3hpuvlCvI",
+     "views": 1100,
+     "duration": null,
+     "published_source": "rss",
+     "keywords": [
+      "8cm",
+      "멀어진다",
+      "길어지"
+     ]
+    },
+    {
+     "video_id": "KJrGo4gJGgs",
+     "title": "바닷물 1리터에 바이러스 100억 개, 바다의 진짜 주인 | 1분 잡지식 #shorts",
+     "published_at": "2026-12-01T07:00:39+09:00",
+     "privacyStatus": "public",
+     "url": "https://youtube.com/shorts/KJrGo4gJGgs",
+     "views": 1200,
+     "duration": null,
+     "published_source": "rss",
+     "keywords": [
+      "바닷물",
+      "1리터에",
+      "바이러스",
+      "100억"
+     ]
+    },
+    {
+     "video_id": "MoTfdnl1LPc",
+     "title": "2만 개 컨테이너, 왜 안 뒤집힐까 | 배 밑에 숨은 비밀 | 1분 잡지식 #shorts",
+     "published_at": "2026-11-30T17:00:09+09:00",
+     "privacyStatus": "public",
+     "url": "https://youtube.com/shorts/MoTfdnl1LPc",
+     "views": 1100,
+     "duration": null,
+     "published_source": "rss",
+     "keywords": [
+      "컨테이너",
+      "뒤집힐까"
+     ]
+    },
+    {
+     "video_id": "F-X9KX9cCqs",
+     "title": "바다보다 낮은 땅 26%, 네덜란드는 어떻게 버텼나 | 1분 잡지식 #shorts",
+     "published_at": "2026-11-30T07:00:24+09:00",
+     "privacyStatus": "public",
+     "url": "https://youtube.com/shorts/F-X9KX9cCqs",
+     "views": 1100,
+     "duration": null,
+     "published_source": "rss",
+     "keywords": [
+      "네덜란드",
+      "버텼나"
+     ]
+    },
+    {
+     "video_id": "i6vtUU37_Ng",
+     "title": "18시간 안 내림, 싱가포르→뉴욕 15,349km 직항 | 1분 잡지식 #shorts",
+     "published_at": "2026-11-29T20:35:32+09:00",
+     "privacyStatus": "public",
+     "url": "https://youtube.com/shorts/i6vtUU37_Ng",
+     "views": 1700,
+     "duration": null,
+     "published_source": "rss",
+     "keywords": [
+      "18시간",
+      "싱가포르",
+      "349km"
+     ]
+    },
+    {
+     "video_id": "T-4ArJ6cVk4",
+     "title": "계단 딱 5개, 세계에서 가장 짧은 에스컬레이터 83.4cm | 1분 잡지식 #shorts",
+     "published_at": "2026-11-29T07:00:37+09:00",
+     "privacyStatus": "public",
+     "url": "https://youtube.com/shorts/T-4ArJ6cVk4",
+     "views": 16,
+     "duration": null,
+     "published_source": "rss",
+     "keywords": [
+      "에스컬레이터",
+      "4cm"
+     ]
+    },
+    {
+     "video_id": "jS6ZwqKYmV0",
+     "title": "이륙하자마자 착륙합니다? 2.7km, 활주로보다 짧은 비행 | 1분 잡지식 #shorts",
+     "published_at": "2026-11-28T17:00:13+09:00",
+     "privacyStatus": "public",
+     "url": "https://youtube.com/shorts/jS6ZwqKYmV0",
+     "views": 1300,
+     "duration": null,
+     "published_source": "rss",
+     "keywords": [
+      "이륙하자마자",
+      "착륙합니다",
+      "7km"
+     ]
+    },
+    {
+     "video_id": "QBuRCyR1uC8",
+     "title": "손가락만 한 새우가 4,700도를 만든다? 태양 표면에 맞먹는 순간 | 1분 잡지식 #shorts",
+     "published_at": "2026-11-28T07:00:24+09:00",
+     "privacyStatus": "public",
+     "url": "https://youtube.com/shorts/QBuRCyR1uC8",
+     "views": 9,
+     "duration": null,
+     "published_source": "shorts-page",
+     "keywords": [
+      "손가락",
+      "700도를",
+      "만든다"
+     ]
+    },
+    {
+     "video_id": "PSIjaj2EtUI",
+     "title": "우주에서 울면 눈물이 안 흐른다? 물방울이 눈에 붙는 이유 | 1분 잡지식 #shorts",
+     "published_at": "2026-11-28T03:16:02+09:00",
+     "privacyStatus": "public",
+     "url": "https://youtube.com/shorts/PSIjaj2EtUI",
+     "views": 10,
+     "duration": null,
+     "published_source": "shorts-page",
+     "keywords": [
+      "흐른다",
+      "물방울"
+     ]
+    },
+    {
+     "video_id": "v65JFn1iS9g",
+     "title": "빙산 경고 6번, 끝내 닿지 못한 전보 | 타이타닉 침몰의 밤 | 1분 잡지식 #shorts",
+     "published_at": "2026-11-27T22:28:40+09:00",
+     "privacyStatus": "public",
+     "url": "https://youtube.com/shorts/v65JFn1iS9g",
+     "views": 23,
+     "duration": null,
+     "published_source": "shorts-page",
+     "keywords": [
+      "타이타닉"
+     ]
+    },
+    {
+     "video_id": "OogLZcDN0EQ",
+     "title": "지구 최고 56.7도 vs 최저 영하 89.2도, 한국은 몇 도? | 1분 잡지식 #shorts",
+     "published_at": "2026-11-27T16:18:24+09:00",
+     "privacyStatus": "public",
+     "url": "https://youtube.com/shorts/OogLZcDN0EQ",
+     "views": 908,
+     "duration": null,
+     "published_source": "shorts-page",
+     "keywords": [
+      "vs 최저"
+     ]
+    },
+    {
+     "video_id": "A0CMiU3_i80",
+     "title": "에스컬레이터만 3분? 세계에서 가장 깊은 지하철역 | 1분 잡지식",
+     "published_at": "2026-11-27T11:20:26+09:00",
+     "privacyStatus": "public",
+     "url": "https://youtube.com/shorts/A0CMiU3_i80",
+     "views": 1200,
+     "duration": null,
+     "published_source": "shorts-page",
+     "keywords": [
+      "에스컬레이터",
+      "지하철역"
+     ]
+    },
+    {
+     "video_id": "SL6s1AtgQ5A",
+     "title": "땅에 한 번도 안 닿는 32,090km 바닷길 vs 시차 21시간 3.8km 바다 #shorts",
+     "published_at": "2026-11-27T07:08:24+09:00",
+     "privacyStatus": "public",
+     "url": "https://youtube.com/shorts/SL6s1AtgQ5A",
+     "views": 1200,
+     "duration": null,
+     "published_source": "shorts-page",
+     "keywords": [
+      "090km",
+      "바닷길",
+      "21시간",
+      "8km",
+      "vs 시차"
+     ]
+    },
+    {
+     "video_id": "tBoddUDjF7I",
+     "title": "비행기 창문이 네모가 아닌 둥근 진짜 이유 #shorts #잡지식 #과학",
+     "published_at": "2026-11-26T17:10:16+09:00",
+     "privacyStatus": "public",
+     "url": "https://youtube.com/shorts/tBoddUDjF7I",
+     "views": 724,
+     "duration": null,
+     "published_source": "shorts-page",
+     "keywords": [
+      "비행기"
+     ]
+    }
+   ],
+   "feed_published": 15,
+   "last_upload_title": "구름 위에서 먹는 기내식이 맛없는 이유 #shorts",
+   "published_known": 22
+  },
+  "crime": {
+   "channel_id": "UChPzFglZ9QRBg0T_QVSMlVA",
+   "name": "그날의 범죄",
+   "count": 16,
+   "last_upload_at": "2026-12-05T07:17:55+09:00",
+   "videos": [
+    {
+     "video_id": "5ulB6Y_rR68",
+     "title": "최고 승률 팀이 일부러 졌습니다 | 1919 블랙삭스 스캔들",
+     "published_at": "2026-12-05T07:17:55+09:00",
+     "privacyStatus": "public",
+     "url": "https://youtube.com/shorts/5ulB6Y_rR68",
+     "views": 1100,
+     "duration": null,
+     "published_source": "rss",
+     "keywords": [
+      "일부러",
+      "졌습니다",
+      "1919",
+      "블랙삭스",
+      "스캔들"
+     ]
+    },
+    {
+     "video_id": "lmaMXlyXwvY",
+     "title": "30초의 총성, 경찰관 4명이 역 앞에서 죽었다 | 1933 캔자스시티 | 그날의 범죄 #shorts",
+     "published_at": "2026-12-04T17:00:04+09:00",
+     "privacyStatus": "public",
+     "url": "https://youtube.com/shorts/lmaMXlyXwvY",
+     "views": 1100,
+     "duration": null,
+     "published_source": "rss",
+     "keywords": [
+      "30초의",
+      "경찰관",
+      "4명이",
+      "앞에서",
+      "죽었다",
+      "1933",
+      "캔자스시티"
+     ]
+    },
+    {
+     "video_id": "gxxX0p6ao58",
+     "title": "5발의 총성, 대통령은 무사했지만 옆에 있던 시장이 죽었다 | 1933 마이애미 | 그날의 범죄 #shorts",
+     "published_at": "2026-12-04T07:00:30+09:00",
+     "privacyStatus": "public",
+     "url": "https://youtube.com/shorts/gxxX0p6ao58",
+     "views": 1200,
+     "duration": null,
+     "published_source": "rss",
+     "keywords": [
+      "5발의",
+      "대통령",
+      "무사했지",
+      "죽었다",
+      "1933",
+      "마이애미"
+     ]
+    },
+    {
+     "video_id": "MYpwngjI2mg",
+     "title": "미국에서 가장 무서운 남자를 잡은 건 총이 아니라 영수증이었다 | 1931 | 그날의 범죄 #shorts",
+     "published_at": "2026-12-03T17:00:05+09:00",
+     "privacyStatus": "public",
+     "url": "https://youtube.com/shorts/MYpwngjI2mg",
+     "views": 1100,
+     "duration": null,
+     "published_source": "rss",
+     "keywords": [
+      "무서운",
+      "아니라",
+      "영수증",
+      "1931"
+     ]
+    },
+    {
+     "video_id": "lekSWAKtzA8",
+     "title": "정오 12시, 38명을 날린 마차 1대의 정체 | 1920 월스트리트 폭탄 #Shorts",
+     "published_at": "2026-12-03T14:39:21+09:00",
+     "privacyStatus": "public",
+     "url": "https://youtube.com/shorts/lekSWAKtzA8",
+     "views": 1200,
+     "duration": null,
+     "published_source": "rss",
+     "keywords": [
+      "12시",
+      "38명을",
+      "1대의",
+      "1920",
+      "월스트리트"
+     ]
+    },
+    {
+     "video_id": "52x1cX1Zybc",
+     "title": "완벽한 살인을 계획한 두 천재, 안경 한 켤레를 두고 갔다 | 1924 시카고 | 그날의 범죄 #shorts",
+     "published_at": "2026-12-03T07:00:09+09:00",
+     "privacyStatus": "public",
+     "url": "https://youtube.com/shorts/52x1cX1Zybc",
+     "views": 1200,
+     "duration": null,
+     "published_source": "rss",
+     "keywords": [
+      "완벽한",
+      "계획한",
+      "1924",
+      "시카고"
+     ]
+    },
+    {
+     "video_id": "HYn1Ig-dbZs",
+     "title": "1911년 루브르에서 모나리자가 사라진 2년 | 그날의 범죄 #shorts",
+     "published_at": "2026-12-02T17:00:03+09:00",
+     "privacyStatus": "public",
+     "url": "https://youtube.com/shorts/HYn1Ig-dbZs",
+     "views": 1200,
+     "duration": null,
+     "published_source": "rss",
+     "keywords": [
+      "1911년",
+      "루브르",
+      "모나리자"
+     ]
+    },
+    {
+     "video_id": "4C29fyjisG8",
+     "title": "1929년 시카고, 2분 만에 7명이 사라진 밤 | 그날의 범죄 #shorts",
+     "published_at": "2026-12-02T07:00:05+09:00",
+     "privacyStatus": "public",
+     "url": "https://youtube.com/shorts/4C29fyjisG8",
+     "views": 1200,
+     "duration": null,
+     "published_source": "rss",
+     "keywords": [
+      "1929년",
+      "시카고",
+      "7명이"
+     ]
+    },
+    {
+     "video_id": "JjgN7njSWqE",
+     "title": "1929년 감옥이 무너진 밤, 12시간 만에 13명이 죽었다 | 캐논시티 폭동 | 그날의 범죄",
+     "published_at": "2026-12-01T17:00:08+09:00",
+     "privacyStatus": "public",
+     "url": "https://youtube.com/shorts/JjgN7njSWqE",
+     "views": 1000,
+     "duration": null,
+     "published_source": "rss",
+     "keywords": [
+      "1929년",
+      "무너진",
+      "12시간",
+      "13명이",
+      "죽었다",
+      "캐논시티"
+     ]
+    },
+    {
+     "video_id": "bY3dnBBijK0",
+     "title": "1932년 그 밤, 20개월 아기가 사라졌다 | 린드버그 유괴 사건 | 그날의 범죄 #shorts",
+     "published_at": "2026-12-01T07:00:29+09:00",
+     "privacyStatus": "public",
+     "url": "https://youtube.com/shorts/bY3dnBBijK0",
+     "views": 1200,
+     "duration": null,
+     "published_source": "rss",
+     "keywords": [
+      "1932년",
+      "20개월",
+      "린드버그"
+     ]
+    },
+    {
+     "video_id": "NV-2ZtErNhQ",
+     "title": "벽에 구멍 하나, 1962년 알카트라즈에서 사라진 세 사람 | 그날의 범죄 #shorts",
+     "published_at": "2026-11-30T07:15:07+09:00",
+     "privacyStatus": "public",
+     "url": "https://youtube.com/shorts/NV-2ZtErNhQ",
+     "views": 1200,
+     "duration": null,
+     "published_source": "rss",
+     "keywords": [
+      "1962년",
+      "알카트라즈"
+     ]
+    },
+    {
+     "video_id": "qrJQKrj99IE",
+     "title": "경찰복 입은 두 남자, 81분 만에 사라진 13점 | 그날의 범죄",
+     "published_at": "2026-11-29T20:42:18+09:00",
+     "privacyStatus": "public",
+     "url": "https://youtube.com/shorts/qrJQKrj99IE",
+     "views": 1200,
+     "duration": null,
+     "published_source": "rss",
+     "keywords": [
+      "경찰복",
+      "81분",
+      "13점"
+     ]
+    },
+    {
+     "video_id": "htACKkunL7Q",
+     "title": "새벽 3시 JFK 화물청사에 들어온 검은 밴, 1978 루프트한자 5,875,000달러 | 그날의 범죄",
+     "published_at": "2026-11-29T20:26:33+09:00",
+     "privacyStatus": "public",
+     "url": "https://youtube.com/shorts/htACKkunL7Q",
+     "views": 1200,
+     "duration": null,
+     "published_source": "rss",
+     "keywords": [
+      "jfk",
+      "화물청사",
+      "들어온",
+      "1978",
+      "루프트한자",
+      "000달러",
+      "jfk 화물청사에"
+     ]
+    },
+    {
+     "video_id": "rQwJINjigiI",
+     "title": "나무 총 한 자루로 감옥을 나간 남자, 존 딜린저",
+     "published_at": "2026-11-28T18:20:19+09:00",
+     "privacyStatus": "public",
+     "url": "https://youtube.com/shorts/rQwJINjigiI",
+     "views": 5,
+     "duration": null,
+     "published_source": "rss",
+     "keywords": [
+      "딜린저"
+     ]
+    },
+    {
+     "video_id": "ZjapYR4laYg",
+     "title": "차에 난 구멍 112개, 탄환 167발 — 보니와 클라이드 최후의 12초",
+     "published_at": "2026-11-28T18:17:37+09:00",
+     "privacyStatus": "public",
+     "url": "https://youtube.com/shorts/ZjapYR4laYg",
+     "views": 6,
+     "duration": null,
+     "published_source": "rss",
+     "keywords": [
+      "112개",
+      "167발",
+      "클라이드",
+      "12초"
+     ]
+    },
+    {
+     "video_id": "4dQqvFXigOo",
+     "title": "비행기에서 20만 달러 들고 사라진 남자, D.B. 쿠퍼",
+     "published_at": "2026-11-28T17:33:16+09:00",
+     "privacyStatus": "public",
+     "url": "https://youtube.com/shorts/4dQqvFXigOo",
+     "views": 1200,
+     "duration": null,
+     "published_source": "shorts-page",
+     "keywords": [
+      "비행기",
+      "20만",
+      "d.b. 쿠퍼"
+     ]
+    }
+   ],
+   "feed_published": 15,
+   "last_upload_title": "최고 승률 팀이 일부러 졌습니다 | 1919 블랙삭스 스캔들",
+   "published_known": 16
+  },
+  "issue": {
+   "channel_id": "UCT27DvbjhlOLNmg95KUq9Xw",
+   "name": "1분 이슈",
+   "count": 11,
+   "last_upload_at": "2026-12-05T14:36:44+09:00",
+   "videos": [
+    {
+     "video_id": "bZJgZdKxj2k",
+     "title": "우리가 먹는 바나나에 씨가 없는 충격적 이유 #shorts",
+     "published_at": "2026-12-05T14:36:44+09:00",
+     "privacyStatus": "public",
+     "url": "https://youtube.com/shorts/bZJgZdKxj2k",
+     "views": 388,
+     "duration": null,
+     "published_source": "rss",
+     "keywords": [
+      "바나나",
+      "충격적"
+     ]
+    },
+    {
+     "video_id": "e6g10tFRT78",
+     "title": "한국산에 15% 관세, 그런데 자동차와 반도체는 빠졌습니다 | 301조 과잉생산 관세",
+     "published_at": "2026-12-05T06:22:23+09:00",
+     "privacyStatus": "public",
+     "url": "https://youtube.com/shorts/e6g10tFRT78",
+     "views": 1400,
+     "duration": null,
+     "published_source": "rss",
+     "keywords": [
+      "한국산",
+      "그런데",
+      "자동차",
+      "반도체",
+      "301조",
+      "과잉생산"
+     ]
+    },
+    {
+     "video_id": "bk3KDV9ysY8",
+     "title": "금메달 따면 군대 안 가는 길, 이제 아시안게임은 빠집니다 | 1분 이슈 #shorts",
+     "published_at": "2026-12-04T06:53:00+09:00",
+     "privacyStatus": "public",
+     "url": "https://youtube.com/shorts/bk3KDV9ysY8",
+     "views": 1300,
+     "duration": null,
+     "published_source": "rss",
+     "keywords": [
+      "금메달",
+      "아시안게임",
+      "빠집니다"
+     ]
+    },
+    {
+     "video_id": "XdDmURF4hok",
+     "title": "새벽엔 약국이 다 닫습니다, 편의점 상비약 11가지가 20가지로 | 1분 이슈 #shorts",
+     "published_at": "2026-12-03T07:00:06+09:00",
+     "privacyStatus": "public",
+     "url": "https://youtube.com/shorts/XdDmURF4hok",
+     "views": 1200,
+     "duration": null,
+     "published_source": "rss",
+     "keywords": [
+      "새벽엔",
+      "닫습니다",
+      "편의점",
+      "상비약",
+      "11가지가",
+      "20가지로"
+     ]
+    },
+    {
+     "video_id": "geIdE0as-_c",
+     "title": "청약통장 사서 아파트 39채 당첨, 419억 브로커 일당 | 1분 이슈 #shorts",
+     "published_at": "2026-12-02T07:00:14+09:00",
+     "privacyStatus": "public",
+     "url": "https://youtube.com/shorts/geIdE0as-_c",
+     "views": 1300,
+     "duration": null,
+     "published_source": "rss",
+     "keywords": [
+      "청약통장",
+      "아파트",
+      "39채",
+      "419억",
+      "브로커"
+     ]
+    },
+    {
+     "video_id": "ukue8joYvAM",
+     "title": "출생신고서 '혼인 외 출생' 표현, 12월 1일부터 사라집니다 | 1분 이슈 #shorts",
+     "published_at": "2026-12-01T07:00:33+09:00",
+     "privacyStatus": "public",
+     "url": "https://youtube.com/shorts/ukue8joYvAM",
+     "views": 1100,
+     "duration": null,
+     "published_source": "rss",
+     "keywords": [
+      "출생신고서",
+      "12월",
+      "1일부터",
+      "사라집니다"
+     ]
+    },
+    {
+     "video_id": "uOW_Uc6IGBk",
+     "title": "정년 65세, 노사 합의 또 결렬 | 1분 이슈 #shorts",
+     "published_at": "2026-11-30T07:30:15+09:00",
+     "privacyStatus": "public",
+     "url": "https://youtube.com/shorts/uOW_Uc6IGBk",
+     "views": 1200,
+     "duration": null,
+     "published_source": "rss",
+     "keywords": [
+      "65세"
+     ]
+    },
+    {
+     "video_id": "LrJEEpdEFXA",
+     "title": "배달비 0원, 그 계산서는 누가 낼까 | 1분 이슈",
+     "published_at": "2026-11-29T20:45:52+09:00",
+     "privacyStatus": "public",
+     "url": "https://youtube.com/shorts/LrJEEpdEFXA",
+     "views": 1100,
+     "duration": null,
+     "published_source": "rss",
+     "keywords": [
+      "배달비",
+      "계산서"
+     ]
+    },
+    {
+     "video_id": "MtEH4Ol7SZM",
+     "title": "3초 목소리로 딸인 척? AI 보이스피싱, 끊고 원래 번호로 | 1분 이슈",
+     "published_at": "2026-11-29T20:32:06+09:00",
+     "privacyStatus": "public",
+     "url": "https://youtube.com/shorts/MtEH4Ol7SZM",
+     "views": 163,
+     "duration": null,
+     "published_source": "rss",
+     "keywords": [
+      "목소리",
+      "보이스피싱"
+     ]
+    },
+    {
+     "video_id": "4nIiHLWJc-s",
+     "title": "우체국 해킹, 등기우편 보낸 사람 11만 명 정보 털렸다 | 1분 이슈 #shorts",
+     "published_at": "2026-11-28T19:18:51+09:00",
+     "privacyStatus": "public",
+     "url": "https://youtube.com/shorts/4nIiHLWJc-s",
+     "views": 1100,
+     "duration": null,
+     "published_source": "rss",
+     "keywords": [
+      "우체국",
+      "등기우",
+      "11만",
+      "털렸다"
+     ]
+    },
+    {
+     "video_id": "PYcZ6WFCTaA",
+     "title": "160문제 중 1개만 틀린 세무사 수석, AI 커닝을 자수했습니다",
+     "published_at": "2026-11-28T18:02:34+09:00",
+     "privacyStatus": "public",
+     "url": "https://youtube.com/shorts/PYcZ6WFCTaA",
+     "views": 1100,
+     "duration": null,
+     "published_source": "rss",
+     "keywords": [
+      "160문제",
+      "1개만",
+      "세무사",
+      "자수했",
+      "ai 커닝을"
+     ]
+    }
+   ],
+   "feed_published": 11,
+   "last_upload_title": "우리가 먹는 바나나에 씨가 없는 충격적 이유 #shorts",
+   "published_known": 11
+  },
+  "accident": {
+   "channel_id": "UCvoXvuRajv5Oe0gZtMaO6g",
+   "name": "그날의 사고",
+   "count": 0,
+   "last_upload_at": "",
+   "last_upload_title": "",
+   "videos": []
+  }
+ },
+ "total": 50
+}

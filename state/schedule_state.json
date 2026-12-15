@@ -1,0 +1,739 @@
+{
+ "scheduled_slots": {
+  "crime": {
+   "20261212-07:00": {
+    "slot": "20261212-07:00",
+    "video_id": "ggWbEYM0m5k",
+    "url": "https://youtube.com/shorts/ggWbEYM0m5k",
+    "title": "잠긴 문 하나가 146명을 죽였다 · 1911 트라이앵글 셔츠웨이스트 화재",
+    "topic": "1911 트라이앵글 셔츠웨이스트 화재",
+    "topic_requested": "1911 트라이앵글 셔츠웨이스트 화재",
+    "topic_swapped": false,
+    "publish_at": "2026-12-12T11:14:00+09:00",
+    "at": "2026-12-11T05:40:00+09:00",
+    "mode": "manual",
+    "status": "uploaded"
+   },
+   "20261213-07:00": {
+    "slot": "20261213-07:00",
+    "video_id": "h9qwYerWMp4",
+    "url": "https://youtube.com/shorts/h9qwYerWMp4",
+    "title": "테헤란 대사관 인질 사건 · 1979 · 1979 이란 미국 대사관 인질 사건",
+    "topic": "1979 이란 미국 대사관 인질 사건",
+    "topic_requested": "1981년 레이건 대통령 저격 미수 사건",
+    "topic_swapped": true,
+    "publish_at": "2026-12-12T22:00:00Z",
+    "at": "2026-12-12T14:13:26+09:00",
+    "mode": "schedule",
+    "status": "scheduled",
+    "verified_at": "2026-12-12T15:55:45+09:00",
+    "privacy_youtube": "private",
+    "title_youtube": "테헤란 대사관 인질 사건 · 1979 · 1979 이란 미국 대사관 인질 사건",
+    "publish_at_youtube": "2026-12-13T07:00:00+09:00",
+    "corrected_at": "2026-12-12T15:55:45+09:00"
+   },
+   "20261218-07:00": {
+    "slot": "20261218-07:00",
+    "video_id": "f10hQwCXslA",
+    "url": "https://youtube.com/shorts/f10hQwCXslA",
+    "title": "1914 사라예보 암살",
+    "topic": "1914 사라예보 암살",
+    "topic_requested": "1914 사라예보 암살",
+    "topic_swapped": false,
+    "publish_at": "",
+    "at": "2026-12-15T13:20:00+09:00",
+    "mode": "manual",
+    "status": "uploaded"
+   },
+   "20261219-07:00": {
+    "slot": "20261219-07:00",
+    "video_id": "oF7KRXcBW80",
+    "url": "https://youtube.com/shorts/oF7KRXcBW80",
+    "title": "1910 LA타임스 폭탄",
+    "topic": "1910 LA타임스 폭탄",
+    "topic_requested": "1910 LA타임스 폭탄",
+    "topic_swapped": false,
+    "publish_at": "",
+    "at": "2026-12-15T13:20:00+09:00",
+    "mode": "manual",
+    "status": "uploaded"
+   },
+   "20261215-07:00": {
+    "slot": "20261215-07:00",
+    "video_id": "",
+    "url": "",
+    "title": "수동 제작(호야)",
+    "topic": "",
+    "topic_requested": "",
+    "topic_swapped": false,
+    "publish_at": "",
+    "at": "2026-12-15T13:20:00+09:00",
+    "mode": "manual",
+    "status": "manual_hold"
+   },
+   "20261215-17:00": {
+    "slot": "20261215-17:00",
+    "video_id": "",
+    "url": "",
+    "title": "수동 제작(호야)",
+    "topic": "",
+    "topic_requested": "",
+    "topic_swapped": false,
+    "publish_at": "",
+    "at": "2026-12-15T13:20:00+09:00",
+    "mode": "manual",
+    "status": "manual_hold"
+   },
+   "20261216-07:00": {
+    "slot": "20261216-07:00",
+    "video_id": "",
+    "url": "",
+    "title": "수동 제작(호야)",
+    "topic": "",
+    "topic_requested": "",
+    "topic_swapped": false,
+    "publish_at": "",
+    "at": "2026-12-15T13:20:00+09:00",
+    "mode": "manual",
+    "status": "manual_hold"
+   },
+   "20261216-17:00": {
+    "slot": "20261216-17:00",
+    "video_id": "",
+    "url": "",
+    "title": "수동 제작(호야)",
+    "topic": "",
+    "topic_requested": "",
+    "topic_swapped": false,
+    "publish_at": "",
+    "at": "2026-12-15T13:20:00+09:00",
+    "mode": "manual",
+    "status": "manual_hold"
+   },
+   "20261217-07:00": {
+    "slot": "20261217-07:00",
+    "video_id": "",
+    "url": "",
+    "title": "수동 제작(호야)",
+    "topic": "",
+    "topic_requested": "",
+    "topic_swapped": false,
+    "publish_at": "",
+    "at": "2026-12-15T13:20:00+09:00",
+    "mode": "manual",
+    "status": "manual_hold"
+   },
+   "20261217-17:00": {
+    "slot": "20261217-17:00",
+    "video_id": "",
+    "url": "",
+    "title": "수동 제작(호야)",
+    "topic": "",
+    "topic_requested": "",
+    "topic_swapped": false,
+    "publish_at": "",
+    "at": "2026-12-15T13:20:00+09:00",
+    "mode": "manual",
+    "status": "manual_hold"
+   },
+   "20261218-17:00": {
+    "slot": "20261218-17:00",
+    "video_id": "",
+    "url": "",
+    "title": "수동 제작(호야)",
+    "topic": "",
+    "topic_requested": "",
+    "topic_swapped": false,
+    "publish_at": "",
+    "at": "2026-12-15T13:20:00+09:00",
+    "mode": "manual",
+    "status": "manual_hold"
+   },
+   "20261219-17:00": {
+    "slot": "20261219-17:00",
+    "video_id": "",
+    "url": "",
+    "title": "수동 제작(호야)",
+    "topic": "",
+    "topic_requested": "",
+    "topic_swapped": false,
+    "publish_at": "",
+    "at": "2026-12-15T13:20:00+09:00",
+    "mode": "manual",
+    "status": "manual_hold"
+   }
+  },
+  "accident": {
+   "20261212-17:00": {
+    "slot": "20261212-17:00",
+    "video_id": "NjKbJM6cO9k",
+    "url": "https://youtube.com/shorts/NjKbJM6cO9k",
+    "title": "2010년 딥워터 호라이즌 원유 유출",
+    "topic": "2010년 딥워터 호라이즌 원유 유출",
+    "publish_at": "2026-12-12T17:00:00+09:00",
+    "at": "2026-12-12T12:56:26+09:00",
+    "mode": "schedule",
+    "status": "scheduled",
+    "source": "youtube",
+    "recovered": true,
+    "verified_at": "2026-12-12T12:56:26+09:00"
+   },
+   "20261213-07:00": {
+    "slot": "20261213-07:00",
+    "video_id": "3xazxomYVeM",
+    "url": "https://youtube.com/shorts/3xazxomYVeM",
+    "title": "2004년 인도양 지진 해일",
+    "topic": "2004년 인도양 지진 해일",
+    "topic_requested": "2004년 인도양 지진 해일",
+    "topic_swapped": false,
+    "publish_at": "2026-12-12T22:00:00Z",
+    "at": "2026-12-12T14:13:26+09:00",
+    "mode": "schedule",
+    "status": "scheduled",
+    "verified_at": "2026-12-12T14:13:26+09:00",
+    "privacy_youtube": "private",
+    "title_youtube": "2004년 인도양 지진 해일",
+    "publish_at_youtube": "2026-12-13T07:00:00+09:00"
+   },
+   "20261215-17:00": {
+    "slot": "20261215-17:00",
+    "video_id": "HrU2IJCMIkg",
+    "url": "https://youtube.com/shorts/HrU2IJCMIkg",
+    "title": "1900 갤버스턴 허리케인",
+    "topic": "1900 갤버스턴 허리케인",
+    "topic_requested": "1900 갤버스턴 허리케인",
+    "topic_swapped": false,
+    "publish_at": "",
+    "at": "2026-12-15T13:20:00+09:00",
+    "mode": "manual",
+    "status": "uploaded"
+   },
+   "20261216-07:00": {
+    "slot": "20261216-07:00",
+    "video_id": "TmcoGm43NIE",
+    "url": "https://youtube.com/shorts/TmcoGm43NIE",
+    "title": "1903 이로쿼이 극장 화재",
+    "topic": "1903 이로쿼이 극장 화재",
+    "topic_requested": "1903 이로쿼이 극장 화재",
+    "topic_swapped": false,
+    "publish_at": "",
+    "at": "2026-12-15T13:20:00+09:00",
+    "mode": "manual",
+    "status": "uploaded"
+   },
+   "20261216-17:00": {
+    "slot": "20261216-17:00",
+    "video_id": "YvK_WsmGAnE",
+    "url": "https://youtube.com/shorts/YvK_WsmGAnE",
+    "title": "1908 메시나 지진",
+    "topic": "1908 메시나 지진",
+    "topic_requested": "1908 메시나 지진",
+    "topic_swapped": false,
+    "publish_at": "",
+    "at": "2026-12-15T13:20:00+09:00",
+    "mode": "manual",
+    "status": "uploaded"
+   },
+   "20261217-07:00": {
+    "slot": "20261217-07:00",
+    "video_id": "QNMV4BmfM7U",
+    "url": "https://youtube.com/shorts/QNMV4BmfM7U",
+    "title": "1902 몽펠레 화산",
+    "topic": "1902 몽펠레 화산",
+    "topic_requested": "1902 몽펠레 화산",
+    "topic_swapped": false,
+    "publish_at": "",
+    "at": "2026-12-15T13:20:00+09:00",
+    "mode": "manual",
+    "status": "uploaded"
+   },
+   "20261217-17:00": {
+    "slot": "20261217-17:00",
+    "video_id": "Yg5sVjCOWPw",
+    "url": "https://youtube.com/shorts/Yg5sVjCOWPw",
+    "title": "1980 세인트헬렌스",
+    "topic": "1980 세인트헬렌스",
+    "topic_requested": "1980 세인트헬렌스",
+    "topic_swapped": false,
+    "publish_at": "",
+    "at": "2026-12-15T13:20:00+09:00",
+    "mode": "manual",
+    "status": "uploaded"
+   },
+   "20261218-07:00": {
+    "slot": "20261218-07:00",
+    "video_id": "ndYerkj4Zq4",
+    "url": "https://youtube.com/shorts/ndYerkj4Zq4",
+    "title": "1964 알래스카 대지진",
+    "topic": "1964 알래스카 대지진",
+    "topic_requested": "1964 알래스카 대지진",
+    "topic_swapped": false,
+    "publish_at": "",
+    "at": "2026-12-15T13:20:00+09:00",
+    "mode": "manual",
+    "status": "uploaded"
+   },
+   "20261218-17:00": {
+    "slot": "20261218-17:00",
+    "video_id": "lkrorZuhIZE",
+    "url": "https://youtube.com/shorts/lkrorZuhIZE",
+    "title": "1928 세인트프랜시스 댐",
+    "topic": "1928 세인트프랜시스 댐",
+    "topic_requested": "1928 세인트프랜시스 댐",
+    "topic_swapped": false,
+    "publish_at": "",
+    "at": "2026-12-15T13:20:00+09:00",
+    "mode": "manual",
+    "status": "uploaded"
+   },
+   "20261219-07:00": {
+    "slot": "20261219-07:00",
+    "video_id": "s-dijL_OXRQ",
+    "url": "https://youtube.com/shorts/s-dijL_OXRQ",
+    "title": "1985 멕시코시티 지진",
+    "topic": "1985 멕시코시티 지진",
+    "topic_requested": "1985 멕시코시티 지진",
+    "topic_swapped": false,
+    "publish_at": "",
+    "at": "2026-12-15T13:20:00+09:00",
+    "mode": "manual",
+    "status": "uploaded"
+   },
+   "20261219-17:00": {
+    "slot": "20261219-17:00",
+    "video_id": "IQ-v7iz5Js4",
+    "url": "https://youtube.com/shorts/IQ-v7iz5Js4",
+    "title": "1923 간토 대지진",
+    "topic": "1923 간토 대지진",
+    "topic_requested": "1923 간토 대지진",
+    "topic_swapped": false,
+    "publish_at": "",
+    "at": "2026-12-15T13:20:00+09:00",
+    "mode": "manual",
+    "status": "uploaded"
+   }
+  },
+  "knowledge": {
+   "20261213-07:00": {
+    "slot": "20261213-07:00",
+    "video_id": "kwo3FvdkuVk",
+    "url": "https://youtube.com/shorts/kwo3FvdkuVk",
+    "title": "1961년 예일대 밀그램 복종 실험의 진실",
+    "topic": "1961년 예일대 밀그램 복종 실험의 진실",
+    "topic_requested": "1961 예일대 밀그램 복종 실험",
+    "topic_swapped": false,
+    "publish_at": "2026-12-12T22:00:00Z",
+    "at": "2026-12-12T13:03:00+09:00",
+    "mode": "schedule",
+    "status": "scheduled",
+    "verified_at": "2026-12-12T14:13:26+09:00",
+    "privacy_youtube": "private",
+    "title_youtube": "1961년 예일대 밀그램 복종 실험의 진실",
+    "publish_at_youtube": "2026-12-13T07:00:00+09:00",
+    "corrected_at": "2026-12-12T14:13:26+09:00"
+   },
+   "20261215-07:00": {
+    "slot": "20261215-07:00",
+    "video_id": "",
+    "url": "",
+    "title": "수동 제작(호야)",
+    "topic": "",
+    "topic_requested": "",
+    "topic_swapped": false,
+    "publish_at": "",
+    "at": "2026-12-15T13:20:00+09:00",
+    "mode": "manual",
+    "status": "manual_hold"
+   },
+   "20261215-17:00": {
+    "slot": "20261215-17:00",
+    "video_id": "",
+    "url": "",
+    "title": "수동 제작(호야)",
+    "topic": "",
+    "topic_requested": "",
+    "topic_swapped": false,
+    "publish_at": "",
+    "at": "2026-12-15T13:20:00+09:00",
+    "mode": "manual",
+    "status": "manual_hold"
+   },
+   "20261216-07:00": {
+    "slot": "20261216-07:00",
+    "video_id": "",
+    "url": "",
+    "title": "수동 제작(호야)",
+    "topic": "",
+    "topic_requested": "",
+    "topic_swapped": false,
+    "publish_at": "",
+    "at": "2026-12-15T13:20:00+09:00",
+    "mode": "manual",
+    "status": "manual_hold"
+   },
+   "20261216-17:00": {
+    "slot": "20261216-17:00",
+    "video_id": "",
+    "url": "",
+    "title": "수동 제작(호야)",
+    "topic": "",
+    "topic_requested": "",
+    "topic_swapped": false,
+    "publish_at": "",
+    "at": "2026-12-15T13:20:00+09:00",
+    "mode": "manual",
+    "status": "manual_hold"
+   },
+   "20261217-07:00": {
+    "slot": "20261217-07:00",
+    "video_id": "",
+    "url": "",
+    "title": "수동 제작(호야)",
+    "topic": "",
+    "topic_requested": "",
+    "topic_swapped": false,
+    "publish_at": "",
+    "at": "2026-12-15T13:20:00+09:00",
+    "mode": "manual",
+    "status": "manual_hold"
+   },
+   "20261217-17:00": {
+    "slot": "20261217-17:00",
+    "video_id": "",
+    "url": "",
+    "title": "수동 제작(호야)",
+    "topic": "",
+    "topic_requested": "",
+    "topic_swapped": false,
+    "publish_at": "",
+    "at": "2026-12-15T13:20:00+09:00",
+    "mode": "manual",
+    "status": "manual_hold"
+   },
+   "20261218-07:00": {
+    "slot": "20261218-07:00",
+    "video_id": "",
+    "url": "",
+    "title": "수동 제작(호야)",
+    "topic": "",
+    "topic_requested": "",
+    "topic_swapped": false,
+    "publish_at": "",
+    "at": "2026-12-15T13:20:00+09:00",
+    "mode": "manual",
+    "status": "manual_hold"
+   },
+   "20261218-17:00": {
+    "slot": "20261218-17:00",
+    "video_id": "",
+    "url": "",
+    "title": "수동 제작(호야)",
+    "topic": "",
+    "topic_requested": "",
+    "topic_swapped": false,
+    "publish_at": "",
+    "at": "2026-12-15T13:20:00+09:00",
+    "mode": "manual",
+    "status": "manual_hold"
+   },
+   "20261219-07:00": {
+    "slot": "20261219-07:00",
+    "video_id": "",
+    "url": "",
+    "title": "수동 제작(호야)",
+    "topic": "",
+    "topic_requested": "",
+    "topic_swapped": false,
+    "publish_at": "",
+    "at": "2026-12-15T13:20:00+09:00",
+    "mode": "manual",
+    "status": "manual_hold"
+   },
+   "20261219-17:00": {
+    "slot": "20261219-17:00",
+    "video_id": "",
+    "url": "",
+    "title": "수동 제작(호야)",
+    "topic": "",
+    "topic_requested": "",
+    "topic_swapped": false,
+    "publish_at": "",
+    "at": "2026-12-15T13:20:00+09:00",
+    "mode": "manual",
+    "status": "manual_hold"
+   }
+  },
+  "issue": {
+   "20261215-07:00": {
+    "slot": "20261215-07:00",
+    "video_id": "",
+    "url": "",
+    "title": "수동 제작(호야)",
+    "topic": "",
+    "topic_requested": "",
+    "topic_swapped": false,
+    "publish_at": "",
+    "at": "2026-12-15T13:20:00+09:00",
+    "mode": "manual",
+    "status": "manual_hold"
+   },
+   "20261215-17:00": {
+    "slot": "20261215-17:00",
+    "video_id": "",
+    "url": "",
+    "title": "수동 제작(호야)",
+    "topic": "",
+    "topic_requested": "",
+    "topic_swapped": false,
+    "publish_at": "",
+    "at": "2026-12-15T13:20:00+09:00",
+    "mode": "manual",
+    "status": "manual_hold"
+   },
+   "20261216-07:00": {
+    "slot": "20261216-07:00",
+    "video_id": "",
+    "url": "",
+    "title": "수동 제작(호야)",
+    "topic": "",
+    "topic_requested": "",
+    "topic_swapped": false,
+    "publish_at": "",
+    "at": "2026-12-15T13:20:00+09:00",
+    "mode": "manual",
+    "status": "manual_hold"
+   },
+   "20261216-17:00": {
+    "slot": "20261216-17:00",
+    "video_id": "",
+    "url": "",
+    "title": "수동 제작(호야)",
+    "topic": "",
+    "topic_requested": "",
+    "topic_swapped": false,
+    "publish_at": "",
+    "at": "2026-12-15T13:20:00+09:00",
+    "mode": "manual",
+    "status": "manual_hold"
+   },
+   "20261217-07:00": {
+    "slot": "20261217-07:00",
+    "video_id": "",
+    "url": "",
+    "title": "수동 제작(호야)",
+    "topic": "",
+    "topic_requested": "",
+    "topic_swapped": false,
+    "publish_at": "",
+    "at": "2026-12-15T13:20:00+09:00",
+    "mode": "manual",
+    "status": "manual_hold"
+   },
+   "20261217-17:00": {
+    "slot": "20261217-17:00",
+    "video_id": "",
+    "url": "",
+    "title": "수동 제작(호야)",
+    "topic": "",
+    "topic_requested": "",
+    "topic_swapped": false,
+    "publish_at": "",
+    "at": "2026-12-15T13:20:00+09:00",
+    "mode": "manual",
+    "status": "manual_hold"
+   },
+   "20261218-07:00": {
+    "slot": "20261218-07:00",
+    "video_id": "",
+    "url": "",
+    "title": "수동 제작(호야)",
+    "topic": "",
+    "topic_requested": "",
+    "topic_swapped": false,
+    "publish_at": "",
+    "at": "2026-12-15T13:20:00+09:00",
+    "mode": "manual",
+    "status": "manual_hold"
+   },
+   "20261218-17:00": {
+    "slot": "20261218-17:00",
+    "video_id": "",
+    "url": "",
+    "title": "수동 제작(호야)",
+    "topic": "",
+    "topic_requested": "",
+    "topic_swapped": false,
+    "publish_at": "",
+    "at": "2026-12-15T13:20:00+09:00",
+    "mode": "manual",
+    "status": "manual_hold"
+   },
+   "20261219-07:00": {
+    "slot": "20261219-07:00",
+    "video_id": "",
+    "url": "",
+    "title": "수동 제작(호야)",
+    "topic": "",
+    "topic_requested": "",
+    "topic_swapped": false,
+    "publish_at": "",
+    "at": "2026-12-15T13:20:00+09:00",
+    "mode": "manual",
+    "status": "manual_hold"
+   },
+   "20261219-17:00": {
+    "slot": "20261219-17:00",
+    "video_id": "",
+    "url": "",
+    "title": "수동 제작(호야)",
+    "topic": "",
+    "topic_requested": "",
+    "topic_swapped": false,
+    "publish_at": "",
+    "at": "2026-12-15T13:20:00+09:00",
+    "mode": "manual",
+    "status": "manual_hold"
+   }
+  }
+ },
+ "slots": {
+  "crime": "20261213-07:00",
+  "accident": "20261213-07:00",
+  "knowledge": "20261213-07:00"
+ },
+ "auto_uploads": {
+  "crime": [
+   "2026-12-12T10:43:04+09:00",
+   "2026-12-12T14:34:57+09:00"
+  ],
+  "knowledge": [
+   "2026-12-12T13:14:10+09:00"
+  ],
+  "accident": [
+   "2026-12-12T14:52:40+09:00"
+  ]
+ },
+ "produce_attempts": {
+  "crime": {
+   "date": "20261212",
+   "count": 1,
+   "at": "2026-12-12T14:13:26+09:00"
+  },
+  "accident": {
+   "date": "20261212",
+   "count": 2,
+   "at": "2026-12-12T14:13:26+09:00"
+  },
+  "knowledge": {
+   "date": "20261212",
+   "count": 1,
+   "at": "2026-12-12T13:03:00+09:00"
+  }
+ },
+ "channels": {
+  "crime": {
+   "last_at": "2026-12-12T05:13:26+00:00",
+   "last_title": "테헤란 대사관 인질 사건 · 1979 · 1979 이란 미국 대사관 인질 사건",
+   "ok": true,
+   "url": "https://youtube.com/shorts/h9qwYerWMp4",
+   "error": null,
+   "comment_status": "failed",
+   "comment_id": "",
+   "video_ratio": 0.0,
+   "direct_match_label": "직결 67% (6/9컷)",
+   "grammar_fixes": []
+  },
+  "accident": {
+   "last_at": "2026-12-12T05:13:26+00:00",
+   "last_title": "2004년 인도양 지진 해일",
+   "ok": true,
+   "url": "https://youtube.com/shorts/3xazxomYVeM",
+   "error": null,
+   "comment_status": "failed",
+   "comment_id": "",
+   "video_ratio": 0.0,
+   "direct_match_label": "직결 50% (4/8컷)",
+   "grammar_fixes": []
+  },
+  "knowledge": {
+   "last_at": "2026-12-12T04:03:00+00:00",
+   "last_title": "1961년 예일대 밀그램 복종 실험의 진실",
+   "ok": true,
+   "url": "https://youtube.com/shorts/kwo3FvdkuVk",
+   "error": null,
+   "comment_status": "failed",
+   "comment_id": "",
+   "video_ratio": 0.125,
+   "direct_match_label": "직결 50% (4/8컷)",
+   "grammar_fixes": []
+  }
+ },
+ "j5s_video": {
+  "video_id": "xAhkRLAtJgs",
+  "published_at": "2026-12-04T17:01:00+09:00"
+ },
+ "j5s_hourly": [
+  {
+   "hour": "2026-12-12T03:00:00+00:00",
+   "at": "2026-12-12T12:56:26+09:00",
+   "views": 1027,
+   "delta_per_hour": null
+  },
+  {
+   "hour": "2026-12-12T04:00:00+00:00",
+   "at": "2026-12-12T13:03:00+09:00",
+   "views": 1027,
+   "delta_per_hour": 0.0
+  },
+  {
+   "hour": "2026-12-12T05:00:00+00:00",
+   "at": "2026-12-12T14:13:26+09:00",
+   "views": 1027,
+   "delta_per_hour": 0.0
+  },
+  {
+   "hour": "2026-12-12T06:00:00+00:00",
+   "at": "2026-12-12T15:55:45+09:00",
+   "views": 1027,
+   "delta_per_hour": 0.0
+  }
+ ],
+ "j5s_gate": {
+  "video_id": "xAhkRLAtJgs",
+  "published_at": "2026-12-04T17:01:00+09:00",
+  "views": 1027,
+  "source": "data-api",
+  "hours": 190.9,
+  "samples": 4,
+  "last12": [
+   0,
+   0,
+   0
+  ],
+  "hourly_max": 0.0,
+  "last_delta": 0.0,
+  "ok": true,
+  "reason": "보조 판정 열림 — 직전 0회/h < 100 (기록 4개)",
+  "reason_short": "보조 판정 열림 — 직전 0회/h < 100 (기록 4개)",
+  "checked_at": "2026-12-12T15:55:45+09:00",
+  "gate_hours": 48,
+  "gate_hourly_max": 100
+ },
+ "schedule_attempts": {
+  "crime": {
+   "20261213-07:00": {
+    "count": 1,
+    "at": "2026-12-12T12:56:26+09:00",
+    "last_reason": "주제 후보 소진"
+   }
+  },
+  "accident": {
+   "20261213-07:00": {
+    "count": 1,
+    "at": "2026-12-12T12:56:26+09:00",
+    "last_reason": "NameError: name 're' is not defined"
+   }
+  }
+ },
+ "updated_at": "2026-12-15T04:22:00.000Z"
+}

@@ -1,0 +1,37 @@
+{
+ "updated_at": "2026-12-12T12:58:37+09:00",
+ "items": [
+  {
+   "id": "accident:20261212125713",
+   "channel": "accident",
+   "channel_name": "그날의 사고",
+   "slot": "manual",
+   "slot_at": "manual",
+   "at": "2026-12-12T12:57:13+09:00",
+   "title": "1953년 북해 대홍수",
+   "kind": "render",
+   "reason": "NameError: name 're' is not defined",
+   "fp": "nameerror:name're'isnotdefined",
+   "detail": "NameError: name 're' is not defined",
+   "job_id": "261212-125649-pvlc",
+   "seen": false,
+   "repeat": 3,
+   "last_at": "2026-12-12T12:58:35+09:00"
+  },
+  {
+   "id": "accident:20261212125837",
+   "channel": "accident",
+   "channel_name": "그날의 사고",
+   "slot": "20261213-07:00",
+   "slot_at": "20261213 07:00",
+   "at": "2026-12-12T12:58:37+09:00",
+   "title": "1995년 고베 대지진",
+   "kind": "render",
+   "reason": "NameError: name 're' is not defined",
+   "fp": "nameerror:name're'isnotdefined",
+   "detail": "NameError: name 're' is not defined",
+   "job_id": "",
+   "seen": false
+  }
+ ]
+}
