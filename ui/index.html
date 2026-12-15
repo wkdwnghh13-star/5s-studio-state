@@ -973,7 +973,8 @@ const $ = id => document.getElementById(id);
 const repoDefault = 'wkdwnghh13-star/5s-studio-cloud';
 /* v3.5 — 앱은 GitHub 계정·토큰 없이 돈다. 읽는 곳은 **공개 상태 저장소** 하나뿐이다.
    워크플로가 상태를 바뀔 때마다 그 저장소에 같은 파일이 미러링되고(state/*.json · runs/*.json ·
-   ui/index.html), 앱은 raw.githubusercontent 에서 ?t= 로 캐시 없이 받는다. 인증이 필요 없다. */
+   ui/index.html), 앱은 raw.githubusercontent 에서 ?t= 를 붙여 매번 새로 요청한다(인증 없음).
+   단 GitHub raw CDN 이 최대 5분 캐시하므로, 방금 만든 파일이 바로 안 보일 수 있다. */
 const STATE_REPO = 'wkdwnghh13-star/5s-studio-state';
 const STATE_BRANCH = 'main';
 const STATE_RAW = 'https://raw.githubusercontent.com/' + STATE_REPO + '/' + STATE_BRANCH + '/';
@@ -1460,7 +1461,8 @@ function stripAuthActions(){
 let stripT = null;
 function stripSoon(){ clearTimeout(stripT); stripT = setTimeout(stripAuthActions, 60); }
 const RAW_BASE = () => STATE_RAW;
-/* 공개 상태 파일 — 토큰 없이 raw 에서 바로. ?t= 로 캐시를 비우니 새로고침하면 항상 최신이다.
+/* 공개 상태 파일 — 토큰 없이 raw 에서 바로. ?t= 로 매번 새 요청을 보낸다
+   (GitHub raw CDN 이 max-age=300 으로 캐시하므로 최대 5분까지는 예전 내용일 수 있다).
    (저장소가 아직 비공개이고 예전에 저장된 토큰이 기기에 남아 있을 때만, 그 토큰으로 한 번 더 시도한다.
     저장소가 공개로 바뀌면 이 예비 경로는 쓰이지 않는다 — 화면 어디에도 토큰 얘기는 없다.) */
 async function readRawJson(path){
