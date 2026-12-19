@@ -1,5 +1,37 @@
 [
  {
+  "at": "2026-12-19T14:16:46+09:00",
+  "topic": "1911 루브르 모나리자 도난",
+  "title": "모나리자는 어떻게 루브르를 빠져나갔을까 · 1911 모나리자 도난 사건",
+  "job_id": "261219-140718-attl",
+  "status": "failed",
+  "mode": "full",
+  "channel": "crime",
+  "channel_name": null,
+  "duration": null,
+  "elapsed_seconds": 567.9,
+  "audio": null,
+  "files": {},
+  "artifact": "5s-render-261219-140718-attl",
+  "run_url": "https://github.com/wkdwnghh13-star/5s-studio-cloud/actions/runs/50250401114",
+  "preview": "",
+  "preview_files": {},
+  "error": "RuntimeError: 사건 직결 자료 부족 — 사건과 직접 연결된 실제 자료(A등급)가 3/9컷(33%)뿐입니다 (기사·보도·현대 사진 같은 참고 자료 B는 직결 비율에 세지 않습니다). 경찰서·법원 같은 일반 기관 사진이나 다른 인물 사진으로 채우지 않고 렌더를 중단합니다. 그 사건을 실제로 다룬 기관·현장·인물·증거 사진이 확인되는 주제로 다시 만들어 주세요.",
+  "story_source": "gemini",
+  "hook": null,
+  "next_title": null,
+  "fact": null,
+  "description": null,
+  "tags": null,
+  "comment": null,
+  "news_cards": null,
+  "news_cards_kind": null,
+  "direct_match_pct": null,
+  "direct_match_cuts": null,
+  "total_cuts": null,
+  "direct_match_label": ""
+ },
+ {
   "at": "2026-12-12T14:52:17+09:00",
   "topic": "2004년 인도양 지진 해일",
   "title": "2004년 인도양 지진 해일",
@@ -709,62 +741,5 @@
   "direct_match_cuts": null,
   "total_cuts": null,
   "direct_match_label": ""
- },
- {
-  "at": "2026-12-12T00:53:50+00:00",
-  "topic": "복권 1등이 3년 뒤 파산한 기록",
-  "title": "2002년 잭 휘태커의 3억 달러 복권 당첨 비극 · 2002 잭 휘태커 복권 당첨 파산 사건",
-  "job_id": "261212-004323-j95r",
-  "status": "done",
-  "mode": "full",
-  "channel": "knowledge",
-  "channel_name": null,
-  "duration": 59.61,
-  "elapsed_seconds": 620.5,
-  "audio": {
-   "lufs": -13.9,
-   "true_peak": -4.3
-  },
-  "files": {
-   "final.mp4": {
-    "size": 24248783
-   },
-   "sheet.jpg": {
-    "size": 710274
-   },
-   "cover.jpg": {
-    "size": 18743
-   }
-  },
-  "artifact": "5s-render-261212-004323-j95r",
-  "run_url": "https://github.com/wkdwnghh13-star/5s-studio-cloud/actions/runs/48907759331",
-  "preview": "https://gofile.io/d/1Frdr0ny",
-  "preview_files": {
-   "final.mp4": "https://gofile.io/d/1Frdr0ny",
-   "sheet.jpg": "https://gofile.io/d/mlvOmprr",
-   "cover.jpg": "https://gofile.io/d/4kn8Qe2a"
-  },
-  "error": null,
-  "story_source": "gemini",
-  "hook": "미국 역사상 가장 큰 단일 복권 당첨금 3억 1천 5백만 달러를 거머쥔 잭 휘태커는 당첨 순간부터 인생의 내리막길을 걷기 시작했습니다.",
-  "next_title": null,
-  "fact": null,
-  "description": "2002년 파워볼 3억 1천만 달러에 당첨된 잭 휘태커의 비극적인 파산 기록. #잭휘태커 #복권당첨 #실화\n\n[이미지 출처 · 실제 자료]\n- Kevin Horvath, West Virginia State Yellow Jackets football.jpg, Kevin1955, Wikimedia Commons, CC BY-SA 4.0 (https://commons.wikimedia.org/wiki/File:Kevin_Horvath,_West_Virginia_State_Yellow_Jackets_football.jpg)\n- Boston Police Incident Report - Black Female Assaults Two White Females - NARA - 86752508., Unknown author or not provided, Wikimedia Commons, Public domain (https://commons.wikimedia.org/wiki/File:Boston_Police_Incident_Report_-_Black_Female_Assaults_Two_White_Females_-_NARA_-_86752508.jpg)\n- Allegheny County Courthouse and Frick Building, 1999.jpg, Cbaile19, Wikimedia Commons, CC0 (https://commons.wikimedia.org/wiki/File:Allegheny_County_Courthouse_and_Frick_Building,_1999.jpg)\n- Philip Nicholas Bankruptcy Proceeding, signed by John Quincy Adams as Commissioner.jpg, John Davis, John Quincy Adams (Commissioner), Wikimedia Commons, Public domain (https://commons.wikimedia.org/wiki/File:Philip_Nicholas_Bankruptcy_Proceeding,_signed_by_John_Quincy_Adams_as_Commissioner.jpg)",
-  "tags": [
-   "잭휘태커",
-   "파워볼",
-   "복권파산",
-   "기이한실화"
-  ],
-  "comment": "만약 여러분이 3억 달러를 하루아침에 손에 쥔다면 어떤 선택을 하시겠습니까?",
-  "news_cards": 0,
-  "news_cards_kind": {
-   "news": 0,
-   "community": 0
-  },
-  "direct_match_pct": 63,
-  "direct_match_cuts": 5,
-  "total_cuts": 8,
-  "direct_match_label": "직결 63% (5/8컷)"
  }
 ]
