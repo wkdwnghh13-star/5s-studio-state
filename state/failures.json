@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-20T18:10:10+09:00",
+ "updated_at": "2026-12-20T18:45:37+09:00",
  "items": [
   {
    "id": "issue:20261220180648",
@@ -30,6 +30,36 @@
    "reason": "RuntimeError: 모든 후보 실패: pixabay:134872: 디스크 공간 부족: [WinError 87] 매개 변수가 틀립니다: 'C:\\\\actions-runner\\\\_work\\\\5s-studio-cloud\\\\5s-studio-cloud\\\\data\\\\clips\\\\pixabay",
    "fp": "runtimeerror:모든후보실패:pixabay::디스크공간부족:[winerror]매개변수가틀립니다:'c:\\\\actions-runner\\\\_work\\\\s-studio-cloud\\\\s-studio-cloud\\\\data\\\\clips\\\\pixabay:.mp.part'->'c:\\\\action",
    "detail": "RuntimeError: 모든 후보 실패: pixabay:134872: 디스크 공간 부족: [WinError 87] 매개 변수가 틀립니다: 'C:\\\\actions-runner\\\\_work\\\\5s-studio-cloud\\\\5s-studio-cloud\\\\data\\\\clips\\\\pixabay:134872.mp4.part' -> 'C:\\\\actions-runner\\\\_work\\\\5s-studio-cloud\\\\5s-studio-cloud\\\\data\\\\clips\\\\pixabay:134872.mp4' | pixabay:3176: 디스크 공간 부족: [WinError 8",
+   "job_id": "",
+   "seen": false
+  },
+  {
+   "id": "accident:20261220184535",
+   "channel": "accident",
+   "channel_name": "그날의 사고",
+   "slot": "manual",
+   "slot_at": "manual",
+   "at": "2026-12-20T18:45:35+09:00",
+   "title": "1970년 볼라 사이클론",
+   "kind": "render",
+   "reason": "NameError: name '_write_fallback_note' is not defined",
+   "fp": "nameerror:name'_write_fallback_note'isnotdefined",
+   "detail": "NameError: name '_write_fallback_note' is not defined",
+   "job_id": "261220-184223-hbig",
+   "seen": false
+  },
+  {
+   "id": "accident:20261220184537",
+   "channel": "accident",
+   "channel_name": "그날의 사고",
+   "slot": "20261220-07:00",
+   "slot_at": "20261220 07:00",
+   "at": "2026-12-20T18:45:37+09:00",
+   "title": "2013년 태풍 하이옌",
+   "kind": "render",
+   "reason": "NameError: name '_write_fallback_note' is not defined",
+   "fp": "nameerror:name'_write_fallback_note'isnotdefined",
+   "detail": "NameError: name '_write_fallback_note' is not defined",
    "job_id": "",
    "seen": false
   }
