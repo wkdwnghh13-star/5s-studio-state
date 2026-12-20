@@ -1731,5 +1731,33 @@
   "comment_text": "경보 체계가 없었던 그날, 바다는 모든 것을 삼켰습니다.",
   "comment_error": "HTTP 403: {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"The comment thread could not be created due to insufficient permissions. The request might not be properly authorized.\",\n    \"errors\": [\n      {\n        \"message\": \"The comment thread could not be created due to insufficient permissions. The request mi",
   "comment_pin": ""
+ },
+ {
+  "at": "2026-12-20T18:04:45+09:00",
+  "channel": "knowledge",
+  "release_tag": "",
+  "title": "1964 키티 제노비스 살인 사건의 기록",
+  "topic": "군중 속에서 판단이 사라지는 심리",
+  "privacy": "public",
+  "video_id": "fp9mlWH2Fp0",
+  "url": "https://youtube.com/shorts/fp9mlWH2Fp0",
+  "thumbnail": false,
+  "status": "uploaded",
+  "upload_status": "uploaded",
+  "publish_at": "",
+  "slot": "20261220-07:00",
+  "direct_match_pct": 50,
+  "direct_match_cuts": 4,
+  "total_cuts": 8,
+  "direct_match_label": "직결 50% (4/8컷)",
+  "containsSyntheticMedia": false,
+  "ai_generated_label": "not_required",
+  "synthetic_ack": "",
+  "synthetic_checklist": [],
+  "comment_status": "posted",
+  "comment_id": "UgwabHNuDLGWOVhRyYp4AaABAg",
+  "comment_text": "목격자가 많을수록 도움은 멀어지는 이유가 무엇일까요?",
+  "comment_error": "",
+  "comment_pin": "studio_only"
  }
 ]

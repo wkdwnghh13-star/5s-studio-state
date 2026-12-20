@@ -1,11 +1,193 @@
 {
- "updated_at": "2026-12-19T05:16:46+00:00",
+ "updated_at": "2026-12-20T09:12:53+00:00",
  "count": {
-  "clips": 1570,
-  "topics": 260,
-  "youtube": 50
+  "clips": 1593,
+  "topics": 266,
+  "youtube": 0
  },
  "clips": [
+  {
+   "id": "starter_01_10531835",
+   "source": "starter",
+   "query": "Panmunjom border guards 1970s",
+   "times": 62,
+   "used_at": "2026-12-20T18:11:22+09:00"
+  },
+  {
+   "id": "real_commons_43072478f0",
+   "source": "real",
+   "query": "Seoul apartment gate delivery motorcycle",
+   "times": 1,
+   "used_at": "2026-12-20T18:11:00+09:00"
+  },
+  {
+   "id": "starter_10_16500096",
+   "source": "starter",
+   "query": "Cheongdamdong apartment building Seoul",
+   "times": 11,
+   "used_at": "2026-12-20T18:09:23+09:00"
+  },
+  {
+   "id": "starter_16_5138856",
+   "source": "starter",
+   "query": "Los Angeles 1940s vintage downtown street",
+   "times": 4,
+   "used_at": "2026-12-20T18:05:58+09:00"
+  },
+  {
+   "id": "real_commons_1949ea88ac",
+   "source": "real",
+   "query": "The New York Times",
+   "times": 1,
+   "used_at": "2026-12-20T17:58:18+09:00"
+  },
+  {
+   "id": "real_commons_0af7d1574f",
+   "source": "real",
+   "query": "Kitty Genovese",
+   "times": 1,
+   "used_at": "2026-12-20T17:57:36+09:00"
+  },
+  {
+   "id": "real_commons_ffcf36cf15",
+   "source": "real",
+   "query": "Kew Gardens Queens",
+   "times": 1,
+   "used_at": "2026-12-20T17:57:33+09:00"
+  },
+  {
+   "id": "real_commons_7c8a853351",
+   "source": "real",
+   "query": "courtroom 1960s trial",
+   "times": 1,
+   "used_at": "2026-12-20T17:57:19+09:00"
+  },
+  {
+   "id": "wmv_22a3195019",
+   "source": "commons_video",
+   "query": "New York Times newspaper 1964 archive",
+   "times": 1,
+   "used_at": "2026-12-20T17:56:59+09:00"
+  },
+  {
+   "id": "wmv_d224ccf53f",
+   "source": "commons_video",
+   "query": "crowd street Manhattan 1960s",
+   "times": 1,
+   "used_at": "2026-12-20T17:56:51+09:00"
+  },
+  {
+   "id": "real_commons_8e30f39ca3",
+   "source": "real",
+   "query": "vintage telephone rotary dial",
+   "times": 1,
+   "used_at": "2026-12-20T17:56:22+09:00"
+  },
+  {
+   "id": "real_commons_d9ed958989",
+   "source": "real",
+   "query": "apartment building window view 1960s",
+   "times": 1,
+   "used_at": "2026-12-20T17:56:03+09:00"
+  },
+  {
+   "id": "real_commons_ffd74cee00",
+   "source": "real",
+   "query": "Kitty Genovese portrait photograph",
+   "times": 1,
+   "used_at": "2026-12-20T17:55:41+09:00"
+  },
+  {
+   "id": "real_commons_400b38c4a8",
+   "source": "real",
+   "query": "Kew Gardens Queens 1964 street",
+   "times": 1,
+   "used_at": "2026-12-20T17:55:33+09:00"
+  },
+  {
+   "id": "real_commons_babfac1459",
+   "source": "real",
+   "query": "Kitty Genovese case archive",
+   "times": 1,
+   "used_at": "2026-12-20T17:55:18+09:00"
+  },
+  {
+   "id": "real_commons_1b0f545f90",
+   "source": "real",
+   "query": "Paris archive building",
+   "times": 1,
+   "used_at": "2026-12-20T17:45:40+09:00"
+  },
+  {
+   "id": "real_commons_23d124835b",
+   "source": "real",
+   "query": "laboratory equipment",
+   "times": 1,
+   "used_at": "2026-12-20T17:45:20+09:00"
+  },
+  {
+   "id": "real_commons_993791b2b8",
+   "source": "real",
+   "query": "scientific journal",
+   "times": 1,
+   "used_at": "2026-12-20T17:45:05+09:00"
+  },
+  {
+   "id": "real_commons_c4df3b5503",
+   "source": "real",
+   "query": "test tube rack",
+   "times": 1,
+   "used_at": "2026-12-20T17:44:50+09:00"
+  },
+  {
+   "id": "wmv_4acdef9354",
+   "source": "commons_video",
+   "query": "Paris research institute archive",
+   "times": 1,
+   "used_at": "2026-12-20T17:44:13+09:00"
+  },
+  {
+   "id": "real_commons_c114a8dc2b",
+   "source": "real",
+   "query": "human saliva glands diagram",
+   "times": 1,
+   "used_at": "2026-12-20T17:43:55+09:00"
+  },
+  {
+   "id": "real_commons_d6b1b5a616",
+   "source": "real",
+   "query": "pharmacology lab glassware",
+   "times": 1,
+   "used_at": "2026-12-20T17:43:35+09:00"
+  },
+  {
+   "id": "real_commons_cf6fcb07e3",
+   "source": "real",
+   "query": "laboratory animal testing",
+   "times": 1,
+   "used_at": "2026-12-20T17:43:12+09:00"
+  },
+  {
+   "id": "real_commons_399cf934cd",
+   "source": "real",
+   "query": "scientific journal paper",
+   "times": 1,
+   "used_at": "2026-12-20T17:42:48+09:00"
+  },
+  {
+   "id": "real_commons_23b6c2daba",
+   "source": "real",
+   "query": "peptide structure model",
+   "times": 1,
+   "used_at": "2026-12-20T17:42:22+09:00"
+  },
+  {
+   "id": "real_commons_806977318c",
+   "source": "real",
+   "query": "Institut Pasteur laboratory",
+   "times": 1,
+   "used_at": "2026-12-20T17:41:02+09:00"
+  },
   {
    "id": "real_commons_8c681f2481",
    "source": "real",
@@ -378,13 +560,6 @@
    "used_at": "2026-12-12T01:19:41+00:00"
   },
   {
-   "id": "starter_01_10531835",
-   "source": "starter",
-   "query": "Panmunjom border guards 1970s",
-   "times": 59,
-   "used_at": "2026-12-12T01:19:39+00:00"
-  },
-  {
    "id": "pixabay:64382",
    "source": "pixabay",
    "query": "Austin police 1966",
@@ -754,13 +929,6 @@
    "query": "Lorraine Motel balcony archive",
    "times": 1,
    "used_at": "2026-12-12T00:03:05+00:00"
-  },
-  {
-   "id": "starter_10_16500096",
-   "source": "starter",
-   "query": "Cheongdamdong apartment building Seoul",
-   "times": 10,
-   "used_at": "2026-12-12T00:02:23+00:00"
   },
   {
    "id": "wmi_26c4adedb5",
@@ -1153,13 +1321,6 @@
    "query": "1960s pickup truck road",
    "times": 1,
    "used_at": "2026-12-11T00:24:57+00:00"
-  },
-  {
-   "id": "starter_16_5138856",
-   "source": "starter",
-   "query": "Los Angeles 1940s vintage downtown street",
-   "times": 3,
-   "used_at": "2026-12-11T00:24:34+00:00"
   },
   {
    "id": "real_commons_3f3ef7d21a",
@@ -14231,6 +14392,30 @@
   {
    "title": "모나리자는 어떻게 루브르를 빠져나갔을까 · 1911 모나리자 도난 사건",
    "channel": "crime"
+  },
+  {
+   "title": "사람의 침 속에 숨겨진 천연 진통제 오피르핀 · 2006년 오피르핀 발견 사건",
+   "channel": "knowledge"
+  },
+  {
+   "title": "1964 키티 제노비스 살인 사건의 기록",
+   "channel": "knowledge"
+  },
+  {
+   "title": "200억 기부한 장나라, 정작 내 집 대출 23년 · 2024 배우 장나라 자산 관리 및 기부 보도",
+   "channel": "issue"
+  },
+  {
+   "title": "실손보험료 8~9% 인상, 내 지갑은 버틸 수 있을까 · 2026년 실손의료보험 및 자동차보험료 인상",
+   "channel": "issue"
+  },
+  {
+   "title": "중간고사 1·2등이 기말고사 공동 꼴찌 · 2026 연세대 AI 커닝 의혹 · 2026 연세대 공학화학 및 실험(2) AI 커닝 의혹",
+   "channel": "issue"
+  },
+  {
+   "title": "배달 오토바이 막은 아파트, 21일 국토부가 꺼낸 묘수 · 2026 아파트 단지 내 배달 오토바이 출입 제한 갈등",
+   "channel": "issue"
   }
  ],
  "keywords": [
@@ -14393,40 +14578,33 @@
   "흐른다"
  ],
  "youtube": {
-  "updated_at": "2026-12-05T06:56:58+00:00",
-  "total": 50,
+  "updated_at": "2026-12-20T08:39:20+00:00",
+  "total": 0,
   "channels": {
    "just5s": {
     "name": "Just 5 Seconds",
     "channel_id": "UCNwVqTbGT8a63zwOHwJAswg",
-    "count": 1,
-    "last_upload_at": "2026-12-04T17:01:29+09:00",
-    "last_upload_title": "No Oxygen for 5 Seconds"
+    "count": 0,
+    "last_upload_at": "",
+    "last_upload_title": ""
    },
    "knowledge": {
     "name": "1분 잡지식",
     "channel_id": "UCnUe2-KZCBal9DCr4fc6xIQ",
-    "count": 22,
-    "last_upload_at": "2026-12-05T15:17:34+09:00",
-    "last_upload_title": "구름 위에서 먹는 기내식이 맛없는 이유 #shorts"
+    "count": 0,
+    "last_upload_at": "",
+    "last_upload_title": ""
    },
    "crime": {
     "name": "그날의 범죄",
     "channel_id": "UChPzFglZ9QRBg0T_QVSMlVA",
-    "count": 16,
-    "last_upload_at": "2026-12-05T07:17:55+09:00",
-    "last_upload_title": "최고 승률 팀이 일부러 졌습니다 | 1919 블랙삭스 스캔들"
+    "count": 0,
+    "last_upload_at": "",
+    "last_upload_title": ""
    },
    "issue": {
     "name": "1분 이슈",
     "channel_id": "UCT27DvbjhlOLNmg95KUq9Xw",
-    "count": 11,
-    "last_upload_at": "2026-12-05T14:36:44+09:00",
-    "last_upload_title": "우리가 먹는 바나나에 씨가 없는 충격적 이유 #shorts"
-   },
-   "accident": {
-    "name": "그날의 사고",
-    "channel_id": "UCvoXvuRajv5Oe0gZtMaO6g",
     "count": 0,
     "last_upload_at": "",
     "last_upload_title": ""

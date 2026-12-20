@@ -1,24 +1,24 @@
 {
  "channels": {
   "knowledge": {
-   "videos": 41,
-   "pairs": 4
+   "videos": 70,
+   "pairs": 45
   },
   "crime": {
-   "videos": 32,
-   "pairs": 3
+   "videos": 64,
+   "pairs": 10
   },
   "issue": {
-   "videos": 28,
-   "pairs": 0
+   "videos": 48,
+   "pairs": 23
   },
   "accident": {
-   "videos": 16,
-   "pairs": 3
+   "videos": 45,
+   "pairs": 8
   },
   "just5s": {
-   "videos": 3,
-   "pairs": 0
+   "videos": 7,
+   "pairs": 10
   }
  },
  "pairs": [
@@ -47,6 +47,26 @@
   },
   {
    "a": {
+    "video_id": "QhdVlYv3v-4",
+    "title": "침 속에 숨겨진 진통제 · 2006 오피오이드 펩타이드 오피르핀 발견",
+    "at": "2026-12-09T07:00:00+09:00",
+    "source": "uploads",
+    "topic": ""
+   },
+   "b": {
+    "video_id": "cetJKmqqnFk",
+    "title": "1973년 하버드에서 발견된 천연 진통제의 비밀 · 1973 하버드 대학교 신경과학 연구실 엔돌핀 발견 사건",
+    "at": "2026-12-08T22:00:00Z",
+    "source": "api",
+    "topic": ""
+   },
+   "key": [
+    "E:침속천연진통제"
+   ],
+   "channel": "knowledge"
+  },
+  {
+   "a": {
     "video_id": "zgfBHQM3tU0",
     "title": "엘리자베스 로프투스의 기억 왜곡 실험 · 1974 엘리자베스 로프투스의 자동차 충돌 기억 왜곡 실험",
     "at": "2026-12-10T17:00:00+09:00",
@@ -56,36 +76,13 @@
    "b": {
     "video_id": "vk1-d7yW5us",
     "title": "사진 찍으면 그 그림은 기억에서 지워집니다 | 미술관 실험 | 1분 잡지식 #shorts",
-    "at": "2026-12-03T07:15:06+09:00",
-    "source": "yt_rss",
+    "at": "2026-12-02T22:15:06Z",
+    "source": "api",
     "topic": ""
    },
    "key": [
     "기억",
     "실험"
-   ],
-   "channel": "knowledge"
-  },
-  {
-   "a": {
-    "video_id": "3e8adTCafpo",
-    "title": "잭 휘태커, 3억 1500만 달러 복권이 부른 비극 · 2002 잭 휘태커 복권 당첨 파산 사건",
-    "at": "2026-12-11T17:00:00+09:00",
-    "source": "uploads",
-    "topic": ""
-   },
-   "b": {
-    "video_id": "",
-    "title": "2002년 잭 휘태커의 3억 달러 복권 당첨 비극 · 2002 잭 휘태커 복권 당첨 파산 사건",
-    "at": "2026-12-12T00:53:50+00:00",
-    "source": "history",
-    "topic": "복권 1등이 3년 뒤 파산한 기록"
-   },
-   "key": [
-    "당첨",
-    "복권",
-    "파산",
-    "휘태커"
    ],
    "channel": "knowledge"
   },
@@ -100,8 +97,8 @@
    "b": {
     "video_id": "vk1-d7yW5us",
     "title": "사진 찍으면 그 그림은 기억에서 지워집니다 | 미술관 실험 | 1분 잡지식 #shorts",
-    "at": "2026-12-03T07:15:06+09:00",
-    "source": "yt_rss",
+    "at": "2026-12-02T22:15:06Z",
+    "source": "api",
     "topic": ""
    },
    "key": [
@@ -109,6 +106,919 @@
     "실험"
    ],
    "channel": "knowledge"
+  },
+  {
+   "a": {
+    "video_id": "Wy4kxZttUPI",
+    "title": "33만 킬로미터에서 산소 탱크가 터졌다 · 1970 아폴로 13호",
+    "at": "2026-12-19T08:00:02Z",
+    "source": "api",
+    "topic": ""
+   },
+   "b": {
+    "video_id": "0n3hpuvlCvI",
+    "title": "달이 매년 3.8cm 멀어진다? 하루가 길어지는 진짜 이유 | 1분 잡지식",
+    "at": "2026-12-01T08:00:04Z",
+    "source": "api",
+    "topic": ""
+   },
+   "key": [
+    "아폴",
+    "지구"
+   ],
+   "channel": "knowledge"
+  },
+  {
+   "a": {
+    "video_id": "Wy4kxZttUPI",
+    "title": "33만 킬로미터에서 산소 탱크가 터졌다 · 1970 아폴로 13호",
+    "at": "2026-12-19T08:00:02Z",
+    "source": "api",
+    "topic": ""
+   },
+   "b": {
+    "video_id": "i6vtUU37_Ng",
+    "title": "18시간 안 내림, 싱가포르→뉴욕 15,349km 직항 | 1분 잡지식 #shorts",
+    "at": "2026-11-29T11:35:32Z",
+    "source": "api",
+    "topic": ""
+   },
+   "key": [
+    "연료",
+    "지구",
+    "타고"
+   ],
+   "channel": "knowledge"
+  },
+  {
+   "a": {
+    "video_id": "o0Rap0EbXro",
+    "title": "고장 난 우주정거장을 사람이 고쳤다 · 1973 스카이랩",
+    "at": "2026-12-18T09:11:17Z",
+    "source": "api",
+    "topic": ""
+   },
+   "b": {
+    "video_id": "QBuRCyR1uC8",
+    "title": "손가락만 한 새우가 4,700도를 만든다? 태양 표면에 맞먹는 순간 | 1분 잡지식 #shorts",
+    "at": "2026-11-27T22:00:24Z",
+    "source": "api",
+    "topic": ""
+   },
+   "key": [
+    "온도",
+    "하나"
+   ],
+   "channel": "knowledge"
+  },
+  {
+   "a": {
+    "video_id": "DTURRGw-Tfg",
+    "title": "인류가 처음 달에서 지구를 봤다 · 1968 아폴로 8호",
+    "at": "2026-12-18T09:11:08Z",
+    "source": "api",
+    "topic": ""
+   },
+   "b": {
+    "video_id": "0n3hpuvlCvI",
+    "title": "달이 매년 3.8cm 멀어진다? 하루가 길어지는 진짜 이유 | 1분 잡지식",
+    "at": "2026-12-01T08:00:04Z",
+    "source": "api",
+    "topic": ""
+   },
+   "key": [
+    "아폴",
+    "지구"
+   ],
+   "channel": "knowledge"
+  },
+  {
+   "a": {
+    "video_id": "Zr7QE5ydztM",
+    "title": "발사대에서 터진 위성 뒤에 미국의 첫 위성이 있었다 · 1958 뱅가드",
+    "at": "2026-12-18T09:11:01Z",
+    "source": "api",
+    "topic": ""
+   },
+   "b": {
+    "video_id": "0n3hpuvlCvI",
+    "title": "달이 매년 3.8cm 멀어진다? 하루가 길어지는 진짜 이유 | 1분 잡지식",
+    "at": "2026-12-01T08:00:04Z",
+    "source": "api",
+    "topic": ""
+   },
+   "key": [
+    "뒤에",
+    "지구"
+   ],
+   "channel": "knowledge"
+  },
+  {
+   "a": {
+    "video_id": "Zr7QE5ydztM",
+    "title": "발사대에서 터진 위성 뒤에 미국의 첫 위성이 있었다 · 1958 뱅가드",
+    "at": "2026-12-18T09:11:01Z",
+    "source": "api",
+    "topic": ""
+   },
+   "b": {
+    "video_id": "SL6s1AtgQ5A",
+    "title": "땅에 한 번도 안 닿는 32,090km 바닷길 vs 시차 21시간 3.8km 바다 #shorts",
+    "at": "2026-11-26T22:08:24Z",
+    "source": "api",
+    "topic": ""
+   },
+   "key": [
+    "미국",
+    "지구"
+   ],
+   "channel": "knowledge"
+  },
+  {
+   "a": {
+    "video_id": "SHnY7O-NedU",
+    "title": "4,800km 밖에서 들린 소리 · 1883 크라카토아",
+    "at": "2026-12-18T08:00:34Z",
+    "source": "api",
+    "topic": ""
+   },
+   "b": {
+    "video_id": "MvaSio6liuM",
+    "title": "사하라에서 하마 뼈가 쏟아졌습니다, 6000년 전 초록 초원의 흔적 | 1분 잡지식 #shorts",
+    "at": "2026-12-01T22:00:21Z",
+    "source": "api",
+    "topic": ""
+   },
+   "key": [
+    "남아",
+    "있습니다"
+   ],
+   "channel": "knowledge"
+  },
+  {
+   "a": {
+    "video_id": "SHnY7O-NedU",
+    "title": "4,800km 밖에서 들린 소리 · 1883 크라카토아",
+    "at": "2026-12-18T08:00:34Z",
+    "source": "api",
+    "topic": ""
+   },
+   "b": {
+    "video_id": "0n3hpuvlCvI",
+    "title": "달이 매년 3.8cm 멀어진다? 하루가 길어지는 진짜 이유 | 1분 잡지식",
+    "at": "2026-12-01T08:00:04Z",
+    "source": "api",
+    "topic": ""
+   },
+   "key": [
+    "있습니다",
+    "지구"
+   ],
+   "channel": "knowledge"
+  },
+  {
+   "a": {
+    "video_id": "SHnY7O-NedU",
+    "title": "4,800km 밖에서 들린 소리 · 1883 크라카토아",
+    "at": "2026-12-18T08:00:34Z",
+    "source": "api",
+    "topic": ""
+   },
+   "b": {
+    "video_id": "A0CMiU3_i80",
+    "title": "에스컬레이터만 3분? 세계에서 가장 깊은 지하철역 | 1분 잡지식",
+    "at": "2026-11-27T02:20:26Z",
+    "source": "api",
+    "topic": ""
+   },
+   "key": [
+    "있습니다",
+    "지구"
+   ],
+   "channel": "knowledge"
+  },
+  {
+   "a": {
+    "video_id": "xtjdDSNSJgg",
+    "title": "1만 916미터, 9,000에서 창문이 갈라졌다 · 1960 트리에스테",
+    "at": "2026-12-17T22:00:33Z",
+    "source": "api",
+    "topic": ""
+   },
+   "b": {
+    "video_id": "QBuRCyR1uC8",
+    "title": "손가락만 한 새우가 4,700도를 만든다? 태양 표면에 맞먹는 순간 | 1분 잡지식 #shorts",
+    "at": "2026-11-27T22:00:24Z",
+    "source": "api",
+    "topic": ""
+   },
+   "key": [
+    "소리",
+    "작은"
+   ],
+   "channel": "knowledge"
+  },
+  {
+   "a": {
+    "video_id": "xtjdDSNSJgg",
+    "title": "1만 916미터, 9,000에서 창문이 갈라졌다 · 1960 트리에스테",
+    "at": "2026-12-17T22:00:33Z",
+    "source": "api",
+    "topic": ""
+   },
+   "b": {
+    "video_id": "A0CMiU3_i80",
+    "title": "에스컬레이터만 3분? 세계에서 가장 깊은 지하철역 | 1분 잡지식",
+    "at": "2026-11-27T02:20:26Z",
+    "source": "api",
+    "topic": ""
+   },
+   "key": [
+    "깊은",
+    "다음",
+    "지구"
+   ],
+   "channel": "knowledge"
+  },
+  {
+   "a": {
+    "video_id": "JWd9kR3Ib4Y",
+    "title": "새벽 두 시에 보낸 문자가 아침에 창피한 이유 | 1분 잡지식 #shorts",
+    "at": "2026-12-03T08:00:04Z",
+    "source": "api",
+    "topic": ""
+   },
+   "b": {
+    "video_id": "vk1-d7yW5us",
+    "title": "사진 찍으면 그 그림은 기억에서 지워집니다 | 미술관 실험 | 1분 잡지식 #shorts",
+    "at": "2026-12-02T22:15:06Z",
+    "source": "api",
+    "topic": ""
+   },
+   "key": [
+    "injoonneural",
+    "내레이션",
+    "음성",
+    "합성"
+   ],
+   "channel": "knowledge"
+  },
+  {
+   "a": {
+    "video_id": "JWd9kR3Ib4Y",
+    "title": "새벽 두 시에 보낸 문자가 아침에 창피한 이유 | 1분 잡지식 #shorts",
+    "at": "2026-12-03T08:00:04Z",
+    "source": "api",
+    "topic": ""
+   },
+   "b": {
+    "video_id": "MvaSio6liuM",
+    "title": "사하라에서 하마 뼈가 쏟아졌습니다, 6000년 전 초록 초원의 흔적 | 1분 잡지식 #shorts",
+    "at": "2026-12-01T22:00:21Z",
+    "source": "api",
+    "topic": ""
+   },
+   "key": [
+    "내레이션",
+    "음성",
+    "합성"
+   ],
+   "channel": "knowledge"
+  },
+  {
+   "a": {
+    "video_id": "JWd9kR3Ib4Y",
+    "title": "새벽 두 시에 보낸 문자가 아침에 창피한 이유 | 1분 잡지식 #shorts",
+    "at": "2026-12-03T08:00:04Z",
+    "source": "api",
+    "topic": ""
+   },
+   "b": {
+    "video_id": "0n3hpuvlCvI",
+    "title": "달이 매년 3.8cm 멀어진다? 하루가 길어지는 진짜 이유 | 1분 잡지식",
+    "at": "2026-12-01T08:00:04Z",
+    "source": "api",
+    "topic": ""
+   },
+   "key": [
+    "음성",
+    "합성"
+   ],
+   "channel": "knowledge"
+  },
+  {
+   "a": {
+    "video_id": "JWd9kR3Ib4Y",
+    "title": "새벽 두 시에 보낸 문자가 아침에 창피한 이유 | 1분 잡지식 #shorts",
+    "at": "2026-12-03T08:00:04Z",
+    "source": "api",
+    "topic": ""
+   },
+   "b": {
+    "video_id": "KJrGo4gJGgs",
+    "title": "바닷물 1리터에 바이러스 100억 개, 바다의 진짜 주인 | 1분 잡지식 #shorts",
+    "at": "2026-11-30T22:00:39Z",
+    "source": "api",
+    "topic": ""
+   },
+   "key": [
+    "음성",
+    "합성"
+   ],
+   "channel": "knowledge"
+  },
+  {
+   "a": {
+    "video_id": "JWd9kR3Ib4Y",
+    "title": "새벽 두 시에 보낸 문자가 아침에 창피한 이유 | 1분 잡지식 #shorts",
+    "at": "2026-12-03T08:00:04Z",
+    "source": "api",
+    "topic": ""
+   },
+   "b": {
+    "video_id": "F-X9KX9cCqs",
+    "title": "바다보다 낮은 땅 26%, 네덜란드는 어떻게 버텼나 | 1분 잡지식 #shorts",
+    "at": "2026-11-29T22:00:24Z",
+    "source": "api",
+    "topic": ""
+   },
+   "key": [
+    "음성",
+    "합성"
+   ],
+   "channel": "knowledge"
+  },
+  {
+   "a": {
+    "video_id": "vk1-d7yW5us",
+    "title": "사진 찍으면 그 그림은 기억에서 지워집니다 | 미술관 실험 | 1분 잡지식 #shorts",
+    "at": "2026-12-02T22:15:06Z",
+    "source": "api",
+    "topic": ""
+   },
+   "b": {
+    "video_id": "MvaSio6liuM",
+    "title": "사하라에서 하마 뼈가 쏟아졌습니다, 6000년 전 초록 초원의 흔적 | 1분 잡지식 #shorts",
+    "at": "2026-12-01T22:00:21Z",
+    "source": "api",
+    "topic": ""
+   },
+   "key": [
+    "내레이션",
+    "음성",
+    "자체",
+    "주아체"
+   ],
+   "channel": "knowledge"
+  },
+  {
+   "a": {
+    "video_id": "vk1-d7yW5us",
+    "title": "사진 찍으면 그 그림은 기억에서 지워집니다 | 미술관 실험 | 1분 잡지식 #shorts",
+    "at": "2026-12-02T22:15:06Z",
+    "source": "api",
+    "topic": ""
+   },
+   "b": {
+    "video_id": "0n3hpuvlCvI",
+    "title": "달이 매년 3.8cm 멀어진다? 하루가 길어지는 진짜 이유 | 1분 잡지식",
+    "at": "2026-12-01T08:00:04Z",
+    "source": "api",
+    "topic": ""
+   },
+   "key": [
+    "음성",
+    "합성"
+   ],
+   "channel": "knowledge"
+  },
+  {
+   "a": {
+    "video_id": "vk1-d7yW5us",
+    "title": "사진 찍으면 그 그림은 기억에서 지워집니다 | 미술관 실험 | 1분 잡지식 #shorts",
+    "at": "2026-12-02T22:15:06Z",
+    "source": "api",
+    "topic": ""
+   },
+   "b": {
+    "video_id": "KJrGo4gJGgs",
+    "title": "바닷물 1리터에 바이러스 100억 개, 바다의 진짜 주인 | 1분 잡지식 #shorts",
+    "at": "2026-11-30T22:00:39Z",
+    "source": "api",
+    "topic": ""
+   },
+   "key": [
+    "음성",
+    "주아체",
+    "폰트",
+    "합성"
+   ],
+   "channel": "knowledge"
+  },
+  {
+   "a": {
+    "video_id": "vk1-d7yW5us",
+    "title": "사진 찍으면 그 그림은 기억에서 지워집니다 | 미술관 실험 | 1분 잡지식 #shorts",
+    "at": "2026-12-02T22:15:06Z",
+    "source": "api",
+    "topic": ""
+   },
+   "b": {
+    "video_id": "F-X9KX9cCqs",
+    "title": "바다보다 낮은 땅 26%, 네덜란드는 어떻게 버텼나 | 1분 잡지식 #shorts",
+    "at": "2026-11-29T22:00:24Z",
+    "source": "api",
+    "topic": ""
+   },
+   "key": [
+    "라이선스",
+    "오픈",
+    "음성",
+    "자체"
+   ],
+   "channel": "knowledge"
+  },
+  {
+   "a": {
+    "video_id": "vk1-d7yW5us",
+    "title": "사진 찍으면 그 그림은 기억에서 지워집니다 | 미술관 실험 | 1분 잡지식 #shorts",
+    "at": "2026-12-02T22:15:06Z",
+    "source": "api",
+    "topic": ""
+   },
+   "b": {
+    "video_id": "PSIjaj2EtUI",
+    "title": "우주에서 울면 눈물이 안 흐른다? 물방울이 눈에 붙는 이유 | 1분 잡지식 #shorts",
+    "at": "2026-11-27T18:16:02Z",
+    "source": "api",
+    "topic": ""
+   },
+   "key": [
+    "라이선스",
+    "오픈",
+    "주아체",
+    "폰트"
+   ],
+   "channel": "knowledge"
+  },
+  {
+   "a": {
+    "video_id": "vk1-d7yW5us",
+    "title": "사진 찍으면 그 그림은 기억에서 지워집니다 | 미술관 실험 | 1분 잡지식 #shorts",
+    "at": "2026-12-02T22:15:06Z",
+    "source": "api",
+    "topic": ""
+   },
+   "b": {
+    "video_id": "SL6s1AtgQ5A",
+    "title": "땅에 한 번도 안 닿는 32,090km 바닷길 vs 시차 21시간 3.8km 바다 #shorts",
+    "at": "2026-11-26T22:08:24Z",
+    "source": "api",
+    "topic": ""
+   },
+   "key": [
+    "자체",
+    "폰트",
+    "합성"
+   ],
+   "channel": "knowledge"
+  },
+  {
+   "a": {
+    "video_id": "MvaSio6liuM",
+    "title": "사하라에서 하마 뼈가 쏟아졌습니다, 6000년 전 초록 초원의 흔적 | 1분 잡지식 #shorts",
+    "at": "2026-12-01T22:00:21Z",
+    "source": "api",
+    "topic": ""
+   },
+   "b": {
+    "video_id": "0n3hpuvlCvI",
+    "title": "달이 매년 3.8cm 멀어진다? 하루가 길어지는 진짜 이유 | 1분 잡지식",
+    "at": "2026-12-01T08:00:04Z",
+    "source": "api",
+    "topic": ""
+   },
+   "key": [
+    "음성",
+    "있습니다",
+    "합성"
+   ],
+   "channel": "knowledge"
+  },
+  {
+   "a": {
+    "video_id": "MvaSio6liuM",
+    "title": "사하라에서 하마 뼈가 쏟아졌습니다, 6000년 전 초록 초원의 흔적 | 1분 잡지식 #shorts",
+    "at": "2026-12-01T22:00:21Z",
+    "source": "api",
+    "topic": ""
+   },
+   "b": {
+    "video_id": "KJrGo4gJGgs",
+    "title": "바닷물 1리터에 바이러스 100억 개, 바다의 진짜 주인 | 1분 잡지식 #shorts",
+    "at": "2026-11-30T22:00:39Z",
+    "source": "api",
+    "topic": ""
+   },
+   "key": [
+    "음성",
+    "주아체",
+    "폰트",
+    "합성"
+   ],
+   "channel": "knowledge"
+  },
+  {
+   "a": {
+    "video_id": "MvaSio6liuM",
+    "title": "사하라에서 하마 뼈가 쏟아졌습니다, 6000년 전 초록 초원의 흔적 | 1분 잡지식 #shorts",
+    "at": "2026-12-01T22:00:21Z",
+    "source": "api",
+    "topic": ""
+   },
+   "b": {
+    "video_id": "F-X9KX9cCqs",
+    "title": "바다보다 낮은 땅 26%, 네덜란드는 어떻게 버텼나 | 1분 잡지식 #shorts",
+    "at": "2026-11-29T22:00:24Z",
+    "source": "api",
+    "topic": ""
+   },
+   "key": [
+    "음성",
+    "자체",
+    "주아체",
+    "폰트"
+   ],
+   "channel": "knowledge"
+  },
+  {
+   "a": {
+    "video_id": "MvaSio6liuM",
+    "title": "사하라에서 하마 뼈가 쏟아졌습니다, 6000년 전 초록 초원의 흔적 | 1분 잡지식 #shorts",
+    "at": "2026-12-01T22:00:21Z",
+    "source": "api",
+    "topic": ""
+   },
+   "b": {
+    "video_id": "PSIjaj2EtUI",
+    "title": "우주에서 울면 눈물이 안 흐른다? 물방울이 눈에 붙는 이유 | 1분 잡지식 #shorts",
+    "at": "2026-11-27T18:16:02Z",
+    "source": "api",
+    "topic": ""
+   },
+   "key": [
+    "자막",
+    "주아체",
+    "폰트"
+   ],
+   "channel": "knowledge"
+  },
+  {
+   "a": {
+    "video_id": "MvaSio6liuM",
+    "title": "사하라에서 하마 뼈가 쏟아졌습니다, 6000년 전 초록 초원의 흔적 | 1분 잡지식 #shorts",
+    "at": "2026-12-01T22:00:21Z",
+    "source": "api",
+    "topic": ""
+   },
+   "b": {
+    "video_id": "SL6s1AtgQ5A",
+    "title": "땅에 한 번도 안 닿는 32,090km 바닷길 vs 시차 21시간 3.8km 바다 #shorts",
+    "at": "2026-11-26T22:08:24Z",
+    "source": "api",
+    "topic": ""
+   },
+   "key": [
+    "자체",
+    "폰트",
+    "합성"
+   ],
+   "channel": "knowledge"
+  },
+  {
+   "a": {
+    "video_id": "0n3hpuvlCvI",
+    "title": "달이 매년 3.8cm 멀어진다? 하루가 길어지는 진짜 이유 | 1분 잡지식",
+    "at": "2026-12-01T08:00:04Z",
+    "source": "api",
+    "topic": ""
+   },
+   "b": {
+    "video_id": "KJrGo4gJGgs",
+    "title": "바닷물 1리터에 바이러스 100억 개, 바다의 진짜 주인 | 1분 잡지식 #shorts",
+    "at": "2026-11-30T22:00:39Z",
+    "source": "api",
+    "topic": ""
+   },
+   "key": [
+    "edge",
+    "나레이션",
+    "음성",
+    "직접"
+   ],
+   "channel": "knowledge"
+  },
+  {
+   "a": {
+    "video_id": "0n3hpuvlCvI",
+    "title": "달이 매년 3.8cm 멀어진다? 하루가 길어지는 진짜 이유 | 1분 잡지식",
+    "at": "2026-12-01T08:00:04Z",
+    "source": "api",
+    "topic": ""
+   },
+   "b": {
+    "video_id": "F-X9KX9cCqs",
+    "title": "바다보다 낮은 땅 26%, 네덜란드는 어떻게 버텼나 | 1분 잡지식 #shorts",
+    "at": "2026-11-29T22:00:24Z",
+    "source": "api",
+    "topic": ""
+   },
+   "key": [
+    "나레이션",
+    "뒤에",
+    "음성",
+    "합성"
+   ],
+   "channel": "knowledge"
+  },
+  {
+   "a": {
+    "video_id": "0n3hpuvlCvI",
+    "title": "달이 매년 3.8cm 멀어진다? 하루가 길어지는 진짜 이유 | 1분 잡지식",
+    "at": "2026-12-01T08:00:04Z",
+    "source": "api",
+    "topic": ""
+   },
+   "b": {
+    "video_id": "A0CMiU3_i80",
+    "title": "에스컬레이터만 3분? 세계에서 가장 깊은 지하철역 | 1분 잡지식",
+    "at": "2026-11-27T02:20:26Z",
+    "source": "api",
+    "topic": ""
+   },
+   "key": [
+    "있습니다",
+    "지구"
+   ],
+   "channel": "knowledge"
+  },
+  {
+   "a": {
+    "video_id": "0n3hpuvlCvI",
+    "title": "달이 매년 3.8cm 멀어진다? 하루가 길어지는 진짜 이유 | 1분 잡지식",
+    "at": "2026-12-01T08:00:04Z",
+    "source": "api",
+    "topic": ""
+   },
+   "b": {
+    "video_id": "SL6s1AtgQ5A",
+    "title": "땅에 한 번도 안 닿는 32,090km 바닷길 vs 시차 21시간 3.8km 바다 #shorts",
+    "at": "2026-11-26T22:08:24Z",
+    "source": "api",
+    "topic": ""
+   },
+   "key": [
+    "지구",
+    "합성"
+   ],
+   "channel": "knowledge"
+  },
+  {
+   "a": {
+    "video_id": "KJrGo4gJGgs",
+    "title": "바닷물 1리터에 바이러스 100억 개, 바다의 진짜 주인 | 1분 잡지식 #shorts",
+    "at": "2026-11-30T22:00:39Z",
+    "source": "api",
+    "topic": ""
+   },
+   "b": {
+    "video_id": "F-X9KX9cCqs",
+    "title": "바다보다 낮은 땅 26%, 네덜란드는 어떻게 버텼나 | 1분 잡지식 #shorts",
+    "at": "2026-11-29T22:00:24Z",
+    "source": "api",
+    "topic": ""
+   },
+   "key": [
+    "나레이션",
+    "음성",
+    "주아체",
+    "폰트"
+   ],
+   "channel": "knowledge"
+  },
+  {
+   "a": {
+    "video_id": "KJrGo4gJGgs",
+    "title": "바닷물 1리터에 바이러스 100억 개, 바다의 진짜 주인 | 1분 잡지식 #shorts",
+    "at": "2026-11-30T22:00:39Z",
+    "source": "api",
+    "topic": ""
+   },
+   "b": {
+    "video_id": "PSIjaj2EtUI",
+    "title": "우주에서 울면 눈물이 안 흐른다? 물방울이 눈에 붙는 이유 | 1분 잡지식 #shorts",
+    "at": "2026-11-27T18:16:02Z",
+    "source": "api",
+    "topic": ""
+   },
+   "key": [
+    "주아체",
+    "직접",
+    "폰트",
+    "합성한"
+   ],
+   "channel": "knowledge"
+  },
+  {
+   "a": {
+    "video_id": "KJrGo4gJGgs",
+    "title": "바닷물 1리터에 바이러스 100억 개, 바다의 진짜 주인 | 1분 잡지식 #shorts",
+    "at": "2026-11-30T22:00:39Z",
+    "source": "api",
+    "topic": ""
+   },
+   "b": {
+    "video_id": "SL6s1AtgQ5A",
+    "title": "땅에 한 번도 안 닿는 32,090km 바닷길 vs 시차 21시간 3.8km 바다 #shorts",
+    "at": "2026-11-26T22:08:24Z",
+    "source": "api",
+    "topic": ""
+   },
+   "key": [
+    "폰트",
+    "합성"
+   ],
+   "channel": "knowledge"
+  },
+  {
+   "a": {
+    "video_id": "MoTfdnl1LPc",
+    "title": "2만 개 컨테이너, 왜 안 뒤집힐까 | 배 밑에 숨은 비밀 | 1분 잡지식 #shorts",
+    "at": "2026-11-30T08:00:09Z",
+    "source": "api",
+    "topic": ""
+   },
+   "b": {
+    "video_id": "F-X9KX9cCqs",
+    "title": "바다보다 낮은 땅 26%, 네덜란드는 어떻게 버텼나 | 1분 잡지식 #shorts",
+    "at": "2026-11-29T22:00:24Z",
+    "source": "api",
+    "topic": ""
+   },
+   "key": [
+    "구독",
+    "다음",
+    "됩니다",
+    "아래"
+   ],
+   "channel": "knowledge"
+  },
+  {
+   "a": {
+    "video_id": "F-X9KX9cCqs",
+    "title": "바다보다 낮은 땅 26%, 네덜란드는 어떻게 버텼나 | 1분 잡지식 #shorts",
+    "at": "2026-11-29T22:00:24Z",
+    "source": "api",
+    "topic": ""
+   },
+   "b": {
+    "video_id": "QBuRCyR1uC8",
+    "title": "손가락만 한 새우가 4,700도를 만든다? 태양 표면에 맞먹는 순간 | 1분 잡지식 #shorts",
+    "at": "2026-11-27T22:00:24Z",
+    "source": "api",
+    "topic": ""
+   },
+   "key": [
+    "닫는",
+    "됩니다"
+   ],
+   "channel": "knowledge"
+  },
+  {
+   "a": {
+    "video_id": "F-X9KX9cCqs",
+    "title": "바다보다 낮은 땅 26%, 네덜란드는 어떻게 버텼나 | 1분 잡지식 #shorts",
+    "at": "2026-11-29T22:00:24Z",
+    "source": "api",
+    "topic": ""
+   },
+   "b": {
+    "video_id": "SL6s1AtgQ5A",
+    "title": "땅에 한 번도 안 닿는 32,090km 바닷길 vs 시차 21시간 3.8km 바다 #shorts",
+    "at": "2026-11-26T22:08:24Z",
+    "source": "api",
+    "topic": ""
+   },
+   "key": [
+    "자체",
+    "폰트",
+    "합성"
+   ],
+   "channel": "knowledge"
+  },
+  {
+   "a": {
+    "video_id": "i6vtUU37_Ng",
+    "title": "18시간 안 내림, 싱가포르→뉴욕 15,349km 직항 | 1분 잡지식 #shorts",
+    "at": "2026-11-29T11:35:32Z",
+    "source": "api",
+    "topic": ""
+   },
+   "b": {
+    "video_id": "PSIjaj2EtUI",
+    "title": "우주에서 울면 눈물이 안 흐른다? 물방울이 눈에 붙는 이유 | 1분 잡지식 #shorts",
+    "at": "2026-11-27T18:16:02Z",
+    "source": "api",
+    "topic": ""
+   },
+   "key": [
+    "않고",
+    "타고"
+   ],
+   "channel": "knowledge"
+  },
+  {
+   "a": {
+    "video_id": "i6vtUU37_Ng",
+    "title": "18시간 안 내림, 싱가포르→뉴욕 15,349km 직항 | 1분 잡지식 #shorts",
+    "at": "2026-11-29T11:35:32Z",
+    "source": "api",
+    "topic": ""
+   },
+   "b": {
+    "video_id": "SL6s1AtgQ5A",
+    "title": "땅에 한 번도 안 닿는 32,090km 바닷길 vs 시차 21시간 3.8km 바다 #shorts",
+    "at": "2026-11-26T22:08:24Z",
+    "source": "api",
+    "topic": ""
+   },
+   "key": [
+    "번도",
+    "지구"
+   ],
+   "channel": "knowledge"
+  },
+  {
+   "a": {
+    "video_id": "OogLZcDN0EQ",
+    "title": "지구 최고 56.7도 vs 최저 영하 89.2도, 한국은 몇 도? | 1분 잡지식 #shorts",
+    "at": "2026-11-27T07:18:24Z",
+    "source": "api",
+    "topic": ""
+   },
+   "b": {
+    "video_id": "A0CMiU3_i80",
+    "title": "에스컬레이터만 3분? 세계에서 가장 깊은 지하철역 | 1분 잡지식",
+    "at": "2026-11-27T02:20:26Z",
+    "source": "api",
+    "topic": ""
+   },
+   "key": [
+    "지구",
+    "추운"
+   ],
+   "channel": "knowledge"
+  },
+  {
+   "a": {
+    "video_id": "OogLZcDN0EQ",
+    "title": "지구 최고 56.7도 vs 최저 영하 89.2도, 한국은 몇 도? | 1분 잡지식 #shorts",
+    "at": "2026-11-27T07:18:24Z",
+    "source": "api",
+    "topic": ""
+   },
+   "b": {
+    "video_id": "SL6s1AtgQ5A",
+    "title": "땅에 한 번도 안 닿는 32,090km 바닷길 vs 시차 21시간 3.8km 바다 #shorts",
+    "at": "2026-11-26T22:08:24Z",
+    "source": "api",
+    "topic": ""
+   },
+   "key": [
+    "미국",
+    "지구"
+   ],
+   "channel": "knowledge"
+  },
+  {
+   "a": {
+    "video_id": "i4If0RB9B1o",
+    "title": "끝내 잡히지 않은 그날의 암호",
+    "at": "2026-12-05T23:01:43+00:00",
+    "source": "uploads",
+    "topic": ""
+   },
+   "b": {
+    "video_id": "IPKzLdb67lU",
+    "title": "끝내 잡히지 않은 샌프란시스코의 그림자",
+    "at": "2026-12-06T09:16:12Z",
+    "source": "api",
+    "topic": ""
+   },
+   "key": [
+    "E:조디악킬러"
+   ],
+   "channel": "crime"
   },
   {
    "a": {
@@ -163,14 +1073,642 @@
    "b": {
     "video_id": "NV-2ZtErNhQ",
     "title": "벽에 구멍 하나, 1962년 알카트라즈에서 사라진 세 사람 | 그날의 범죄 #shorts",
-    "at": "2026-11-30T07:15:07+09:00",
-    "source": "yt_rss",
+    "at": "2026-11-29T22:15:07Z",
+    "source": "api",
     "topic": ""
    },
    "key": [
     "E:알카트라즈"
    ],
    "channel": "crime"
+  },
+  {
+   "a": {
+    "video_id": "n89BcyD6fUI",
+    "title": "1934년 10월 9일, 차 안의 두 사람 · 마르세유 알렉산다르 암살 | 그날의 범죄",
+    "at": "2026-12-20T08:00:27Z",
+    "source": "api",
+    "topic": ""
+   },
+   "b": {
+    "video_id": "ZjapYR4laYg",
+    "title": "차에 난 구멍 112개, 탄환 167발 — 보니와 클라이드 최후의 12초",
+    "at": "2026-11-28T09:17:37Z",
+    "source": "api",
+    "topic": ""
+   },
+   "key": [
+    "차가",
+    "차에"
+   ],
+   "channel": "crime"
+  },
+  {
+   "a": {
+    "video_id": "jbbTRwrmJoM",
+    "title": "완벽한 범죄를 계획한 두 천재의 안경 한 짝 · 1924 레오폴드와 뢰브 | 그날의 범죄",
+    "at": "2026-12-19T22:00:21Z",
+    "source": "api",
+    "topic": ""
+   },
+   "b": {
+    "video_id": "52x1cX1Zybc",
+    "title": "완벽한 살인을 계획한 두 천재, 안경 한 켤레를 두고 갔다 | 1924 시카고 | 그날의 범죄 #shorts",
+    "at": "2026-12-02T22:00:09Z",
+    "source": "api",
+    "topic": ""
+   },
+   "key": [
+    "갔습니다",
+    "계획한",
+    "부잣집",
+    "시카고"
+   ],
+   "channel": "crime"
+  },
+  {
+   "a": {
+    "video_id": "TMgXfU1izhU",
+    "title": "하얀 브롱코 한 대가 고속도로를 달렸다 · 1994 O.J. 심슨 | 그날의 범죄",
+    "at": "2026-12-18T09:10:57Z",
+    "source": "api",
+    "topic": ""
+   },
+   "b": {
+    "video_id": "rVgF7tSUjRs",
+    "title": "오전 9시 2분, 렌터카가 건물 앞에 섰다 · 1995 오클라호마시티 폭탄 | 그날의 범죄",
+    "at": "2026-12-18T09:10:33Z",
+    "source": "api",
+    "topic": ""
+   },
+   "key": [
+    "근거",
+    "사실",
+    "위키백"
+   ],
+   "channel": "crime"
+  },
+  {
+   "a": {
+    "video_id": "diVKrWD1U98",
+    "title": "악수하러 나선 사람이 권총을 꺼냈다 · 1901 매킨리 대통령 암살 | 그날의 범죄",
+    "at": "2026-12-18T09:10:26Z",
+    "source": "api",
+    "topic": ""
+   },
+   "b": {
+    "video_id": "X81bY2BW1jE",
+    "title": "대통령이 악수 줄에서 두 발을 맞았습니다 | 1901 매킨리 암살",
+    "at": "2026-12-05T08:00:04Z",
+    "source": "api",
+    "topic": ""
+   },
+   "key": [
+    "권총",
+    "뉴욕",
+    "대통령",
+    "레온"
+   ],
+   "channel": "crime"
+  },
+  {
+   "a": {
+    "video_id": "4C29fyjisG8",
+    "title": "1929년 시카고, 2분 만에 7명이 사라진 밤 | 그날의 범죄 #shorts",
+    "at": "2026-12-01T22:00:05Z",
+    "source": "api",
+    "topic": ""
+   },
+   "b": {
+    "video_id": "JjgN7njSWqE",
+    "title": "1929년 감옥이 무너진 밤, 12시간 만에 13명이 죽었다 | 캐논시티 폭동 | 그날의 범죄",
+    "at": "2026-12-01T08:00:08Z",
+    "source": "api",
+    "topic": ""
+   },
+   "key": [
+    "경찰",
+    "벽을",
+    "안에"
+   ],
+   "channel": "crime"
+  },
+  {
+   "a": {
+    "video_id": "NV-2ZtErNhQ",
+    "title": "벽에 구멍 하나, 1962년 알카트라즈에서 사라진 세 사람 | 그날의 범죄 #shorts",
+    "at": "2026-11-29T22:15:07Z",
+    "source": "api",
+    "topic": ""
+   },
+   "b": {
+    "video_id": "rQwJINjigiI",
+    "title": "나무 총 한 자루로 감옥을 나간 남자, 존 딜린저",
+    "at": "2026-11-28T09:20:19Z",
+    "source": "api",
+    "topic": ""
+   },
+   "key": [
+    "그런데",
+    "있었습니다",
+    "하나"
+   ],
+   "channel": "crime"
+  },
+  {
+   "a": {
+    "video_id": "V18V32ZFwo4",
+    "title": "국민연금 보험료율 10퍼센트 인상",
+    "at": "2026-12-12T07:00:00+09:00",
+    "source": "uploads",
+    "topic": "내달부터 국민연금 또 오른다…월 300만원 벌면 얼마 더 내는지 보니"
+   },
+   "b": {
+    "video_id": "E17dxRJJVaQ",
+    "title": "월급 223만원인데 국민연금 15만원 · 2027년 달라지는 것",
+    "at": "2026-12-13T22:00:13Z",
+    "source": "api",
+    "topic": ""
+   },
+   "key": [
+    "300만원",
+    "국민연금",
+    "보험료율"
+   ],
+   "channel": "issue"
+  },
+  {
+   "a": {
+    "video_id": "YXwcfX9SrLA",
+    "title": "챗GPT 구독료·마라탕도 물가에 들어간다고? · 5년 만에 바뀐 장바구니",
+    "at": "2026-12-20T01:02:57Z",
+    "source": "api",
+    "topic": ""
+   },
+   "b": {
+    "video_id": "-xzaaHdajR8",
+    "title": "올해의 검색어 1위 '제미나이' · 뉴스 1위는 민생지원금",
+    "at": "2026-12-18T22:00:32Z",
+    "source": "api",
+    "topic": ""
+   },
+   "key": [
+    "발표했습니다",
+    "제미나",
+    "챗gpt"
+   ],
+   "channel": "issue"
+  },
+  {
+   "a": {
+    "video_id": "YXwcfX9SrLA",
+    "title": "챗GPT 구독료·마라탕도 물가에 들어간다고? · 5년 만에 바뀐 장바구니",
+    "at": "2026-12-20T01:02:57Z",
+    "source": "api",
+    "topic": ""
+   },
+   "b": {
+    "video_id": "e6g10tFRT78",
+    "title": "한국산에 15% 관세, 그런데 자동차와 반도체는 빠졌습니다 | 301조 과잉생산 관세",
+    "at": "2026-12-04T21:22:23Z",
+    "source": "api",
+    "topic": ""
+   },
+   "key": [
+    "결과",
+    "기준"
+   ],
+   "channel": "issue"
+  },
+  {
+   "a": {
+    "video_id": "hY6XJKA7mak",
+    "title": "공장 세 곳을 더 짓는데 사람이 없습니다 · 삼성 1,330억 달러",
+    "at": "2026-12-19T22:00:34Z",
+    "source": "api",
+    "topic": ""
+   },
+   "b": {
+    "video_id": "ALc_WIrgx7I",
+    "title": "참외로 6,529억 벌었는데 인구는 4만 명 · 성주군의 방어전",
+    "at": "2026-12-19T08:00:10Z",
+    "source": "api",
+    "topic": ""
+   },
+   "key": [
+    "늘립니다",
+    "최대"
+   ],
+   "channel": "issue"
+  },
+  {
+   "a": {
+    "video_id": "hY6XJKA7mak",
+    "title": "공장 세 곳을 더 짓는데 사람이 없습니다 · 삼성 1,330억 달러",
+    "at": "2026-12-19T22:00:34Z",
+    "source": "api",
+    "topic": ""
+   },
+   "b": {
+    "video_id": "JlLjkPol8i8",
+    "title": "825조원, 역대 최대 예산 확정 · 어디에 늘었나",
+    "at": "2026-12-15T22:00:02Z",
+    "source": "api",
+    "topic": ""
+   },
+   "key": [
+    "늘어난",
+    "최대"
+   ],
+   "channel": "issue"
+  },
+  {
+   "a": {
+    "video_id": "ALc_WIrgx7I",
+    "title": "참외로 6,529억 벌었는데 인구는 4만 명 · 성주군의 방어전",
+    "at": "2026-12-19T08:00:10Z",
+    "source": "api",
+    "topic": ""
+   },
+   "b": {
+    "video_id": "JlLjkPol8i8",
+    "title": "825조원, 역대 최대 예산 확정 · 어디에 늘었나",
+    "at": "2026-12-15T22:00:02Z",
+    "source": "api",
+    "topic": ""
+   },
+   "key": [
+    "역대",
+    "올해",
+    "최대"
+   ],
+   "channel": "issue"
+  },
+  {
+   "a": {
+    "video_id": "ALc_WIrgx7I",
+    "title": "참외로 6,529억 벌었는데 인구는 4만 명 · 성주군의 방어전",
+    "at": "2026-12-19T08:00:10Z",
+    "source": "api",
+    "topic": ""
+   },
+   "b": {
+    "video_id": "E17dxRJJVaQ",
+    "title": "월급 223만원인데 국민연금 15만원 · 2027년 달라지는 것",
+    "at": "2026-12-13T22:00:13Z",
+    "source": "api",
+    "topic": ""
+   },
+   "key": [
+    "그런데",
+    "올해"
+   ],
+   "channel": "issue"
+  },
+  {
+   "a": {
+    "video_id": "xSKuEPYdrPQ",
+    "title": "하루에 5.36% 빠진 코스피 · 외국인 5.7조 팔 때 개미는 2조 샀다",
+    "at": "2026-12-18T08:00:30Z",
+    "source": "api",
+    "topic": ""
+   },
+   "b": {
+    "video_id": "FebHEV_0SB8",
+    "title": "연 4% 예금이 돌아왔다 · 12월 은행 특판 경쟁",
+    "at": "2026-12-16T22:00:23Z",
+    "source": "api",
+    "topic": ""
+   },
+   "key": [
+    "기준금리",
+    "올랐습니다"
+   ],
+   "channel": "issue"
+  },
+  {
+   "a": {
+    "video_id": "xSKuEPYdrPQ",
+    "title": "하루에 5.36% 빠진 코스피 · 외국인 5.7조 팔 때 개미는 2조 샀다",
+    "at": "2026-12-18T08:00:30Z",
+    "source": "api",
+    "topic": ""
+   },
+   "b": {
+    "video_id": "e6g10tFRT78",
+    "title": "한국산에 15% 관세, 그런데 자동차와 반도체는 빠졌습니다 | 301조 과잉생산 관세",
+    "at": "2026-12-04T21:22:23Z",
+    "source": "api",
+    "topic": ""
+   },
+   "key": [
+    "미국",
+    "빠졌습니다"
+   ],
+   "channel": "issue"
+  },
+  {
+   "a": {
+    "video_id": "GBc6SqYsp_k",
+    "title": "둘째 낳으면 특별공급 한 번 더 · 결혼 페널티 손질",
+    "at": "2026-12-17T08:00:29Z",
+    "source": "api",
+    "topic": ""
+   },
+   "b": {
+    "video_id": "oCZlceWcjJs",
+    "title": "900만원 넣으면 148만원 · 2026 연말정산 연금저축·IRP 세액공제",
+    "at": "2026-12-14T08:00:09Z",
+    "source": "api",
+    "topic": ""
+   },
+   "key": [
+    "다만",
+    "받은",
+    "이하",
+    "전에"
+   ],
+   "channel": "issue"
+  },
+  {
+   "a": {
+    "video_id": "GBc6SqYsp_k",
+    "title": "둘째 낳으면 특별공급 한 번 더 · 결혼 페널티 손질",
+    "at": "2026-12-17T08:00:29Z",
+    "source": "api",
+    "topic": ""
+   },
+   "b": {
+    "video_id": "geIdE0as-_c",
+    "title": "청약통장 사서 아파트 39채 당첨, 419억 브로커 일당 | 1분 이슈 #shorts",
+    "at": "2026-12-01T22:00:14Z",
+    "source": "api",
+    "topic": ""
+   },
+   "key": [
+    "수도권",
+    "아파트",
+    "청약"
+   ],
+   "channel": "issue"
+  },
+  {
+   "a": {
+    "video_id": "FebHEV_0SB8",
+    "title": "연 4% 예금이 돌아왔다 · 12월 은행 특판 경쟁",
+    "at": "2026-12-16T22:00:23Z",
+    "source": "api",
+    "topic": ""
+   },
+   "b": {
+    "video_id": "F7Xzz6cHHLI",
+    "title": "수수료 15% 상한, 올해는 못 넘었다 · 배달앱 규제법 무산",
+    "at": "2026-12-14T22:00:36Z",
+    "source": "api",
+    "topic": ""
+   },
+   "key": [
+    "우대",
+    "있습니다"
+   ],
+   "channel": "issue"
+  },
+  {
+   "a": {
+    "video_id": "F3Ze_TwefKg",
+    "title": "택시 4,700원·수도 480원 · 연말 공공요금 도미노",
+    "at": "2026-12-16T08:00:15Z",
+    "source": "api",
+    "topic": ""
+   },
+   "b": {
+    "video_id": "E17dxRJJVaQ",
+    "title": "월급 223만원인데 국민연금 15만원 · 2027년 달라지는 것",
+    "at": "2026-12-13T22:00:13Z",
+    "source": "api",
+    "topic": ""
+   },
+   "key": [
+    "700원",
+    "오르고",
+    "오릅니다"
+   ],
+   "channel": "issue"
+  },
+  {
+   "a": {
+    "video_id": "JlLjkPol8i8",
+    "title": "825조원, 역대 최대 예산 확정 · 어디에 늘었나",
+    "at": "2026-12-15T22:00:02Z",
+    "source": "api",
+    "topic": ""
+   },
+   "b": {
+    "video_id": "F7Xzz6cHHLI",
+    "title": "수수료 15% 상한, 올해는 못 넘었다 · 배달앱 규제법 무산",
+    "at": "2026-12-14T22:00:36Z",
+    "source": "api",
+    "topic": ""
+   },
+   "key": [
+    "국회",
+    "올해"
+   ],
+   "channel": "issue"
+  },
+  {
+   "a": {
+    "video_id": "5F7aqbza18k",
+    "title": "대당 109만원, 반쪽짜리 전기차 세액공제 · 2026 국내생산세액공제",
+    "at": "2026-12-15T08:00:17Z",
+    "source": "api",
+    "topic": ""
+   },
+   "b": {
+    "video_id": "oCZlceWcjJs",
+    "title": "900만원 넣으면 148만원 · 2026 연말정산 연금저축·IRP 세액공제",
+    "at": "2026-12-14T08:00:09Z",
+    "source": "api",
+    "topic": ""
+   },
+   "key": [
+    "공제",
+    "기준",
+    "세액공제"
+   ],
+   "channel": "issue"
+  },
+  {
+   "a": {
+    "video_id": "F7Xzz6cHHLI",
+    "title": "수수료 15% 상한, 올해는 못 넘었다 · 배달앱 규제법 무산",
+    "at": "2026-12-14T22:00:36Z",
+    "source": "api",
+    "topic": ""
+   },
+   "b": {
+    "video_id": "E17dxRJJVaQ",
+    "title": "월급 223만원인데 국민연금 15만원 · 2027년 달라지는 것",
+    "at": "2026-12-13T22:00:13Z",
+    "source": "api",
+    "topic": ""
+   },
+   "key": [
+    "올해",
+    "있습니다"
+   ],
+   "channel": "issue"
+  },
+  {
+   "a": {
+    "video_id": "F7Xzz6cHHLI",
+    "title": "수수료 15% 상한, 올해는 못 넘었다 · 배달앱 규제법 무산",
+    "at": "2026-12-14T22:00:36Z",
+    "source": "api",
+    "topic": ""
+   },
+   "b": {
+    "video_id": "uOW_Uc6IGBk",
+    "title": "정년 65세, 노사 합의 또 결렬 | 1분 이슈 #shorts",
+    "at": "2026-11-29T22:30:15Z",
+    "source": "api",
+    "topic": ""
+   },
+   "key": [
+    "부담",
+    "합의"
+   ],
+   "channel": "issue"
+  },
+  {
+   "a": {
+    "video_id": "F7Xzz6cHHLI",
+    "title": "수수료 15% 상한, 올해는 못 넘었다 · 배달앱 규제법 무산",
+    "at": "2026-12-14T22:00:36Z",
+    "source": "api",
+    "topic": ""
+   },
+   "b": {
+    "video_id": "LrJEEpdEFXA",
+    "title": "배달비 0원, 그 계산서는 누가 낼까 | 1분 이슈",
+    "at": "2026-11-29T11:45:52Z",
+    "source": "api",
+    "topic": ""
+   },
+   "key": [
+    "라이더",
+    "배달비",
+    "배달앱",
+    "수수료"
+   ],
+   "channel": "issue"
+  },
+  {
+   "a": {
+    "video_id": "oCZlceWcjJs",
+    "title": "900만원 넣으면 148만원 · 2026 연말정산 연금저축·IRP 세액공제",
+    "at": "2026-12-14T08:00:09Z",
+    "source": "api",
+    "topic": ""
+   },
+   "b": {
+    "video_id": "e6g10tFRT78",
+    "title": "한국산에 15% 관세, 그런데 자동차와 반도체는 빠졌습니다 | 301조 과잉생산 관세",
+    "at": "2026-12-04T21:22:23Z",
+    "source": "api",
+    "topic": ""
+   },
+   "key": [
+    "기준",
+    "최대"
+   ],
+   "channel": "issue"
+  },
+  {
+   "a": {
+    "video_id": "E17dxRJJVaQ",
+    "title": "월급 223만원인데 국민연금 15만원 · 2027년 달라지는 것",
+    "at": "2026-12-13T22:00:13Z",
+    "source": "api",
+    "topic": ""
+   },
+   "b": {
+    "video_id": "XdDmURF4hok",
+    "title": "새벽엔 약국이 다 닫습니다, 편의점 상비약 11가지가 20가지로 | 1분 이슈 #shorts",
+    "at": "2026-12-02T22:00:06Z",
+    "source": "api",
+    "topic": ""
+   },
+   "key": [
+    "그런데",
+    "있습니다"
+   ],
+   "channel": "issue"
+  },
+  {
+   "a": {
+    "video_id": "E17dxRJJVaQ",
+    "title": "월급 223만원인데 국민연금 15만원 · 2027년 달라지는 것",
+    "at": "2026-12-13T22:00:13Z",
+    "source": "api",
+    "topic": ""
+   },
+   "b": {
+    "video_id": "LrJEEpdEFXA",
+    "title": "배달비 0원, 그 계산서는 누가 낼까 | 1분 이슈",
+    "at": "2026-11-29T11:45:52Z",
+    "source": "api",
+    "topic": ""
+   },
+   "key": [
+    "그런데",
+    "냅니다"
+   ],
+   "channel": "issue"
+  },
+  {
+   "a": {
+    "video_id": "Jo6PNMXaHmw",
+    "title": "풀무원 57만 명 개인정보 유출, 공동현관 비밀번호까지 털렸다 · 2026 샵풀무원 유출 사고",
+    "at": "2026-12-12T22:00:09Z",
+    "source": "api",
+    "topic": ""
+   },
+   "b": {
+    "video_id": "4nIiHLWJc-s",
+    "title": "우체국 해킹, 등기우편 보낸 사람 11만 명 정보 털렸다 | 1분 이슈 #shorts",
+    "at": "2026-11-28T10:18:51Z",
+    "source": "api",
+    "topic": ""
+   },
+   "key": [
+    "유출",
+    "유출됐습니다",
+    "이름",
+    "전화번호"
+   ],
+   "channel": "issue"
+  },
+  {
+   "a": {
+    "video_id": "XdDmURF4hok",
+    "title": "새벽엔 약국이 다 닫습니다, 편의점 상비약 11가지가 20가지로 | 1분 이슈 #shorts",
+    "at": "2026-12-02T22:00:06Z",
+    "source": "api",
+    "topic": ""
+   },
+   "b": {
+    "video_id": "MtEH4Ol7SZM",
+    "title": "3초 목소리로 딸인 척? AI 보이스피싱, 끊고 원래 번호로 | 1분 이슈",
+    "at": "2026-11-29T11:32:06Z",
+    "source": "api",
+    "topic": ""
+   },
+   "key": [
+    "음성",
+    "있습니다"
+   ],
+   "channel": "issue"
   },
   {
    "a": {
@@ -214,6 +1752,26 @@
   },
   {
    "a": {
+    "video_id": "IZBwrXawWnA",
+    "title": "1912년 타이타닉호 침몰",
+    "at": "2026-12-08T09:40:58+00:00",
+    "source": "uploads",
+    "topic": ""
+   },
+   "b": {
+    "video_id": "A4Y8YgMvtLk",
+    "title": "부두에서 6미터, 배가 옆으로 누웠다 · 1915 이스트랜드호 전복 | 그날의 사고",
+    "at": "2026-12-14T08:00:10Z",
+    "source": "api",
+    "topic": ""
+   },
+   "key": [
+    "E:타이타닉"
+   ],
+   "channel": "accident"
+  },
+  {
+   "a": {
     "video_id": "XyMkVgRFFCI",
     "title": "1937년 힌덴부르크 비행선 화재",
     "at": "2026-12-11T07:00:00+09:00",
@@ -231,6 +1789,314 @@
     "E:힌덴부르크"
    ],
    "channel": "accident"
+  },
+  {
+   "a": {
+    "video_id": "XyMkVgRFFCI",
+    "title": "1937년 힌덴부르크 비행선 화재",
+    "at": "2026-12-11T07:00:00+09:00",
+    "source": "uploads",
+    "topic": ""
+   },
+   "b": {
+    "video_id": "xW0owvOemCc",
+    "title": "하늘이 끝난 그날 #shorts",
+    "at": "2026-12-09T11:57:44Z",
+    "source": "api",
+    "topic": ""
+   },
+   "key": [
+    "E:힌덴부르크"
+   ],
+   "channel": "accident"
+  },
+  {
+   "a": {
+    "video_id": "ZAgLzQPDBNM",
+    "title": "1937년 힌덴부르크 비행선 화재",
+    "at": "2026-12-10T09:30:22+09:00",
+    "source": "uploads",
+    "topic": ""
+   },
+   "b": {
+    "video_id": "xW0owvOemCc",
+    "title": "하늘이 끝난 그날 #shorts",
+    "at": "2026-12-09T11:57:44Z",
+    "source": "api",
+    "topic": ""
+   },
+   "key": [
+    "E:힌덴부르크"
+   ],
+   "channel": "accident"
+  },
+  {
+   "a": {
+    "video_id": "NjKbJM6cO9k",
+    "title": "2010년 딥워터 호라이즌 원유 유출",
+    "at": "2026-12-10T23:15:39+00:00",
+    "source": "uploads",
+    "topic": "1900년 갤버스턴 허리케인"
+   },
+   "b": {
+    "video_id": "HrU2IJCMIkg",
+    "title": "1900 갤버스턴 허리케인",
+    "at": "2026-12-15T13:20:00+09:00",
+    "source": "schedule_state",
+    "topic": "1900 갤버스턴 허리케인"
+   },
+   "key": [
+    "갤버스턴",
+    "허리케인"
+   ],
+   "channel": "accident"
+  },
+  {
+   "a": {
+    "video_id": "z7MZNX1zYp4",
+    "title": "295명이 돌아오지 못한 오후 3시 · 1937 뉴런던 학교 폭발 | 그날의 사고",
+    "at": "2026-12-19T22:00:15Z",
+    "source": "api",
+    "topic": ""
+   },
+   "b": {
+    "video_id": "xW0owvOemCc",
+    "title": "하늘이 끝난 그날 #shorts",
+    "at": "2026-12-09T11:57:44Z",
+    "source": "api",
+    "topic": ""
+   },
+   "key": [
+    "미국",
+    "오후"
+   ],
+   "channel": "accident"
+  },
+  {
+   "a": {
+    "video_id": "jvHWM13ANX0",
+    "title": "만약 달이 지구와 5시간 만에 충돌한다면? | What If the Moon Crashed Into Earth in 5 Hours? #shorts",
+    "at": "2026-12-20T03:16:06Z",
+    "source": "api",
+    "topic": ""
+   },
+   "b": {
+    "video_id": "1HIl7DtJ5b4",
+    "title": "만약 지구가 블랙홀에 빨려 들어간다면? | What If Earth Fell Into a Black Hole? #shorts",
+    "at": "2026-12-19T09:00:16Z",
+    "source": "api",
+    "topic": ""
+   },
+   "key": [
+    "earth",
+    "into",
+    "what",
+    "거대한"
+   ],
+   "channel": "just5s"
+  },
+  {
+   "a": {
+    "video_id": "jvHWM13ANX0",
+    "title": "만약 달이 지구와 5시간 만에 충돌한다면? | What If the Moon Crashed Into Earth in 5 Hours? #shorts",
+    "at": "2026-12-20T03:16:06Z",
+    "source": "api",
+    "topic": ""
+   },
+   "b": {
+    "video_id": "MVbPZFyEZzc",
+    "title": "만약 지구의 중력이 5초 동안 사라진다면? | What If Earth Lost Gravity for 5 Seconds? #shorts",
+    "at": "2026-12-17T09:00:03Z",
+    "source": "api",
+    "topic": ""
+   },
+   "key": [
+    "earth",
+    "what",
+    "도시",
+    "될까요"
+   ],
+   "channel": "just5s"
+  },
+  {
+   "a": {
+    "video_id": "jvHWM13ANX0",
+    "title": "만약 달이 지구와 5시간 만에 충돌한다면? | What If the Moon Crashed Into Earth in 5 Hours? #shorts",
+    "at": "2026-12-20T03:16:06Z",
+    "source": "api",
+    "topic": ""
+   },
+   "b": {
+    "video_id": "adREEN2JLj0",
+    "title": "만약 지구 자전이 5초 동안 멈춘다면? | What If Earth Stopped Spinning for 5 Seconds? #shorts",
+    "at": "2026-12-16T09:00:06Z",
+    "source": "api",
+    "topic": ""
+   },
+   "key": [
+    "earth",
+    "what",
+    "갈라지고",
+    "덮칩니다"
+   ],
+   "channel": "just5s"
+  },
+  {
+   "a": {
+    "video_id": "jvHWM13ANX0",
+    "title": "만약 달이 지구와 5시간 만에 충돌한다면? | What If the Moon Crashed Into Earth in 5 Hours? #shorts",
+    "at": "2026-12-20T03:16:06Z",
+    "source": "api",
+    "topic": ""
+   },
+   "b": {
+    "video_id": "m2Al-okbIoE",
+    "title": "만약 하늘의 구름이 모두 사라진다면? | What If All Clouds Disappeared? #shorts",
+    "at": "2026-12-15T11:05:02Z",
+    "source": "api",
+    "topic": ""
+   },
+   "key": [
+    "what",
+    "만약"
+   ],
+   "channel": "just5s"
+  },
+  {
+   "a": {
+    "video_id": "1HIl7DtJ5b4",
+    "title": "만약 지구가 블랙홀에 빨려 들어간다면? | What If Earth Fell Into a Black Hole? #shorts",
+    "at": "2026-12-19T09:00:16Z",
+    "source": "api",
+    "topic": ""
+   },
+   "b": {
+    "video_id": "MVbPZFyEZzc",
+    "title": "만약 지구의 중력이 5초 동안 사라진다면? | What If Earth Lost Gravity for 5 Seconds? #shorts",
+    "at": "2026-12-17T09:00:03Z",
+    "source": "api",
+    "topic": ""
+   },
+   "key": [
+    "earth",
+    "what",
+    "도시",
+    "될까요"
+   ],
+   "channel": "just5s"
+  },
+  {
+   "a": {
+    "video_id": "1HIl7DtJ5b4",
+    "title": "만약 지구가 블랙홀에 빨려 들어간다면? | What If Earth Fell Into a Black Hole? #shorts",
+    "at": "2026-12-19T09:00:16Z",
+    "source": "api",
+    "topic": ""
+   },
+   "b": {
+    "video_id": "adREEN2JLj0",
+    "title": "만약 지구 자전이 5초 동안 멈춘다면? | What If Earth Stopped Spinning for 5 Seconds? #shorts",
+    "at": "2026-12-16T09:00:06Z",
+    "source": "api",
+    "topic": ""
+   },
+   "key": [
+    "earth",
+    "what",
+    "도시",
+    "만약"
+   ],
+   "channel": "just5s"
+  },
+  {
+   "a": {
+    "video_id": "1HIl7DtJ5b4",
+    "title": "만약 지구가 블랙홀에 빨려 들어간다면? | What If Earth Fell Into a Black Hole? #shorts",
+    "at": "2026-12-19T09:00:16Z",
+    "source": "api",
+    "topic": ""
+   },
+   "b": {
+    "video_id": "m2Al-okbIoE",
+    "title": "만약 하늘의 구름이 모두 사라진다면? | What If All Clouds Disappeared? #shorts",
+    "at": "2026-12-15T11:05:02Z",
+    "source": "api",
+    "topic": ""
+   },
+   "key": [
+    "what",
+    "만약",
+    "하늘"
+   ],
+   "channel": "just5s"
+  },
+  {
+   "a": {
+    "video_id": "MVbPZFyEZzc",
+    "title": "만약 지구의 중력이 5초 동안 사라진다면? | What If Earth Lost Gravity for 5 Seconds? #shorts",
+    "at": "2026-12-17T09:00:03Z",
+    "source": "api",
+    "topic": ""
+   },
+   "b": {
+    "video_id": "adREEN2JLj0",
+    "title": "만약 지구 자전이 5초 동안 멈춘다면? | What If Earth Stopped Spinning for 5 Seconds? #shorts",
+    "at": "2026-12-16T09:00:06Z",
+    "source": "api",
+    "topic": ""
+   },
+   "key": [
+    "earth",
+    "what",
+    "공기",
+    "도시"
+   ],
+   "channel": "just5s"
+  },
+  {
+   "a": {
+    "video_id": "MVbPZFyEZzc",
+    "title": "만약 지구의 중력이 5초 동안 사라진다면? | What If Earth Lost Gravity for 5 Seconds? #shorts",
+    "at": "2026-12-17T09:00:03Z",
+    "source": "api",
+    "topic": ""
+   },
+   "b": {
+    "video_id": "m2Al-okbIoE",
+    "title": "만약 하늘의 구름이 모두 사라진다면? | What If All Clouds Disappeared? #shorts",
+    "at": "2026-12-15T11:05:02Z",
+    "source": "api",
+    "topic": ""
+   },
+   "key": [
+    "what",
+    "만약",
+    "사라진다면",
+    "하늘"
+   ],
+   "channel": "just5s"
+  },
+  {
+   "a": {
+    "video_id": "adREEN2JLj0",
+    "title": "만약 지구 자전이 5초 동안 멈춘다면? | What If Earth Stopped Spinning for 5 Seconds? #shorts",
+    "at": "2026-12-16T09:00:06Z",
+    "source": "api",
+    "topic": ""
+   },
+   "b": {
+    "video_id": "m2Al-okbIoE",
+    "title": "만약 하늘의 구름이 모두 사라진다면? | What If All Clouds Disappeared? #shorts",
+    "at": "2026-12-15T11:05:02Z",
+    "source": "api",
+    "topic": ""
+   },
+   "key": [
+    "what",
+    "만약",
+    "하늘"
+   ],
+   "channel": "just5s"
   }
  ],
  "index": {
@@ -350,136 +2216,310 @@
     "topic": "금붕어 기억은 3초가 아니다"
    },
    {
+    "video_id": "kwo3FvdkuVk",
+    "title": "1961년 예일대 밀그램 복종 실험의 진실",
+    "at": "2026-12-12T13:14:09+09:00",
+    "topic": "1961 예일대 밀그램 복종 실험"
+   },
+   {
+    "video_id": "",
+    "title": "수동 제작(호야)",
+    "at": "2026-12-15T13:20:00+09:00",
+    "topic": ""
+   },
+   {
+    "video_id": "lLRNFp9jSSo",
+    "title": "20년 뒤 철거될 예정이었다 · 1889 에펠탑",
+    "at": "2026-12-20T08:00:07Z",
+    "topic": ""
+   },
+   {
+    "video_id": "8fDyMsXVFOc",
+    "title": "1901년 5월, 카메라가 처음 서울을 담았다 · 버튼 홈즈의 조선",
+    "at": "2026-12-19T22:00:34Z",
+    "topic": ""
+   },
+   {
+    "video_id": "Wy4kxZttUPI",
+    "title": "33만 킬로미터에서 산소 탱크가 터졌다 · 1970 아폴로 13호",
+    "at": "2026-12-19T08:00:02Z",
+    "topic": ""
+   },
+   {
+    "video_id": "iIqwHtKv21w",
+    "title": "살은 보이지 않고 뼈와 반지만 · 1895 뢴트겐의 X선",
+    "at": "2026-12-18T22:00:35Z",
+    "topic": ""
+   },
+   {
+    "video_id": "IwCMQFpUmZ8",
+    "title": "지구에서 가장 먼 물건을 만들었다 · 1977 보이저",
+    "at": "2026-12-18T09:11:25Z",
+    "topic": ""
+   },
+   {
+    "video_id": "o0Rap0EbXro",
+    "title": "고장 난 우주정거장을 사람이 고쳤다 · 1973 스카이랩",
+    "at": "2026-12-18T09:11:17Z",
+    "topic": ""
+   },
+   {
+    "video_id": "DTURRGw-Tfg",
+    "title": "인류가 처음 달에서 지구를 봤다 · 1968 아폴로 8호",
+    "at": "2026-12-18T09:11:08Z",
+    "topic": ""
+   },
+   {
+    "video_id": "Zr7QE5ydztM",
+    "title": "발사대에서 터진 위성 뒤에 미국의 첫 위성이 있었다 · 1958 뱅가드",
+    "at": "2026-12-18T09:11:01Z",
+    "topic": ""
+   },
+   {
+    "video_id": "1NVS2-r-f98",
+    "title": "겨울, 도시 220만 명이 하늘로 구호품을 받았다 · 1948 베를린 공수",
+    "at": "2026-12-18T09:10:53Z",
+    "topic": ""
+   },
+   {
+    "video_id": "uv4eZsBlLFI",
+    "title": "사라진 비행기, 마지막 교신은 '하울랜드 위'였다 · 1937 어밀리아 에어하트",
+    "at": "2026-12-18T09:10:46Z",
+    "topic": ""
+   },
+   {
+    "video_id": "T6kMziGF1DE",
+    "title": "뉴욕에서 파리까지 33시간 30분 · 1927 린드버그",
+    "at": "2026-12-18T09:10:38Z",
+    "topic": ""
+   },
+   {
+    "video_id": "oDIFx-40X1M",
+    "title": "2초짜리 영상이 영화의 시작이었다 · 1888 라운드헤이 정원",
+    "at": "2026-12-18T09:10:29Z",
+    "topic": ""
+   },
+   {
+    "video_id": "kfm-uZif7qw",
+    "title": "달에 간 사람들은 1902년에 이미 있었다 · 조르주 멜리에스",
+    "at": "2026-12-18T09:10:22Z",
+    "topic": ""
+   },
+   {
+    "video_id": "KkXAHMh9VeI",
+    "title": "1895년 12월 28일, 파리 카페 지하의 33명 · 영화가 태어난 날",
+    "at": "2026-12-18T09:10:15Z",
+    "topic": ""
+   },
+   {
+    "video_id": "SHnY7O-NedU",
+    "title": "4,800km 밖에서 들린 소리 · 1883 크라카토아",
+    "at": "2026-12-18T08:00:34Z",
+    "topic": ""
+   },
+   {
+    "video_id": "xtjdDSNSJgg",
+    "title": "1만 916미터, 9,000에서 창문이 갈라졌다 · 1960 트리에스테",
+    "at": "2026-12-17T22:00:33Z",
+    "topic": ""
+   },
+   {
+    "video_id": "S9xb64LpOU4",
+    "title": "0.016초의 화구 · 1945년 7월 16일 트리니티",
+    "at": "2026-12-17T08:00:20Z",
+    "topic": ""
+   },
+   {
+    "video_id": "uAzqM7d5H3Q",
+    "title": "사흘 만에 병상이 꽉 찼다 · 1918 인플루엔자와 두 도시의 선택",
+    "at": "2026-12-16T22:00:35Z",
+    "topic": ""
+   },
+   {
+    "video_id": "q0DNDMlGeXg",
+    "title": "배는 가라앉았는데 28명 전원 생존 · 1916 섀클턴 엔듀어런스",
+    "at": "2026-12-16T08:00:34Z",
+    "topic": ""
+   },
+   {
+    "video_id": "iFwMxoFfWv0",
+    "title": "22킬로미터를 57분 · 1889 존스타운 대홍수",
+    "at": "2026-12-15T22:00:07Z",
+    "topic": ""
+   },
+   {
+    "video_id": "ib2R_zgMBI0",
+    "title": "12초, 36미터 · 1903년 12월 17일 라이트 형제 첫 비행",
+    "at": "2026-12-15T08:00:31Z",
+    "topic": ""
+   },
+   {
+    "video_id": "QI834_c2mfM",
+    "title": "98단어에 16시간 · 1858년 대서양 케이블이 끊긴 이유",
+    "at": "2026-12-14T22:00:16Z",
+    "topic": ""
+   },
+   {
+    "video_id": "OBeytKniX6w",
+    "title": "해가 사라진 5분, 별이 휘었다 · 1919년 5월 29일 개기일식과 에딩턴 원정",
+    "at": "2026-12-14T08:00:28Z",
+    "topic": ""
+   },
+   {
+    "video_id": "dFHAmoyWKP8",
+    "title": "1854년 런던 소호, 사흘에 127명 · 존 스노우의 콜레라 지도",
+    "at": "2026-12-13T22:00:34Z",
+    "topic": ""
+   },
+   {
+    "video_id": "7cuBxomkaI0",
+    "title": "달 착륙 7분 전, 컴퓨터가 1202를 외쳤다 · 1969 아폴로 11호 유도 컴퓨터",
+    "at": "2026-12-13T08:00:29Z",
+    "topic": ""
+   },
+   {
+    "video_id": "cetJKmqqnFk",
+    "title": "1973년 하버드에서 발견된 천연 진통제의 비밀 · 1973 하버드 대학교 신경과학 연구실 엔돌핀 발견 사건",
+    "at": "2026-12-08T22:00:00Z",
+    "topic": ""
+   },
+   {
+    "video_id": "4Fl5H04y3F4",
+    "title": "거짓말쟁이가 대화를 끝내기 전 꼭 하는 행동",
+    "at": "2026-12-06T09:09:17Z",
+    "topic": ""
+   },
+   {
+    "video_id": "zXMGtkAi-Qs",
+    "title": "우주에서 1년 살고 오면 키가 5cm 커집니다 | 스콧 켈리 340일",
+    "at": "2026-12-05T08:00:12Z",
+    "topic": ""
+   },
+   {
     "video_id": "zTWxpIwSwwo",
     "title": "39달러 드레스가 34달러보다 더 팔렸습니다 | 9로 끝나는 가격의 비밀",
-    "at": "2026-12-05T07:00:29+09:00",
+    "at": "2026-12-04T22:00:29Z",
     "topic": ""
    },
    {
     "video_id": "wSVxtITvKbw",
     "title": "미국 저작권청에 첫 등록된 영화는, 재채기 2초였습니다 | 1894 | 1분 잡지식 #shorts",
-    "at": "2026-12-04T17:00:17+09:00",
+    "at": "2026-12-04T08:00:17Z",
     "topic": ""
    },
    {
     "video_id": "W50eeqJRpKs",
     "title": "지진 4일 전, 사라질 도시를 찍은 영화가 남았습니다 | 1906 샌프란시스코 | 1분 잡지식 #shorts",
-    "at": "2026-12-04T06:50:09+09:00",
+    "at": "2026-12-03T21:50:09Z",
     "topic": ""
    },
    {
     "video_id": "JWd9kR3Ib4Y",
     "title": "새벽 두 시에 보낸 문자가 아침에 창피한 이유 | 1분 잡지식 #shorts",
-    "at": "2026-12-03T17:00:04+09:00",
+    "at": "2026-12-03T08:00:04Z",
     "topic": ""
    },
    {
     "video_id": "vk1-d7yW5us",
     "title": "사진 찍으면 그 그림은 기억에서 지워집니다 | 미술관 실험 | 1분 잡지식 #shorts",
-    "at": "2026-12-03T07:15:06+09:00",
+    "at": "2026-12-02T22:15:06Z",
     "topic": ""
    },
    {
     "video_id": "uocw5HKEPfs",
     "title": "2000년 된 판테온이 아직 서 있는 이유, 로마 콘크리트의 비밀 | 1분 잡지식 #shorts",
-    "at": "2026-12-02T17:00:31+09:00",
+    "at": "2026-12-02T08:00:31Z",
     "topic": ""
    },
    {
     "video_id": "MvaSio6liuM",
     "title": "사하라에서 하마 뼈가 쏟아졌습니다, 6000년 전 초록 초원의 흔적 | 1분 잡지식 #shorts",
-    "at": "2026-12-02T07:00:21+09:00",
+    "at": "2026-12-01T22:00:21Z",
     "topic": ""
    },
    {
     "video_id": "0n3hpuvlCvI",
     "title": "달이 매년 3.8cm 멀어진다? 하루가 길어지는 진짜 이유 | 1분 잡지식",
-    "at": "2026-12-01T17:00:04+09:00",
+    "at": "2026-12-01T08:00:04Z",
     "topic": ""
    },
    {
     "video_id": "KJrGo4gJGgs",
     "title": "바닷물 1리터에 바이러스 100억 개, 바다의 진짜 주인 | 1분 잡지식 #shorts",
-    "at": "2026-12-01T07:00:39+09:00",
+    "at": "2026-11-30T22:00:39Z",
     "topic": ""
    },
    {
     "video_id": "MoTfdnl1LPc",
     "title": "2만 개 컨테이너, 왜 안 뒤집힐까 | 배 밑에 숨은 비밀 | 1분 잡지식 #shorts",
-    "at": "2026-11-30T17:00:09+09:00",
+    "at": "2026-11-30T08:00:09Z",
     "topic": ""
    },
    {
     "video_id": "F-X9KX9cCqs",
     "title": "바다보다 낮은 땅 26%, 네덜란드는 어떻게 버텼나 | 1분 잡지식 #shorts",
-    "at": "2026-11-30T07:00:24+09:00",
+    "at": "2026-11-29T22:00:24Z",
     "topic": ""
    },
    {
     "video_id": "i6vtUU37_Ng",
     "title": "18시간 안 내림, 싱가포르→뉴욕 15,349km 직항 | 1분 잡지식 #shorts",
-    "at": "2026-11-29T20:35:32+09:00",
+    "at": "2026-11-29T11:35:32Z",
     "topic": ""
    },
    {
     "video_id": "T-4ArJ6cVk4",
     "title": "계단 딱 5개, 세계에서 가장 짧은 에스컬레이터 83.4cm | 1분 잡지식 #shorts",
-    "at": "2026-11-29T07:00:37+09:00",
+    "at": "2026-11-28T22:00:37Z",
     "topic": ""
    },
    {
     "video_id": "jS6ZwqKYmV0",
     "title": "이륙하자마자 착륙합니다? 2.7km, 활주로보다 짧은 비행 | 1분 잡지식 #shorts",
-    "at": "2026-11-28T17:00:13+09:00",
+    "at": "2026-11-28T08:00:13Z",
     "topic": ""
    },
    {
     "video_id": "QBuRCyR1uC8",
     "title": "손가락만 한 새우가 4,700도를 만든다? 태양 표면에 맞먹는 순간 | 1분 잡지식 #shorts",
-    "at": "2026-11-28T07:00:24+09:00",
+    "at": "2026-11-27T22:00:24Z",
     "topic": ""
    },
    {
     "video_id": "PSIjaj2EtUI",
     "title": "우주에서 울면 눈물이 안 흐른다? 물방울이 눈에 붙는 이유 | 1분 잡지식 #shorts",
-    "at": "2026-11-28T03:16:02+09:00",
+    "at": "2026-11-27T18:16:02Z",
     "topic": ""
    },
    {
     "video_id": "v65JFn1iS9g",
     "title": "빙산 경고 6번, 끝내 닿지 못한 전보 | 타이타닉 침몰의 밤 | 1분 잡지식 #shorts",
-    "at": "2026-11-27T22:28:40+09:00",
+    "at": "2026-11-27T13:28:40Z",
     "topic": ""
    },
    {
     "video_id": "OogLZcDN0EQ",
     "title": "지구 최고 56.7도 vs 최저 영하 89.2도, 한국은 몇 도? | 1분 잡지식 #shorts",
-    "at": "2026-11-27T16:18:24+09:00",
+    "at": "2026-11-27T07:18:24Z",
     "topic": ""
    },
    {
     "video_id": "A0CMiU3_i80",
     "title": "에스컬레이터만 3분? 세계에서 가장 깊은 지하철역 | 1분 잡지식",
-    "at": "2026-11-27T11:20:26+09:00",
+    "at": "2026-11-27T02:20:26Z",
     "topic": ""
    },
    {
     "video_id": "SL6s1AtgQ5A",
     "title": "땅에 한 번도 안 닿는 32,090km 바닷길 vs 시차 21시간 3.8km 바다 #shorts",
-    "at": "2026-11-27T07:08:24+09:00",
+    "at": "2026-11-26T22:08:24Z",
     "topic": ""
    },
    {
     "video_id": "tBoddUDjF7I",
     "title": "비행기 창문이 네모가 아닌 둥근 진짜 이유 #shorts #잡지식 #과학",
-    "at": "2026-11-26T17:10:16+09:00",
+    "at": "2026-11-26T08:10:16Z",
     "topic": ""
-   },
-   {
-    "video_id": "",
-    "title": "2002년 잭 휘태커의 3억 달러 복권 당첨 비극 · 2002 잭 휘태커 복권 당첨 파산 사건",
-    "at": "2026-12-12T00:53:50+00:00",
-    "topic": "복권 1등이 3년 뒤 파산한 기록"
    }
   ],
   "crime": [
@@ -574,99 +2614,33 @@
     "topic": "2002 워싱턴 저격 사건"
    },
    {
-    "video_id": "5ulB6Y_rR68",
-    "title": "최고 승률 팀이 일부러 졌습니다 | 1919 블랙삭스 스캔들",
-    "at": "2026-12-05T07:17:55+09:00",
-    "topic": ""
+    "video_id": "h9qwYerWMp4",
+    "title": "테헤란 대사관 인질 사건 · 1979 · 1979 이란 미국 대사관 인질 사건",
+    "at": "2026-12-12T14:34:57+09:00",
+    "topic": "1979년 이란 미국 대사관 인질 사건"
    },
    {
-    "video_id": "lmaMXlyXwvY",
-    "title": "30초의 총성, 경찰관 4명이 역 앞에서 죽었다 | 1933 캔자스시티 | 그날의 범죄 #shorts",
-    "at": "2026-12-04T17:00:04+09:00",
-    "topic": ""
+    "video_id": "ggWbEYM0m5k",
+    "title": "잠긴 문 하나가 146명을 죽였다 · 1911 트라이앵글 셔츠웨이스트 화재",
+    "at": "2026-12-12T11:14:00+09:00",
+    "topic": "1911 트라이앵글 셔츠웨이스트 화재"
    },
    {
-    "video_id": "gxxX0p6ao58",
-    "title": "5발의 총성, 대통령은 무사했지만 옆에 있던 시장이 죽었다 | 1933 마이애미 | 그날의 범죄 #shorts",
-    "at": "2026-12-04T07:00:30+09:00",
-    "topic": ""
+    "video_id": "f10hQwCXslA",
+    "title": "1914 사라예보 암살",
+    "at": "2026-12-15T13:20:00+09:00",
+    "topic": "1914 사라예보 암살"
    },
    {
-    "video_id": "MYpwngjI2mg",
-    "title": "미국에서 가장 무서운 남자를 잡은 건 총이 아니라 영수증이었다 | 1931 | 그날의 범죄 #shorts",
-    "at": "2026-12-03T17:00:05+09:00",
-    "topic": ""
+    "video_id": "oF7KRXcBW80",
+    "title": "1910 LA타임스 폭탄",
+    "at": "2026-12-15T13:20:00+09:00",
+    "topic": "1910 LA타임스 폭탄"
    },
    {
-    "video_id": "lekSWAKtzA8",
-    "title": "정오 12시, 38명을 날린 마차 1대의 정체 | 1920 월스트리트 폭탄 #Shorts",
-    "at": "2026-12-03T14:39:21+09:00",
-    "topic": ""
-   },
-   {
-    "video_id": "52x1cX1Zybc",
-    "title": "완벽한 살인을 계획한 두 천재, 안경 한 켤레를 두고 갔다 | 1924 시카고 | 그날의 범죄 #shorts",
-    "at": "2026-12-03T07:00:09+09:00",
-    "topic": ""
-   },
-   {
-    "video_id": "HYn1Ig-dbZs",
-    "title": "1911년 루브르에서 모나리자가 사라진 2년 | 그날의 범죄 #shorts",
-    "at": "2026-12-02T17:00:03+09:00",
-    "topic": ""
-   },
-   {
-    "video_id": "4C29fyjisG8",
-    "title": "1929년 시카고, 2분 만에 7명이 사라진 밤 | 그날의 범죄 #shorts",
-    "at": "2026-12-02T07:00:05+09:00",
-    "topic": ""
-   },
-   {
-    "video_id": "JjgN7njSWqE",
-    "title": "1929년 감옥이 무너진 밤, 12시간 만에 13명이 죽었다 | 캐논시티 폭동 | 그날의 범죄",
-    "at": "2026-12-01T17:00:08+09:00",
-    "topic": ""
-   },
-   {
-    "video_id": "bY3dnBBijK0",
-    "title": "1932년 그 밤, 20개월 아기가 사라졌다 | 린드버그 유괴 사건 | 그날의 범죄 #shorts",
-    "at": "2026-12-01T07:00:29+09:00",
-    "topic": ""
-   },
-   {
-    "video_id": "NV-2ZtErNhQ",
-    "title": "벽에 구멍 하나, 1962년 알카트라즈에서 사라진 세 사람 | 그날의 범죄 #shorts",
-    "at": "2026-11-30T07:15:07+09:00",
-    "topic": ""
-   },
-   {
-    "video_id": "qrJQKrj99IE",
-    "title": "경찰복 입은 두 남자, 81분 만에 사라진 13점 | 그날의 범죄",
-    "at": "2026-11-29T20:42:18+09:00",
-    "topic": ""
-   },
-   {
-    "video_id": "htACKkunL7Q",
-    "title": "새벽 3시 JFK 화물청사에 들어온 검은 밴, 1978 루프트한자 5,875,000달러 | 그날의 범죄",
-    "at": "2026-11-29T20:26:33+09:00",
-    "topic": ""
-   },
-   {
-    "video_id": "rQwJINjigiI",
-    "title": "나무 총 한 자루로 감옥을 나간 남자, 존 딜린저",
-    "at": "2026-11-28T18:20:19+09:00",
-    "topic": ""
-   },
-   {
-    "video_id": "ZjapYR4laYg",
-    "title": "차에 난 구멍 112개, 탄환 167발 — 보니와 클라이드 최후의 12초",
-    "at": "2026-11-28T18:17:37+09:00",
-    "topic": ""
-   },
-   {
-    "video_id": "4dQqvFXigOo",
-    "title": "비행기에서 20만 달러 들고 사라진 남자, D.B. 쿠퍼",
-    "at": "2026-11-28T17:33:16+09:00",
+    "video_id": "",
+    "title": "수동 제작(호야)",
+    "at": "2026-12-15T13:20:00+09:00",
     "topic": ""
    },
    {
@@ -674,6 +2648,264 @@
     "title": "상속녀가 쥔 총 · 1974 패트리시아 허스트 납치 사건",
     "at": "2026-12-12T01:17:03+00:00",
     "topic": "2008 뭄바이 테러 사건"
+   },
+   {
+    "video_id": "n89BcyD6fUI",
+    "title": "1934년 10월 9일, 차 안의 두 사람 · 마르세유 알렉산다르 암살 | 그날의 범죄",
+    "at": "2026-12-20T08:00:27Z",
+    "topic": ""
+   },
+   {
+    "video_id": "jbbTRwrmJoM",
+    "title": "완벽한 범죄를 계획한 두 천재의 안경 한 짝 · 1924 레오폴드와 뢰브 | 그날의 범죄",
+    "at": "2026-12-19T22:00:21Z",
+    "topic": ""
+   },
+   {
+    "video_id": "h-aWJyK5ZSg",
+    "title": "이긴 밤에 총을 맞았다 · 1968 로버트 케네디 암살 | 그날의 범죄",
+    "at": "2026-12-19T08:00:06Z",
+    "topic": ""
+   },
+   {
+    "video_id": "fK9bLVQfDJo",
+    "title": "테이프 한 장이 대통령을 끌어내렸다 · 1972 워터게이트 | 그날의 범죄",
+    "at": "2026-12-18T09:19:08Z",
+    "topic": ""
+   },
+   {
+    "video_id": "TBswhMligiE",
+    "title": "팔아서 번 돈으로 다른 반군을 도왔다 · 1986 이란-콘트라 | 그날의 범죄",
+    "at": "2026-12-18T09:11:21Z",
+    "topic": ""
+   },
+   {
+    "video_id": "P_c7WFURROQ",
+    "title": "가짜 아랍 셰이크가 의원 7명을 잡았다 · 1980 FBI 압스캠 | 그날의 범죄",
+    "at": "2026-12-18T09:11:11Z",
+    "topic": ""
+   },
+   {
+    "video_id": "HuS3xWtjHKA",
+    "title": "한 장의 종이, 장교 한 사람의 삶을 부쉈다 · 1894 드레퓌스 사건 | 그날의 범죄",
+    "at": "2026-12-18T09:11:05Z",
+    "topic": ""
+   },
+   {
+    "video_id": "TMgXfU1izhU",
+    "title": "하얀 브롱코 한 대가 고속도로를 달렸다 · 1994 O.J. 심슨 | 그날의 범죄",
+    "at": "2026-12-18T09:10:57Z",
+    "topic": ""
+   },
+   {
+    "video_id": "HtasIKh02Ls",
+    "title": "51일의 포위, 그리고 불 · 1993 웨이코 포위전 | 그날의 범죄",
+    "at": "2026-12-18T09:10:49Z",
+    "topic": ""
+   },
+   {
+    "video_id": "Hx-Zi1ih7IQ",
+    "title": "혜성 뒤에 우주선이 있다고 믿었다 · 1997 헤븐스 게이트 | 그날의 범죄",
+    "at": "2026-12-18T09:10:41Z",
+    "topic": ""
+   },
+   {
+    "video_id": "rVgF7tSUjRs",
+    "title": "오전 9시 2분, 렌터카가 건물 앞에 섰다 · 1995 오클라호마시티 폭탄 | 그날의 범죄",
+    "at": "2026-12-18T09:10:33Z",
+    "topic": ""
+   },
+   {
+    "video_id": "diVKrWD1U98",
+    "title": "악수하러 나선 사람이 권총을 꺼냈다 · 1901 매킨리 대통령 암살 | 그날의 범죄",
+    "at": "2026-12-18T09:10:26Z",
+    "topic": ""
+   },
+   {
+    "video_id": "WOd_Tg794RI",
+    "title": "전쟁을 일으킨 것도 죄가 될 수 있을까 · 1945 뉘른베르크 재판 | 그날의 범죄",
+    "at": "2026-12-18T09:10:19Z",
+    "topic": ""
+   },
+   {
+    "video_id": "wLp9QGUWpwY",
+    "title": "그녀는 무죄로 풀려났고, 그 집은 민박집이 됐다 · 1892 리지 보든 사건 | 그날의 범죄",
+    "at": "2026-12-18T08:00:25Z",
+    "topic": ""
+   },
+   {
+    "video_id": "-5XuH09v-hA",
+    "title": "왜 그녀의 이름은 검은 달리아가 됐을까 · 1947 엘리자베스 쇼트 사건 | 그날의 범죄",
+    "at": "2026-12-17T21:48:56Z",
+    "topic": ""
+   },
+   {
+    "video_id": "GKpzo6D_dBg",
+    "title": "작은 마을 법정에 미국이 모였다 · 1925 원숭이 재판 | 그날의 범죄",
+    "at": "2026-12-17T08:00:14Z",
+    "topic": ""
+   },
+   {
+    "video_id": "Kg2qbSUijSg",
+    "title": "대통령을 쏜 남자도 이틀 뒤 생방송에서 죽었다 · 1963 케네디 암살 | 그날의 범죄",
+    "at": "2026-12-16T22:00:17Z",
+    "topic": ""
+   },
+   {
+    "video_id": "4huWW2aI9E4",
+    "title": "7년 동안 미국을 들끓게 한 두 이민자 · 1920 사코와 반제티 사건 | 그날의 범죄",
+    "at": "2026-12-16T08:00:00Z",
+    "topic": ""
+   },
+   {
+    "video_id": "Xu0icRIyLLU",
+    "title": "대통령을 죽인 건 총알이 아니었다 · 1881 가필드 암살 | 그날의 범죄",
+    "at": "2026-12-15T22:00:07Z",
+    "topic": ""
+   },
+   {
+    "video_id": "uEx1HDHWDYM",
+    "title": "박람회 관광객을 삼킨 3층 건물 · 1893 시카고 H.H. 홈스 | 그날의 범죄",
+    "at": "2026-12-15T08:00:36Z",
+    "topic": ""
+   },
+   {
+    "video_id": "fykaItmPM2g",
+    "title": "대통령이 웃던 순간, 극장에 총성이 울렸다 · 1865 링컨 암살 | 그날의 범죄",
+    "at": "2026-12-14T22:00:21Z",
+    "topic": ""
+   },
+   {
+    "video_id": "L4coNYCUqVw",
+    "title": "그가 지은 옥상에서 세 발이 터졌다 · 1906 스탠퍼드 화이트 살해 | 그날의 범죄",
+    "at": "2026-12-14T08:00:29Z",
+    "topic": ""
+   },
+   {
+    "video_id": "QaFHR2xWwdg",
+    "title": "바다 위에서 끝난 완벽한 알리바이 · 1910 크리펜 사건 | 그날의 범죄",
+    "at": "2026-12-13T22:00:08Z",
+    "topic": ""
+   },
+   {
+    "video_id": "hG2Y2ozRr0g",
+    "title": "15년 도망친 남자를 끝낸 건 버스 정류장이었다 · 1960 아돌프 아이히만 체포 | 그날의 범죄",
+    "at": "2026-12-13T08:00:18Z",
+    "topic": ""
+   },
+   {
+    "video_id": "X1XuDAf3MCc",
+    "title": "탈옥수 신창원의 907일 · 1997 부산교도소 탈옥",
+    "at": "2026-12-08T22:00:28Z",
+    "topic": ""
+   },
+   {
+    "video_id": "IPKzLdb67lU",
+    "title": "끝내 잡히지 않은 샌프란시스코의 그림자",
+    "at": "2026-12-06T09:16:12Z",
+    "topic": ""
+   },
+   {
+    "video_id": "X81bY2BW1jE",
+    "title": "대통령이 악수 줄에서 두 발을 맞았습니다 | 1901 매킨리 암살",
+    "at": "2026-12-05T08:00:04Z",
+    "topic": ""
+   },
+   {
+    "video_id": "5ulB6Y_rR68",
+    "title": "최고 승률 팀이 일부러 졌습니다 | 1919 블랙삭스 스캔들",
+    "at": "2026-12-04T22:17:55Z",
+    "topic": ""
+   },
+   {
+    "video_id": "lmaMXlyXwvY",
+    "title": "30초의 총성, 경찰관 4명이 역 앞에서 죽었다 | 1933 캔자스시티 | 그날의 범죄 #shorts",
+    "at": "2026-12-04T08:00:04Z",
+    "topic": ""
+   },
+   {
+    "video_id": "gxxX0p6ao58",
+    "title": "5발의 총성, 대통령은 무사했지만 옆에 있던 시장이 죽었다 | 1933 마이애미 | 그날의 범죄 #shorts",
+    "at": "2026-12-03T22:00:30Z",
+    "topic": ""
+   },
+   {
+    "video_id": "MYpwngjI2mg",
+    "title": "미국에서 가장 무서운 남자를 잡은 건 총이 아니라 영수증이었다 | 1931 | 그날의 범죄 #shorts",
+    "at": "2026-12-03T08:00:05Z",
+    "topic": ""
+   },
+   {
+    "video_id": "lekSWAKtzA8",
+    "title": "정오 12시, 38명을 날린 마차 1대의 정체 | 1920 월스트리트 폭탄 #Shorts",
+    "at": "2026-12-03T05:39:21Z",
+    "topic": ""
+   },
+   {
+    "video_id": "52x1cX1Zybc",
+    "title": "완벽한 살인을 계획한 두 천재, 안경 한 켤레를 두고 갔다 | 1924 시카고 | 그날의 범죄 #shorts",
+    "at": "2026-12-02T22:00:09Z",
+    "topic": ""
+   },
+   {
+    "video_id": "HYn1Ig-dbZs",
+    "title": "1911년 루브르에서 모나리자가 사라진 2년 | 그날의 범죄 #shorts",
+    "at": "2026-12-02T08:00:03Z",
+    "topic": ""
+   },
+   {
+    "video_id": "4C29fyjisG8",
+    "title": "1929년 시카고, 2분 만에 7명이 사라진 밤 | 그날의 범죄 #shorts",
+    "at": "2026-12-01T22:00:05Z",
+    "topic": ""
+   },
+   {
+    "video_id": "JjgN7njSWqE",
+    "title": "1929년 감옥이 무너진 밤, 12시간 만에 13명이 죽었다 | 캐논시티 폭동 | 그날의 범죄",
+    "at": "2026-12-01T08:00:08Z",
+    "topic": ""
+   },
+   {
+    "video_id": "bY3dnBBijK0",
+    "title": "1932년 그 밤, 20개월 아기가 사라졌다 | 린드버그 유괴 사건 | 그날의 범죄 #shorts",
+    "at": "2026-11-30T22:00:29Z",
+    "topic": ""
+   },
+   {
+    "video_id": "NV-2ZtErNhQ",
+    "title": "벽에 구멍 하나, 1962년 알카트라즈에서 사라진 세 사람 | 그날의 범죄 #shorts",
+    "at": "2026-11-29T22:15:07Z",
+    "topic": ""
+   },
+   {
+    "video_id": "qrJQKrj99IE",
+    "title": "경찰복 입은 두 남자, 81분 만에 사라진 13점 | 그날의 범죄",
+    "at": "2026-11-29T11:42:18Z",
+    "topic": ""
+   },
+   {
+    "video_id": "htACKkunL7Q",
+    "title": "새벽 3시 JFK 화물청사에 들어온 검은 밴, 1978 루프트한자 5,875,000달러 | 그날의 범죄",
+    "at": "2026-11-29T11:26:33Z",
+    "topic": ""
+   },
+   {
+    "video_id": "rQwJINjigiI",
+    "title": "나무 총 한 자루로 감옥을 나간 남자, 존 딜린저",
+    "at": "2026-11-28T09:20:19Z",
+    "topic": ""
+   },
+   {
+    "video_id": "ZjapYR4laYg",
+    "title": "차에 난 구멍 112개, 탄환 167발 — 보니와 클라이드 최후의 12초",
+    "at": "2026-11-28T09:17:37Z",
+    "topic": ""
+   },
+   {
+    "video_id": "4dQqvFXigOo",
+    "title": "비행기에서 20만 달러 들고 사라진 남자, D.B. 쿠퍼",
+    "at": "2026-11-28T08:33:16Z",
+    "topic": ""
    }
   ],
   "issue": [
@@ -786,63 +3018,183 @@
     "topic": "내달부터 국민연금 또 오른다…월 300만원 벌면 얼마 더 내는지 보니"
    },
    {
+    "video_id": "",
+    "title": "수동 제작(호야)",
+    "at": "2026-12-15T13:20:00+09:00",
+    "topic": ""
+   },
+   {
+    "video_id": "ldOD2L2KTEo",
+    "title": "취업자는 늘었는데 20대만 빠졌습니다 · 11월 고용동향",
+    "at": "2026-12-20T08:00:18Z",
+    "topic": ""
+   },
+   {
+    "video_id": "ECGZB5JjDR8",
+    "title": "집값은 3주째 내렸는데 토지거래허가구역은 6개월 더 묶였습니다 · 서울 전역·경기 12곳",
+    "at": "2026-12-20T01:03:01Z",
+    "topic": ""
+   },
+   {
+    "video_id": "YXwcfX9SrLA",
+    "title": "챗GPT 구독료·마라탕도 물가에 들어간다고? · 5년 만에 바뀐 장바구니",
+    "at": "2026-12-20T01:02:57Z",
+    "topic": ""
+   },
+   {
+    "video_id": "hY6XJKA7mak",
+    "title": "공장 세 곳을 더 짓는데 사람이 없습니다 · 삼성 1,330억 달러",
+    "at": "2026-12-19T22:00:34Z",
+    "topic": ""
+   },
+   {
+    "video_id": "ALc_WIrgx7I",
+    "title": "참외로 6,529억 벌었는데 인구는 4만 명 · 성주군의 방어전",
+    "at": "2026-12-19T08:00:10Z",
+    "topic": ""
+   },
+   {
+    "video_id": "-xzaaHdajR8",
+    "title": "올해의 검색어 1위 '제미나이' · 뉴스 1위는 민생지원금",
+    "at": "2026-12-18T22:00:32Z",
+    "topic": ""
+   },
+   {
+    "video_id": "xSKuEPYdrPQ",
+    "title": "하루에 5.36% 빠진 코스피 · 외국인 5.7조 팔 때 개미는 2조 샀다",
+    "at": "2026-12-18T08:00:30Z",
+    "topic": ""
+   },
+   {
+    "video_id": "4diQqUTkn2Q",
+    "title": "하루 이자 115억 · 한전 210조 빚과 전기요금",
+    "at": "2026-12-17T22:00:25Z",
+    "topic": ""
+   },
+   {
+    "video_id": "GBc6SqYsp_k",
+    "title": "둘째 낳으면 특별공급 한 번 더 · 결혼 페널티 손질",
+    "at": "2026-12-17T08:00:29Z",
+    "topic": ""
+   },
+   {
+    "video_id": "FebHEV_0SB8",
+    "title": "연 4% 예금이 돌아왔다 · 12월 은행 특판 경쟁",
+    "at": "2026-12-16T22:00:23Z",
+    "topic": ""
+   },
+   {
+    "video_id": "F3Ze_TwefKg",
+    "title": "택시 4,700원·수도 480원 · 연말 공공요금 도미노",
+    "at": "2026-12-16T08:00:15Z",
+    "topic": ""
+   },
+   {
+    "video_id": "JlLjkPol8i8",
+    "title": "825조원, 역대 최대 예산 확정 · 어디에 늘었나",
+    "at": "2026-12-15T22:00:02Z",
+    "topic": ""
+   },
+   {
+    "video_id": "5F7aqbza18k",
+    "title": "대당 109만원, 반쪽짜리 전기차 세액공제 · 2026 국내생산세액공제",
+    "at": "2026-12-15T08:00:17Z",
+    "topic": ""
+   },
+   {
+    "video_id": "F7Xzz6cHHLI",
+    "title": "수수료 15% 상한, 올해는 못 넘었다 · 배달앱 규제법 무산",
+    "at": "2026-12-14T22:00:36Z",
+    "topic": ""
+   },
+   {
+    "video_id": "oCZlceWcjJs",
+    "title": "900만원 넣으면 148만원 · 2026 연말정산 연금저축·IRP 세액공제",
+    "at": "2026-12-14T08:00:09Z",
+    "topic": ""
+   },
+   {
+    "video_id": "E17dxRJJVaQ",
+    "title": "월급 223만원인데 국민연금 15만원 · 2027년 달라지는 것",
+    "at": "2026-12-13T22:00:13Z",
+    "topic": ""
+   },
+   {
+    "video_id": "Nyqb25GX1fE",
+    "title": "기름값 60원 내렸는데 주유소 가격표는 그대로 · 2026 석유 최고가격 13차 인하",
+    "at": "2026-12-13T08:00:05Z",
+    "topic": ""
+   },
+   {
+    "video_id": "Jo6PNMXaHmw",
+    "title": "풀무원 57만 명 개인정보 유출, 공동현관 비밀번호까지 털렸다 · 2026 샵풀무원 유출 사고",
+    "at": "2026-12-12T22:00:09Z",
+    "topic": ""
+   },
+   {
+    "video_id": "KYIFaPppTmc",
+    "title": "내 통장에 찍힌 최저임금, 누구는 웃고 누구는 울죠",
+    "at": "2026-12-06T09:22:07Z",
+    "topic": ""
+   },
+   {
     "video_id": "e6g10tFRT78",
     "title": "한국산에 15% 관세, 그런데 자동차와 반도체는 빠졌습니다 | 301조 과잉생산 관세",
-    "at": "2026-12-05T06:22:23+09:00",
+    "at": "2026-12-04T21:22:23Z",
     "topic": ""
    },
    {
     "video_id": "bk3KDV9ysY8",
     "title": "금메달 따면 군대 안 가는 길, 이제 아시안게임은 빠집니다 | 1분 이슈 #shorts",
-    "at": "2026-12-04T06:53:00+09:00",
+    "at": "2026-12-03T21:53:00Z",
     "topic": ""
    },
    {
     "video_id": "XdDmURF4hok",
     "title": "새벽엔 약국이 다 닫습니다, 편의점 상비약 11가지가 20가지로 | 1분 이슈 #shorts",
-    "at": "2026-12-03T07:00:06+09:00",
+    "at": "2026-12-02T22:00:06Z",
     "topic": ""
    },
    {
     "video_id": "geIdE0as-_c",
     "title": "청약통장 사서 아파트 39채 당첨, 419억 브로커 일당 | 1분 이슈 #shorts",
-    "at": "2026-12-02T07:00:14+09:00",
+    "at": "2026-12-01T22:00:14Z",
     "topic": ""
    },
    {
     "video_id": "ukue8joYvAM",
     "title": "출생신고서 '혼인 외 출생' 표현, 12월 1일부터 사라집니다 | 1분 이슈 #shorts",
-    "at": "2026-12-01T07:00:33+09:00",
+    "at": "2026-11-30T22:00:33Z",
     "topic": ""
    },
    {
     "video_id": "uOW_Uc6IGBk",
     "title": "정년 65세, 노사 합의 또 결렬 | 1분 이슈 #shorts",
-    "at": "2026-11-30T07:30:15+09:00",
+    "at": "2026-11-29T22:30:15Z",
     "topic": ""
    },
    {
     "video_id": "LrJEEpdEFXA",
     "title": "배달비 0원, 그 계산서는 누가 낼까 | 1분 이슈",
-    "at": "2026-11-29T20:45:52+09:00",
+    "at": "2026-11-29T11:45:52Z",
     "topic": ""
    },
    {
     "video_id": "MtEH4Ol7SZM",
     "title": "3초 목소리로 딸인 척? AI 보이스피싱, 끊고 원래 번호로 | 1분 이슈",
-    "at": "2026-11-29T20:32:06+09:00",
+    "at": "2026-11-29T11:32:06Z",
     "topic": ""
    },
    {
     "video_id": "4nIiHLWJc-s",
     "title": "우체국 해킹, 등기우편 보낸 사람 11만 명 정보 털렸다 | 1분 이슈 #shorts",
-    "at": "2026-11-28T19:18:51+09:00",
+    "at": "2026-11-28T10:18:51Z",
     "topic": ""
    },
    {
     "video_id": "PYcZ6WFCTaA",
     "title": "160문제 중 1개만 틀린 세무사 수석, AI 커닝을 자수했습니다",
-    "at": "2026-11-28T18:02:34+09:00",
+    "at": "2026-11-28T09:02:34Z",
     "topic": ""
    }
   ],
@@ -942,6 +3294,180 @@
     "title": "2010년 딥워터 호라이즌 원유 유출",
     "at": "2026-12-10T23:15:39+00:00",
     "topic": "1900년 갤버스턴 허리케인"
+   },
+   {
+    "video_id": "3xazxomYVeM",
+    "title": "2004년 인도양 지진 해일",
+    "at": "2026-12-12T14:52:40+09:00",
+    "topic": "2004년 인도양 지진 해일"
+   },
+   {
+    "video_id": "HrU2IJCMIkg",
+    "title": "1900 갤버스턴 허리케인",
+    "at": "2026-12-15T13:20:00+09:00",
+    "topic": "1900 갤버스턴 허리케인"
+   },
+   {
+    "video_id": "TmcoGm43NIE",
+    "title": "1903 이로쿼이 극장 화재",
+    "at": "2026-12-15T13:20:00+09:00",
+    "topic": "1903 이로쿼이 극장 화재"
+   },
+   {
+    "video_id": "YvK_WsmGAnE",
+    "title": "1908 메시나 지진",
+    "at": "2026-12-15T13:20:00+09:00",
+    "topic": "1908 메시나 지진"
+   },
+   {
+    "video_id": "QNMV4BmfM7U",
+    "title": "1902 몽펠레 화산",
+    "at": "2026-12-15T13:20:00+09:00",
+    "topic": "1902 몽펠레 화산"
+   },
+   {
+    "video_id": "Yg5sVjCOWPw",
+    "title": "1980 세인트헬렌스",
+    "at": "2026-12-15T13:20:00+09:00",
+    "topic": "1980 세인트헬렌스"
+   },
+   {
+    "video_id": "ndYerkj4Zq4",
+    "title": "1964 알래스카 대지진",
+    "at": "2026-12-15T13:20:00+09:00",
+    "topic": "1964 알래스카 대지진"
+   },
+   {
+    "video_id": "lkrorZuhIZE",
+    "title": "1928 세인트프랜시스 댐",
+    "at": "2026-12-15T13:20:00+09:00",
+    "topic": "1928 세인트프랜시스 댐"
+   },
+   {
+    "video_id": "s-dijL_OXRQ",
+    "title": "1985 멕시코시티 지진",
+    "at": "2026-12-15T13:20:00+09:00",
+    "topic": "1985 멕시코시티 지진"
+   },
+   {
+    "video_id": "IQ-v7iz5Js4",
+    "title": "1923 간토 대지진",
+    "at": "2026-12-15T13:20:00+09:00",
+    "topic": "1923 간토 대지진"
+   },
+   {
+    "video_id": "UYq0JLBox4Q",
+    "title": "비행선은 폭풍 속에서 꼬리부터 부러졌다 · 1933 USS 애크런 추락 | 그날의 사고",
+    "at": "2026-12-20T08:00:31Z",
+    "topic": ""
+   },
+   {
+    "video_id": "z7MZNX1zYp4",
+    "title": "295명이 돌아오지 못한 오후 3시 · 1937 뉴런던 학교 폭발 | 그날의 사고",
+    "at": "2026-12-19T22:00:15Z",
+    "topic": ""
+   },
+   {
+    "video_id": "P5aErA_-2KI",
+    "title": "3분 만에 두 엔진이 멈췄다 · 2009 허드슨강 불시착 | 그날의 사고",
+    "at": "2026-12-18T19:17:41Z",
+    "topic": ""
+   },
+   {
+    "video_id": "jTh3-OiD6u0",
+    "title": "오후 2시 46분, 바닷물이 마을을 삼켰다 · 2011 도호쿠 대지진 | 그날의 사고",
+    "at": "2026-12-18T19:17:29Z",
+    "topic": ""
+   },
+   {
+    "video_id": "eywVx9yIYA8",
+    "title": "73초, 하늘에 갈라진 연기 · 1986 챌린저호 | 그날의 사고",
+    "at": "2026-12-18T19:17:24Z",
+    "topic": ""
+   },
+   {
+    "video_id": "THjEf-Yw_nw",
+    "title": "발사도 못 한 채 타버린 우주선 · 1967 아폴로 1호 화재 | 그날의 사고",
+    "at": "2026-12-18T19:17:12Z",
+    "topic": ""
+   },
+   {
+    "video_id": "B2AcFBZVfSY",
+    "title": "세 채의 집을 뚫고 떨어진 비행기 · 1946 하워드 휴즈 XF-11 추락 | 그날의 사고",
+    "at": "2026-12-18T19:17:06Z",
+    "topic": ""
+   },
+   {
+    "video_id": "WDAN597jqsM",
+    "title": "마지막 분화는 전쟁 중에 왔습니다 · 1944 베수비오 화산 | 그날의 사고",
+    "at": "2026-12-18T19:17:02Z",
+    "topic": ""
+   },
+   {
+    "video_id": "HiTxyHahxac",
+    "title": "두 허리케인이 지나간 뒤 · 1955 북동부 대홍수 | 그날의 사고",
+    "at": "2026-12-18T19:16:59Z",
+    "topic": ""
+   },
+   {
+    "video_id": "JAmqW9e4lMA",
+    "title": "24시간 만에 지구 반대편까지 · 1960 발디비아 대지진 | 그날의 사고",
+    "at": "2026-12-18T19:16:55Z",
+    "topic": ""
+   },
+   {
+    "video_id": "-c2lpuXhoZI",
+    "title": "아무도 믿지 않은 예보 · 1938 뉴잉글랜드 허리케인 | 그날의 사고",
+    "at": "2026-12-18T19:16:49Z",
+    "topic": ""
+   },
+   {
+    "video_id": "355ynb9z_O0",
+    "title": "바람이 부는 날마다 흔들린 다리 · 1940 터코마 내로스 다리 | 그날의 사고",
+    "at": "2026-12-18T19:13:30Z",
+    "topic": ""
+   },
+   {
+    "video_id": "bPHE-eu9lH4",
+    "title": "눈이 녹은 활주로, 세 번째 이륙 · 1958 뮌헨 비행기 참사 | 그날의 사고",
+    "at": "2026-12-17T21:39:32Z",
+    "topic": ""
+   },
+   {
+    "video_id": "8BwvLoqM6LI",
+    "title": "사고를 부른 건 '이륙'이라는 한 단어였습니다 · 1977 테네리페 공항 참사 | 그날의 사고",
+    "at": "2026-12-15T00:58:29Z",
+    "topic": ""
+   },
+   {
+    "video_id": "A4Y8YgMvtLk",
+    "title": "부두에서 6미터, 배가 옆으로 누웠다 · 1915 이스트랜드호 전복 | 그날의 사고",
+    "at": "2026-12-14T08:00:10Z",
+    "topic": ""
+   },
+   {
+    "video_id": "D1nodxSFV9s",
+    "title": "1,021명이 이스트강에서 죽었습니다 · 1904 제너럴 슬로컴호 화재 | 그날의 사고",
+    "at": "2026-12-13T22:00:13Z",
+    "topic": ""
+   },
+   {
+    "video_id": "d1vQ8lTJEN4",
+    "title": "점심시간에 골목을 삼킨 8미터 검은 벽 · 1919 보스턴 당밀 대홍수 | 그날의 사고",
+    "at": "2026-12-13T08:00:15Z",
+    "topic": ""
+   },
+   {
+    "video_id": "xW0owvOemCc",
+    "title": "하늘이 끝난 그날 #shorts",
+    "at": "2026-12-09T11:57:44Z",
+    "topic": ""
+   },
+   {
+    "video_id": "cMlRoYbxaRE",
+    "title": "2010년 칠레 산호세 광산 33인 매몰",
+    "at": "2026-12-06T09:26:14Z",
+    "topic": ""
    }
   ],
   "just5s": [
@@ -958,12 +3484,36 @@
     "topic": ""
    },
    {
-    "video_id": "xAhkRLAtJgs",
-    "title": "No Oxygen for 5 Seconds",
-    "at": "2026-12-04T17:01:29+09:00",
+    "video_id": "jvHWM13ANX0",
+    "title": "만약 달이 지구와 5시간 만에 충돌한다면? | What If the Moon Crashed Into Earth in 5 Hours? #shorts",
+    "at": "2026-12-20T03:16:06Z",
+    "topic": ""
+   },
+   {
+    "video_id": "1HIl7DtJ5b4",
+    "title": "만약 지구가 블랙홀에 빨려 들어간다면? | What If Earth Fell Into a Black Hole? #shorts",
+    "at": "2026-12-19T09:00:16Z",
+    "topic": ""
+   },
+   {
+    "video_id": "MVbPZFyEZzc",
+    "title": "만약 지구의 중력이 5초 동안 사라진다면? | What If Earth Lost Gravity for 5 Seconds? #shorts",
+    "at": "2026-12-17T09:00:03Z",
+    "topic": ""
+   },
+   {
+    "video_id": "adREEN2JLj0",
+    "title": "만약 지구 자전이 5초 동안 멈춘다면? | What If Earth Stopped Spinning for 5 Seconds? #shorts",
+    "at": "2026-12-16T09:00:06Z",
+    "topic": ""
+   },
+   {
+    "video_id": "m2Al-okbIoE",
+    "title": "만약 하늘의 구름이 모두 사라진다면? | What If All Clouds Disappeared? #shorts",
+    "at": "2026-12-15T11:05:02Z",
     "topic": ""
    }
   ]
  },
- "total_pairs": 10
+ "total_pairs": 96
 }

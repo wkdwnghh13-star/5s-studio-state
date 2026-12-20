@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-12T14:47:40+09:00",
+ "updated_at": "2026-12-20T18:12:55+09:00",
  "items": [
   {
    "at": "2026-12-11T18:49:57+09:00",
@@ -714,6 +714,54 @@
    "reason": "컷-내레이션 불일치",
    "detail": "장면 2 — 장면 대상(debris, remains, ruin, wreck)이 화면에 없음 (visual: 해일이 지나간 뒤 파괴된 인도네시아 해안 도로와 잔해의 모습 / clip: File:Rear Admiral Suraj Berry, sharing his account of management of Sr)",
    "message": "장면 화면이 대본의 visual 과 다릅니다 — 실제 자료 표기를 빼고 중립 컷으로 처리했습니다."
+  },
+  {
+   "at": "2026-12-20T17:52:28+09:00",
+   "channel": "knowledge",
+   "channel_name": "1분 잡지식",
+   "title": "중세 사람들은 지구가 평평하다 믿지 않았다",
+   "slot": "manual",
+   "job_id": "261220-175212-uwxq",
+   "kind": "render",
+   "reason": "게이트 반려(주제 재선정으로 해결) — 앱 알림 제외",
+   "detail": "FactCheckError: 실화 근거 확인 실패 — 실제 사건으로 확인되지 않아 대본을 만들지 않았습니다(knowledge · 중세 사람들은 지구가 평평하다 믿지 않았다) — 기관 '역사학계 및 미국역사학회'이(가) 본문에 나오지 않습니다 / 사건이 일어난 연도가 대본에 없습니다 / 실존 인물 실명이 본문에 나오지 않습니다: 토마스 아퀴나스, 단테 알리기에리",
+   "popup": false
+  },
+  {
+   "at": "2026-12-20T17:52:30+09:00",
+   "channel": "knowledge",
+   "channel_name": "1분 잡지식",
+   "title": "중세 사람들은 지구가 평평하다 믿지 않았다",
+   "slot": "20261220-07:00",
+   "job_id": "",
+   "kind": "render",
+   "reason": "게이트 반려(주제 재선정으로 해결) — 앱 알림 제외",
+   "detail": "FactCheckError: 실화 근거 확인 실패 — 실제 사건으로 확인되지 않아 대본을 만들지 않았습니다(knowledge · 중세 사람들은 지구가 평평하다 믿지 않았다) — 기관 '역사학계 및 미국역사학회'이(가) 본문에 나오지 않습니다 / 사건이 일어난 연도가 대본에 없습니다 / 실존 인물 실명이 본문에 나오지 않습니다: 토마스 아퀴나스, 단테 알리기에리",
+   "popup": false
+  },
+  {
+   "at": "2026-12-20T18:12:53+09:00",
+   "channel": "issue",
+   "channel_name": "1분 이슈",
+   "title": "배달 오토바이 막은 아파트, 21일 국토부가 꺼낸 묘수 · 2026 아파트 단지 내 배달 오토바이 출입 제한 갈등",
+   "slot": "manual",
+   "job_id": "261220-181035-om4c",
+   "kind": "render",
+   "reason": "할당량 초과 — 자동 재시도 대기(사용자 조치 불필요)",
+   "detail": "RuntimeError: 모든 후보 실패: pixabay:42920: 디스크 공간 부족: [WinError 87] 매개 변수가 틀립니다: 'C:\\\\actions-runner\\\\_work\\\\5s-studio-cloud\\\\5s-studio-cloud\\\\data\\\\clips\\\\pixabay:42920.mp4.part' -> 'C:\\\\actions-runner\\\\_work\\\\5s-studio-cloud\\\\5s-studio-cloud\\\\data\\\\clips\\\\pixabay:42920.mp4' | pixabay:214855: 디스크 공간 부족: [WinError 87",
+   "popup": false
+  },
+  {
+   "at": "2026-12-20T18:12:55+09:00",
+   "channel": "issue",
+   "channel_name": "1분 이슈",
+   "title": "배달기사도 안 올라오는데 음식은 집 앞까지…아파트 배달 갈등에 나온 묘수",
+   "slot": "20261220-07:00",
+   "job_id": "",
+   "kind": "render",
+   "reason": "할당량 초과 — 자동 재시도 대기(사용자 조치 불필요)",
+   "detail": "RuntimeError: 모든 후보 실패: pixabay:42920: 디스크 공간 부족: [WinError 87] 매개 변수가 틀립니다: 'C:\\\\actions-runner\\\\_work\\\\5s-studio-cloud\\\\5s-studio-cloud\\\\data\\\\clips\\\\pixabay:42920.mp4.part' -> 'C:\\\\actions-runner\\\\_work\\\\5s-studio-cloud\\\\5s-studio-cloud\\\\data\\\\clips\\\\pixabay:42920.mp4' | pixabay:214855: 디스크 공간 부족: [WinError 87",
+   "popup": false
   }
  ]
 }
