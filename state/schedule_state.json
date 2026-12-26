@@ -1,72 +1,6 @@
 {
  "scheduled_slots": {
   "crime": {
-   "20261218-07:00": {
-    "slot": "20261218-07:00",
-    "video_id": "f10hQwCXslA",
-    "url": "https://youtube.com/shorts/f10hQwCXslA",
-    "title": "1914 사라예보 암살",
-    "topic": "1914 사라예보 암살",
-    "topic_requested": "1914 사라예보 암살",
-    "topic_swapped": false,
-    "publish_at": "",
-    "at": "2026-12-15T13:20:00+09:00",
-    "mode": "manual",
-    "status": "uploaded"
-   },
-   "20261219-07:00": {
-    "slot": "20261219-07:00",
-    "video_id": "oF7KRXcBW80",
-    "url": "https://youtube.com/shorts/oF7KRXcBW80",
-    "title": "1910 LA타임스 폭탄",
-    "topic": "1910 LA타임스 폭탄",
-    "topic_requested": "1910 LA타임스 폭탄",
-    "topic_swapped": false,
-    "publish_at": "",
-    "at": "2026-12-15T13:20:00+09:00",
-    "mode": "manual",
-    "status": "uploaded"
-   },
-   "20261218-17:00": {
-    "slot": "20261218-17:00",
-    "video_id": "",
-    "url": "",
-    "title": "수동 제작(호야)",
-    "topic": "",
-    "topic_requested": "",
-    "topic_swapped": false,
-    "publish_at": "",
-    "at": "2026-12-15T13:20:00+09:00",
-    "mode": "manual",
-    "status": "manual_hold"
-   },
-   "20261219-17:00": {
-    "slot": "20261219-17:00",
-    "video_id": "",
-    "url": "",
-    "title": "수동 제작(호야)",
-    "topic": "",
-    "topic_requested": "",
-    "topic_swapped": false,
-    "publish_at": "",
-    "at": "2026-12-15T13:20:00+09:00",
-    "mode": "manual",
-    "status": "manual_hold"
-   },
-   "20261221-17:00": {
-    "slot": "20261221-17:00",
-    "video_id": "fK9bLVQfDJo",
-    "url": "https://youtube.com/shorts/fK9bLVQfDJo",
-    "title": "테이프 한 장이 대통령을 끌어내렸다 · 1972 워터게이트 | 그날의 범죄",
-    "topic": "1972 워터게이트 | 그날의 범죄",
-    "publish_at": "2026-12-21T17:00:00+09:00",
-    "at": "2026-12-20T17:39:19+09:00",
-    "mode": "schedule",
-    "status": "scheduled",
-    "source": "youtube",
-    "recovered": true,
-    "verified_at": "2026-12-20T17:39:19+09:00"
-   },
    "20261226-07:00": {
     "slot": "20261226-07:00",
     "video_id": "TBswhMligiE",
@@ -136,131 +70,9 @@
     "source": "youtube",
     "recovered": true,
     "verified_at": "2026-12-20T17:39:19+09:00"
-   },
-   "20261223-17:00": {
-    "slot": "20261223-17:00",
-    "video_id": "Hx-Zi1ih7IQ",
-    "url": "https://youtube.com/shorts/Hx-Zi1ih7IQ",
-    "title": "혜성 뒤에 우주선이 있다고 믿었다 · 1997 헤븐스 게이트 | 그날의 범죄",
-    "topic": "1997 헤븐스 게이트 | 그날의 범죄",
-    "publish_at": "2026-12-23T17:00:00+09:00",
-    "at": "2026-12-20T17:39:19+09:00",
-    "mode": "schedule",
-    "status": "scheduled",
-    "source": "youtube",
-    "recovered": true,
-    "verified_at": "2026-12-20T17:39:19+09:00"
-   },
-   "20261223-07:00": {
-    "slot": "20261223-07:00",
-    "video_id": "rVgF7tSUjRs",
-    "url": "https://youtube.com/shorts/rVgF7tSUjRs",
-    "title": "오전 9시 2분, 렌터카가 건물 앞에 섰다 · 1995 오클라호마시티 폭탄 | 그날의 범죄",
-    "topic": "1995 오클라호마시티 폭탄 | 그날의 범죄",
-    "publish_at": "2026-12-23T07:00:00+09:00",
-    "at": "2026-12-20T17:39:19+09:00",
-    "mode": "schedule",
-    "status": "scheduled",
-    "source": "youtube",
-    "recovered": true,
-    "verified_at": "2026-12-20T17:39:19+09:00"
-   },
-   "20261222-17:00": {
-    "slot": "20261222-17:00",
-    "video_id": "diVKrWD1U98",
-    "url": "https://youtube.com/shorts/diVKrWD1U98",
-    "title": "악수하러 나선 사람이 권총을 꺼냈다 · 1901 매킨리 대통령 암살 | 그날의 범죄",
-    "topic": "1901 매킨리 대통령 암살 | 그날의 범죄",
-    "publish_at": "2026-12-22T17:00:00+09:00",
-    "at": "2026-12-20T17:39:19+09:00",
-    "mode": "schedule",
-    "status": "scheduled",
-    "source": "youtube",
-    "recovered": true,
-    "verified_at": "2026-12-20T17:39:19+09:00"
-   },
-   "20261222-07:00": {
-    "slot": "20261222-07:00",
-    "video_id": "WOd_Tg794RI",
-    "url": "https://youtube.com/shorts/WOd_Tg794RI",
-    "title": "전쟁을 일으킨 것도 죄가 될 수 있을까 · 1945 뉘른베르크 재판 | 그날의 범죄",
-    "topic": "1945 뉘른베르크 재판 | 그날의 범죄",
-    "publish_at": "2026-12-22T07:00:00+09:00",
-    "at": "2026-12-20T17:39:19+09:00",
-    "mode": "schedule",
-    "status": "scheduled",
-    "source": "youtube",
-    "recovered": true,
-    "verified_at": "2026-12-20T17:39:19+09:00"
-   },
-   "20261221-07:00": {
-    "slot": "20261221-07:00",
-    "video_id": "-5XuH09v-hA",
-    "url": "https://youtube.com/shorts/-5XuH09v-hA",
-    "title": "왜 그녀의 이름은 검은 달리아가 됐을까 · 1947 엘리자베스 쇼트 사건 | 그날의 범죄",
-    "topic": "1947 엘리자베스 쇼트 사건 | 그날의 범죄",
-    "publish_at": "2026-12-21T07:00:00+09:00",
-    "at": "2026-12-20T17:39:19+09:00",
-    "mode": "schedule",
-    "status": "scheduled",
-    "source": "youtube",
-    "recovered": true,
-    "verified_at": "2026-12-20T17:39:19+09:00"
    }
   },
   "accident": {
-   "20261218-07:00": {
-    "slot": "20261218-07:00",
-    "video_id": "ndYerkj4Zq4",
-    "url": "https://youtube.com/shorts/ndYerkj4Zq4",
-    "title": "1964 알래스카 대지진",
-    "topic": "1964 알래스카 대지진",
-    "topic_requested": "1964 알래스카 대지진",
-    "topic_swapped": false,
-    "publish_at": "",
-    "at": "2026-12-15T13:20:00+09:00",
-    "mode": "manual",
-    "status": "uploaded"
-   },
-   "20261218-17:00": {
-    "slot": "20261218-17:00",
-    "video_id": "lkrorZuhIZE",
-    "url": "https://youtube.com/shorts/lkrorZuhIZE",
-    "title": "1928 세인트프랜시스 댐",
-    "topic": "1928 세인트프랜시스 댐",
-    "topic_requested": "1928 세인트프랜시스 댐",
-    "topic_swapped": false,
-    "publish_at": "",
-    "at": "2026-12-15T13:20:00+09:00",
-    "mode": "manual",
-    "status": "uploaded"
-   },
-   "20261219-07:00": {
-    "slot": "20261219-07:00",
-    "video_id": "s-dijL_OXRQ",
-    "url": "https://youtube.com/shorts/s-dijL_OXRQ",
-    "title": "1985 멕시코시티 지진",
-    "topic": "1985 멕시코시티 지진",
-    "topic_requested": "1985 멕시코시티 지진",
-    "topic_swapped": false,
-    "publish_at": "",
-    "at": "2026-12-15T13:20:00+09:00",
-    "mode": "manual",
-    "status": "uploaded"
-   },
-   "20261219-17:00": {
-    "slot": "20261219-17:00",
-    "video_id": "IQ-v7iz5Js4",
-    "url": "https://youtube.com/shorts/IQ-v7iz5Js4",
-    "title": "1923 간토 대지진",
-    "topic": "1923 간토 대지진",
-    "topic_requested": "1923 간토 대지진",
-    "topic_swapped": false,
-    "publish_at": "",
-    "at": "2026-12-15T13:20:00+09:00",
-    "mode": "manual",
-    "status": "uploaded"
-   },
    "20261226-07:00": {
     "slot": "20261226-07:00",
     "video_id": "P5aErA_-2KI",
@@ -331,163 +143,78 @@
     "recovered": true,
     "verified_at": "2026-12-20T17:39:19+09:00"
    },
-   "20261223-17:00": {
-    "slot": "20261223-17:00",
-    "video_id": "WDAN597jqsM",
-    "url": "https://youtube.com/shorts/WDAN597jqsM",
-    "title": "마지막 분화는 전쟁 중에 왔습니다 · 1944 베수비오 화산 | 그날의 사고",
-    "topic": "1944 베수비오 화산 | 그날의 사고",
-    "publish_at": "2026-12-23T17:00:00+09:00",
-    "at": "2026-12-20T17:39:19+09:00",
+   "20270102-17:00": {
+    "slot": "20270102-17:00",
+    "video_id": "4UpS1jQ0Ro8",
+    "url": "https://youtube.com/shorts/4UpS1jQ0Ro8",
+    "title": "용암 호수가 사라진 뒤, 화산이 터졌다 · 1924 할레마우마우 폭발 | 그날의 사고",
+    "topic": "1924 할레마우마우 폭발 | 그날의 사고",
+    "publish_at": "2027-01-02T17:00:00+09:00",
+    "at": "2026-12-26T18:47:26+09:00",
     "mode": "schedule",
     "status": "scheduled",
     "source": "youtube",
     "recovered": true,
-    "verified_at": "2026-12-20T17:39:19+09:00"
+    "verified_at": "2026-12-26T18:47:26+09:00"
    },
-   "20261223-07:00": {
-    "slot": "20261223-07:00",
-    "video_id": "HiTxyHahxac",
-    "url": "https://youtube.com/shorts/HiTxyHahxac",
-    "title": "두 허리케인이 지나간 뒤 · 1955 북동부 대홍수 | 그날의 사고",
-    "topic": "1955 북동부 대홍수 | 그날의 사고",
-    "publish_at": "2026-12-23T07:00:00+09:00",
-    "at": "2026-12-20T17:39:19+09:00",
+   "20270102-07:00": {
+    "slot": "20270102-07:00",
+    "video_id": "b8GRkNFZLt0",
+    "url": "https://youtube.com/shorts/b8GRkNFZLt0",
+    "title": "80피트의 강물 · 1937 오하이오강 대홍수 | 그날의 사고",
+    "topic": "1937 오하이오강 대홍수 | 그날의 사고",
+    "publish_at": "2027-01-02T07:00:00+09:00",
+    "at": "2026-12-26T18:47:26+09:00",
     "mode": "schedule",
     "status": "scheduled",
     "source": "youtube",
     "recovered": true,
-    "verified_at": "2026-12-20T17:39:19+09:00"
+    "verified_at": "2026-12-26T18:47:26+09:00"
    },
-   "20261222-17:00": {
-    "slot": "20261222-17:00",
-    "video_id": "JAmqW9e4lMA",
-    "url": "https://youtube.com/shorts/JAmqW9e4lMA",
-    "title": "24시간 만에 지구 반대편까지 · 1960 발디비아 대지진 | 그날의 사고",
-    "topic": "1960 발디비아 대지진 | 그날의 사고",
-    "publish_at": "2026-12-22T17:00:00+09:00",
-    "at": "2026-12-20T17:39:19+09:00",
+   "20270101-17:00": {
+    "slot": "20270101-17:00",
+    "video_id": "lIcIOKfAA2s",
+    "url": "https://youtube.com/shorts/lIcIOKfAA2s",
+    "title": "저녁 8시 30분, 예고는 없었다 · 1953 플린트-비처 토네이도 | 그날의 사고",
+    "topic": "1953 플린트-비처 토네이도 | 그날의 사고",
+    "publish_at": "2027-01-01T17:00:00+09:00",
+    "at": "2026-12-26T18:47:26+09:00",
     "mode": "schedule",
     "status": "scheduled",
     "source": "youtube",
     "recovered": true,
-    "verified_at": "2026-12-20T17:39:19+09:00"
+    "verified_at": "2026-12-26T18:47:26+09:00"
    },
-   "20261222-07:00": {
-    "slot": "20261222-07:00",
-    "video_id": "-c2lpuXhoZI",
-    "url": "https://youtube.com/shorts/-c2lpuXhoZI",
-    "title": "아무도 믿지 않은 예보 · 1938 뉴잉글랜드 허리케인 | 그날의 사고",
-    "topic": "1938 뉴잉글랜드 허리케인 | 그날의 사고",
-    "publish_at": "2026-12-22T07:00:00+09:00",
-    "at": "2026-12-20T17:39:19+09:00",
+   "20270101-07:00": {
+    "slot": "20270101-07:00",
+    "video_id": "wClsBJ6WNVI",
+    "url": "https://youtube.com/shorts/wClsBJ6WNVI",
+    "title": "밤 10시 18분, 부두가 사라졌다 · 1944 포트시카고 폭발 | 그날의 사고",
+    "topic": "1944 포트시카고 폭발 | 그날의 사고",
+    "publish_at": "2027-01-01T07:00:00+09:00",
+    "at": "2026-12-26T18:47:26+09:00",
     "mode": "schedule",
     "status": "scheduled",
     "source": "youtube",
     "recovered": true,
-    "verified_at": "2026-12-20T17:39:19+09:00"
+    "verified_at": "2026-12-26T18:47:26+09:00"
    },
-   "20261221-17:00": {
-    "slot": "20261221-17:00",
-    "video_id": "355ynb9z_O0",
-    "url": "https://youtube.com/shorts/355ynb9z_O0",
-    "title": "바람이 부는 날마다 흔들린 다리 · 1940 터코마 내로스 다리 | 그날의 사고",
-    "topic": "1940 터코마 내로스 다리 | 그날의 사고",
-    "publish_at": "2026-12-21T17:00:00+09:00",
-    "at": "2026-12-20T17:39:19+09:00",
+   "20261231-17:00": {
+    "slot": "20261231-17:00",
+    "video_id": "JLpPiqTzqb8",
+    "url": "https://youtube.com/shorts/JLpPiqTzqb8",
+    "title": "저녁 7시, 닻이 끌렸다 · 1954 도야마루 침몰 | 그날의 사고",
+    "topic": "1954 도야마루 침몰 | 그날의 사고",
+    "publish_at": "2026-12-31T17:00:00+09:00",
+    "at": "2026-12-26T18:47:26+09:00",
     "mode": "schedule",
     "status": "scheduled",
     "source": "youtube",
     "recovered": true,
-    "verified_at": "2026-12-20T17:39:19+09:00"
-   },
-   "20261221-07:00": {
-    "slot": "20261221-07:00",
-    "video_id": "bPHE-eu9lH4",
-    "url": "https://youtube.com/shorts/bPHE-eu9lH4",
-    "title": "눈이 녹은 활주로, 세 번째 이륙 · 1958 뮌헨 비행기 참사 | 그날의 사고",
-    "topic": "1958 뮌헨 비행기 참사 | 그날의 사고",
-    "publish_at": "2026-12-21T07:00:00+09:00",
-    "at": "2026-12-20T17:39:19+09:00",
-    "mode": "schedule",
-    "status": "scheduled",
-    "source": "youtube",
-    "recovered": true,
-    "verified_at": "2026-12-20T17:39:19+09:00"
-   },
-   "20261220-07:00": {
-    "slot": "20261220-07:00",
-    "video_id": "7HQVLRnUQAU",
-    "url": "https://youtube.com/shorts/7HQVLRnUQAU",
-    "title": "1904년 볼티모어 대화재",
-    "topic": "1904년 볼티모어 대화재",
-    "topic_requested": "2013년 태풍 하이옌",
-    "topic_swapped": true,
-    "publish_at": "2026-12-20T18:32:13+09:00",
-    "at": "2026-12-20T18:32:13+09:00",
-    "mode": "catchup",
-    "status": "published",
-    "verified_at": "2026-12-20T18:32:13+09:00",
-    "privacy_youtube": "public",
-    "title_youtube": "1904년 볼티모어 대화재",
-    "late": true,
-    "late_min": 692,
-    "late_note": "※ 지연 업로드 — 원래 07:00 공개 예정이던 편을 18:32에 올립니다."
+    "verified_at": "2026-12-26T18:47:26+09:00"
    }
   },
   "knowledge": {
-   "20261218-07:00": {
-    "slot": "20261218-07:00",
-    "video_id": "",
-    "url": "",
-    "title": "수동 제작(호야)",
-    "topic": "",
-    "topic_requested": "",
-    "topic_swapped": false,
-    "publish_at": "",
-    "at": "2026-12-15T13:20:00+09:00",
-    "mode": "manual",
-    "status": "manual_hold"
-   },
-   "20261218-17:00": {
-    "slot": "20261218-17:00",
-    "video_id": "",
-    "url": "",
-    "title": "수동 제작(호야)",
-    "topic": "",
-    "topic_requested": "",
-    "topic_swapped": false,
-    "publish_at": "",
-    "at": "2026-12-15T13:20:00+09:00",
-    "mode": "manual",
-    "status": "manual_hold"
-   },
-   "20261219-07:00": {
-    "slot": "20261219-07:00",
-    "video_id": "",
-    "url": "",
-    "title": "수동 제작(호야)",
-    "topic": "",
-    "topic_requested": "",
-    "topic_swapped": false,
-    "publish_at": "",
-    "at": "2026-12-15T13:20:00+09:00",
-    "mode": "manual",
-    "status": "manual_hold"
-   },
-   "20261219-17:00": {
-    "slot": "20261219-17:00",
-    "video_id": "",
-    "url": "",
-    "title": "수동 제작(호야)",
-    "topic": "",
-    "topic_requested": "",
-    "topic_swapped": false,
-    "publish_at": "",
-    "at": "2026-12-15T13:20:00+09:00",
-    "mode": "manual",
-    "status": "manual_hold"
-   },
    "20261226-07:00": {
     "slot": "20261226-07:00",
     "video_id": "IwCMQFpUmZ8",
@@ -558,184 +285,258 @@
     "recovered": true,
     "verified_at": "2026-12-20T17:39:19+09:00"
    },
-   "20261223-17:00": {
-    "slot": "20261223-17:00",
-    "video_id": "uv4eZsBlLFI",
-    "url": "https://youtube.com/shorts/uv4eZsBlLFI",
-    "title": "사라진 비행기, 마지막 교신은 '하울랜드 위'였다 · 1937 어밀리아 에어하트",
-    "topic": "1937 어밀리아 에어하트",
-    "publish_at": "2026-12-23T17:00:00+09:00",
-    "at": "2026-12-20T17:39:19+09:00",
+   "20270102-17:00": {
+    "slot": "20270102-17:00",
+    "video_id": "3sIUKWkYxaQ",
+    "url": "https://youtube.com/shorts/3sIUKWkYxaQ",
+    "title": "대공황 한복판, 4,800만 명이 '미래'를 보러 왔다 · 1933 시카고 만국박람회",
+    "topic": "1933 시카고 만국박람회",
+    "publish_at": "2027-01-02T17:00:00+09:00",
+    "at": "2026-12-26T18:47:26+09:00",
     "mode": "schedule",
     "status": "scheduled",
     "source": "youtube",
     "recovered": true,
-    "verified_at": "2026-12-20T17:39:19+09:00"
+    "verified_at": "2026-12-26T18:47:26+09:00"
    },
-   "20261223-07:00": {
-    "slot": "20261223-07:00",
-    "video_id": "T6kMziGF1DE",
-    "url": "https://youtube.com/shorts/T6kMziGF1DE",
-    "title": "뉴욕에서 파리까지 33시간 30분 · 1927 린드버그",
-    "topic": "1927 린드버그",
-    "publish_at": "2026-12-23T07:00:00+09:00",
-    "at": "2026-12-20T17:39:19+09:00",
+   "20270102-07:00": {
+    "slot": "20270102-07:00",
+    "video_id": "odyDWQFCKJY",
+    "url": "https://youtube.com/shorts/odyDWQFCKJY",
+    "title": "차 한 대 조립 시간, 12시간에서 93분으로 · 1913 포드 조립 라인",
+    "topic": "1913 포드 조립 라인",
+    "publish_at": "2027-01-02T07:00:00+09:00",
+    "at": "2026-12-26T18:47:26+09:00",
     "mode": "schedule",
     "status": "scheduled",
     "source": "youtube",
     "recovered": true,
-    "verified_at": "2026-12-20T17:39:19+09:00"
+    "verified_at": "2026-12-26T18:47:26+09:00"
    },
-   "20261222-17:00": {
-    "slot": "20261222-17:00",
-    "video_id": "oDIFx-40X1M",
-    "url": "https://youtube.com/shorts/oDIFx-40X1M",
-    "title": "2초짜리 영상이 영화의 시작이었다 · 1888 라운드헤이 정원",
-    "topic": "1888 라운드헤이 정원",
-    "publish_at": "2026-12-22T17:00:00+09:00",
-    "at": "2026-12-20T17:39:19+09:00",
+   "20270101-17:00": {
+    "slot": "20270101-17:00",
+    "video_id": "05JL6fq9qMw",
+    "url": "https://youtube.com/shorts/05JL6fq9qMw",
+    "title": "두 바다 사이 82킬로미터, 10년 동안 파냈다 · 1914 파나마 운하",
+    "topic": "1914 파나마 운하",
+    "publish_at": "2027-01-01T17:00:00+09:00",
+    "at": "2026-12-26T18:47:26+09:00",
     "mode": "schedule",
     "status": "scheduled",
     "source": "youtube",
     "recovered": true,
-    "verified_at": "2026-12-20T17:39:19+09:00"
+    "verified_at": "2026-12-26T18:47:26+09:00"
    },
-   "20261222-07:00": {
-    "slot": "20261222-07:00",
-    "video_id": "kfm-uZif7qw",
-    "url": "https://youtube.com/shorts/kfm-uZif7qw",
-    "title": "달에 간 사람들은 1902년에 이미 있었다 · 조르주 멜리에스",
-    "topic": "조르주 멜리에스",
-    "publish_at": "2026-12-22T07:00:00+09:00",
-    "at": "2026-12-20T17:39:19+09:00",
+   "20270101-07:00": {
+    "slot": "20270101-07:00",
+    "video_id": "XjZRHmud8JM",
+    "url": "https://youtube.com/shorts/XjZRHmud8JM",
+    "title": "콘크리트 325만 입방야드를 강 한가운데 부었다 · 1935 후버 댐",
+    "topic": "1935 후버 댐",
+    "publish_at": "2027-01-01T07:00:00+09:00",
+    "at": "2026-12-26T18:47:26+09:00",
     "mode": "schedule",
     "status": "scheduled",
     "source": "youtube",
     "recovered": true,
-    "verified_at": "2026-12-20T17:39:19+09:00"
+    "verified_at": "2026-12-26T18:47:26+09:00"
    },
-   "20261221-17:00": {
-    "slot": "20261221-17:00",
-    "video_id": "KkXAHMh9VeI",
-    "url": "https://youtube.com/shorts/KkXAHMh9VeI",
-    "title": "1895년 12월 28일, 파리 카페 지하의 33명 · 영화가 태어난 날",
-    "topic": "영화가 태어난 날",
-    "publish_at": "2026-12-21T17:00:00+09:00",
-    "at": "2026-12-20T17:39:19+09:00",
+   "20261231-17:00": {
+    "slot": "20261231-17:00",
+    "video_id": "eMLDeiEM4Ok",
+    "url": "https://youtube.com/shorts/eMLDeiEM4Ok",
+    "title": "개통일 하루에 20만 명이 걸어서 건넜다 · 1937 골든 게이트 브리지",
+    "topic": "1937 골든 게이트 브리지",
+    "publish_at": "2026-12-31T17:00:00+09:00",
+    "at": "2026-12-26T18:47:26+09:00",
     "mode": "schedule",
     "status": "scheduled",
     "source": "youtube",
     "recovered": true,
-    "verified_at": "2026-12-20T17:39:19+09:00"
+    "verified_at": "2026-12-26T18:47:26+09:00"
    },
-   "20261220-07:00": {
-    "slot": "20261220-07:00",
-    "video_id": "fp9mlWH2Fp0",
-    "url": "https://youtube.com/shorts/fp9mlWH2Fp0",
-    "title": "1964 키티 제노비스 살인 사건의 기록",
-    "topic": "군중 속에서 판단이 사라지는 심리",
-    "topic_requested": "사람의 침에는 통증을 지우는 성분이 있다",
+   "20261231-07:00": {
+    "slot": "20261231-07:00",
+    "video_id": "tCk4KLa1Fwg",
+    "url": "https://youtube.com/shorts/tCk4KLa1Fwg",
+    "title": "102층을 1년 45일 만에 올렸다 · 1931 엠파이어 스테이트 빌딩",
+    "topic": "1931 엠파이어 스테이트 빌딩",
+    "publish_at": "2026-12-31T07:00:00+09:00",
+    "at": "2026-12-26T18:47:26+09:00",
+    "mode": "schedule",
+    "status": "scheduled",
+    "source": "youtube",
+    "recovered": true,
+    "verified_at": "2026-12-26T18:47:26+09:00"
+   },
+   "20261226-17:00": {
+    "slot": "20261226-17:00",
+    "video_id": "lb9B93Le3OM",
+    "url": "https://youtube.com/shorts/lb9B93Le3OM",
+    "title": "하루에 50만 개가 사라지는 몸 · 1982 인체 피부 각질 탈락 현상",
+    "topic": "피부는 하루에 50만 개를 버린다",
+    "topic_requested": "뇌의 10퍼센트만 쓴다는 말의 출처",
     "topic_swapped": true,
-    "publish_at": "2026-12-20T17:39:19+09:00",
-    "at": "2026-12-20T17:39:19+09:00",
+    "publish_at": "2026-12-26T18:47:26+09:00",
+    "at": "2026-12-26T18:47:26+09:00",
     "mode": "catchup",
     "status": "published",
-    "verified_at": "2026-12-20T17:39:19+09:00",
+    "verified_at": "2026-12-26T18:47:26+09:00",
     "privacy_youtube": "public",
-    "title_youtube": "1964 키티 제노비스 살인 사건의 기록",
+    "title_youtube": "하루에 50만 개가 사라지는 몸 · 1982 인체 피부 각질 탈락 현상",
     "late": true,
-    "late_min": 639,
-    "late_note": "※ 지연 업로드 — 원래 07:00 공개 예정이던 편을 17:39에 올립니다."
+    "late_min": 107,
+    "late_note": "※ 지연 업로드 — 원래 17:00 공개 예정이던 편을 18:47에 올립니다."
    }
   },
   "issue": {
-   "20261218-07:00": {
-    "slot": "20261218-07:00",
-    "video_id": "",
-    "url": "",
-    "title": "수동 제작(호야)",
-    "topic": "",
-    "topic_requested": "",
-    "topic_swapped": false,
-    "publish_at": "",
-    "at": "2026-12-15T13:20:00+09:00",
-    "mode": "manual",
-    "status": "manual_hold"
-   },
-   "20261218-17:00": {
-    "slot": "20261218-17:00",
-    "video_id": "",
-    "url": "",
-    "title": "수동 제작(호야)",
-    "topic": "",
-    "topic_requested": "",
-    "topic_swapped": false,
-    "publish_at": "",
-    "at": "2026-12-15T13:20:00+09:00",
-    "mode": "manual",
-    "status": "manual_hold"
-   },
-   "20261219-07:00": {
-    "slot": "20261219-07:00",
-    "video_id": "",
-    "url": "",
-    "title": "수동 제작(호야)",
-    "topic": "",
-    "topic_requested": "",
-    "topic_swapped": false,
-    "publish_at": "",
-    "at": "2026-12-15T13:20:00+09:00",
-    "mode": "manual",
-    "status": "manual_hold"
-   },
-   "20261219-17:00": {
-    "slot": "20261219-17:00",
-    "video_id": "",
-    "url": "",
-    "title": "수동 제작(호야)",
-    "topic": "",
-    "topic_requested": "",
-    "topic_swapped": false,
-    "publish_at": "",
-    "at": "2026-12-15T13:20:00+09:00",
-    "mode": "manual",
-    "status": "manual_hold"
-   },
-   "20261222-07:00": {
-    "slot": "20261222-07:00",
-    "video_id": "ECGZB5JjDR8",
-    "url": "https://youtube.com/shorts/ECGZB5JjDR8",
-    "title": "집값은 3주째 내렸는데 토지거래허가구역은 6개월 더 묶였습니다 · 서울 전역·경기 12곳",
-    "topic": "서울 전역·경기 12곳",
-    "publish_at": "2026-12-22T07:00:00+09:00",
-    "at": "2026-12-20T17:39:19+09:00",
+   "20261231-17:00": {
+    "slot": "20261231-17:00",
+    "video_id": "Aa9DgMq88S0",
+    "url": "https://youtube.com/shorts/Aa9DgMq88S0",
+    "title": "수출 1조 달러 · 1인당 소득 4만 달러, 세계 4번째·6번째",
+    "topic": "1인당 소득 4만 달러, 세계 4번째·6번째",
+    "publish_at": "2026-12-31T17:00:00+09:00",
+    "at": "2026-12-26T18:47:26+09:00",
     "mode": "schedule",
     "status": "scheduled",
     "source": "youtube",
     "recovered": true,
-    "verified_at": "2026-12-20T17:39:19+09:00"
+    "verified_at": "2026-12-26T18:47:26+09:00"
    },
-   "20261221-17:00": {
-    "slot": "20261221-17:00",
-    "video_id": "YXwcfX9SrLA",
-    "url": "https://youtube.com/shorts/YXwcfX9SrLA",
-    "title": "챗GPT 구독료·마라탕도 물가에 들어간다고? · 5년 만에 바뀐 장바구니",
-    "topic": "5년 만에 바뀐 장바구니",
-    "publish_at": "2026-12-21T17:00:00+09:00",
-    "at": "2026-12-20T17:39:19+09:00",
+   "20261231-07:00": {
+    "slot": "20261231-07:00",
+    "video_id": "BaRfuV08Fb8",
+    "url": "https://youtube.com/shorts/BaRfuV08Fb8",
+    "title": "국세청, 고액체납자 914명 추적 · 3조 2천억 원을 환수했다",
+    "topic": "3조 2천억 원을 환수했다",
+    "publish_at": "2026-12-31T07:00:00+09:00",
+    "at": "2026-12-26T18:47:26+09:00",
     "mode": "schedule",
     "status": "scheduled",
     "source": "youtube",
     "recovered": true,
-    "verified_at": "2026-12-20T17:39:19+09:00"
+    "verified_at": "2026-12-26T18:47:26+09:00"
+   },
+   "20261230-17:00": {
+    "slot": "20261230-17:00",
+    "video_id": "VPIA-sXEkrg",
+    "url": "https://youtube.com/shorts/VPIA-sXEkrg",
+    "title": "PG사가 망해도 판매자 대금은? · 정산자금 60% 외부관리",
+    "topic": "정산자금 60% 외부관리",
+    "publish_at": "2026-12-30T17:00:00+09:00",
+    "at": "2026-12-26T18:47:26+09:00",
+    "mode": "schedule",
+    "status": "scheduled",
+    "source": "youtube",
+    "recovered": true,
+    "verified_at": "2026-12-26T18:47:26+09:00"
+   },
+   "20261230-07:00": {
+    "slot": "20261230-07:00",
+    "video_id": "-1rxRLW1Jqk",
+    "url": "https://youtube.com/shorts/-1rxRLW1Jqk",
+    "title": "건강보험료율 7.19% 동결 · 장기요양 13.90% 인상",
+    "topic": "장기요양 13.90% 인상",
+    "publish_at": "2026-12-30T07:00:00+09:00",
+    "at": "2026-12-26T18:47:26+09:00",
+    "mode": "schedule",
+    "status": "scheduled",
+    "source": "youtube",
+    "recovered": true,
+    "verified_at": "2026-12-26T18:47:26+09:00"
+   },
+   "20261229-17:00": {
+    "slot": "20261229-17:00",
+    "video_id": "oQFKmfTly7w",
+    "url": "https://youtube.com/shorts/oQFKmfTly7w",
+    "title": "기술집약 부사관 3년 복무 · 장려금 1,200만·월 400만 원",
+    "topic": "장려금 1,200만·월 400만 원",
+    "publish_at": "2026-12-29T17:00:00+09:00",
+    "at": "2026-12-26T18:47:26+09:00",
+    "mode": "schedule",
+    "status": "scheduled",
+    "source": "youtube",
+    "recovered": true,
+    "verified_at": "2026-12-26T18:47:26+09:00"
+   },
+   "20261229-07:00": {
+    "slot": "20261229-07:00",
+    "video_id": "-DzGIz2FEuc",
+    "url": "https://youtube.com/shorts/-DzGIz2FEuc",
+    "title": "충남이 10번째 경제자유구역, 32조 생산유발 가능할까",
+    "topic": "충남이 10번째 경제자유구역, 32조 생산유발 가능할까",
+    "publish_at": "2026-12-29T07:00:00+09:00",
+    "at": "2026-12-26T18:47:26+09:00",
+    "mode": "schedule",
+    "status": "scheduled",
+    "source": "youtube",
+    "recovered": true,
+    "verified_at": "2026-12-26T18:47:26+09:00"
+   },
+   "20261228-17:00": {
+    "slot": "20261228-17:00",
+    "video_id": "rcJrrOhOCTc",
+    "url": "https://youtube.com/shorts/rcJrrOhOCTc",
+    "title": "2029년부터 코인에 세금이 붙는다 · 손실은 3년 이월공제",
+    "topic": "손실은 3년 이월공제",
+    "publish_at": "2026-12-28T17:00:00+09:00",
+    "at": "2026-12-26T18:47:26+09:00",
+    "mode": "schedule",
+    "status": "scheduled",
+    "source": "youtube",
+    "recovered": true,
+    "verified_at": "2026-12-26T18:47:26+09:00"
+   },
+   "20261228-07:00": {
+    "slot": "20261228-07:00",
+    "video_id": "LOgEKyuzFIs",
+    "url": "https://youtube.com/shorts/LOgEKyuzFIs",
+    "title": "자율주행차 3,000대 투입 · 2028년 로보택시, 2029년 5억km",
+    "topic": "2028년 로보택시, 2029년 5억km",
+    "publish_at": "2026-12-28T07:00:00+09:00",
+    "at": "2026-12-26T18:47:26+09:00",
+    "mode": "schedule",
+    "status": "scheduled",
+    "source": "youtube",
+    "recovered": true,
+    "verified_at": "2026-12-26T18:47:26+09:00"
+   },
+   "20261227-17:00": {
+    "slot": "20261227-17:00",
+    "video_id": "OU7wbI-u94w",
+    "url": "https://youtube.com/shorts/OU7wbI-u94w",
+    "title": "1기 신도시 특별정비구역 9만 9천 호 · 일산 3만 1천·중동 2만 3천",
+    "topic": "일산 3만 1천·중동 2만 3천",
+    "publish_at": "2026-12-27T17:00:00+09:00",
+    "at": "2026-12-26T18:47:26+09:00",
+    "mode": "schedule",
+    "status": "scheduled",
+    "source": "youtube",
+    "recovered": true,
+    "verified_at": "2026-12-26T18:47:26+09:00"
+   },
+   "20261227-07:00": {
+    "slot": "20261227-07:00",
+    "video_id": "csS_OfP4mqc",
+    "url": "https://youtube.com/shorts/csS_OfP4mqc",
+    "title": "GTX 삼성역, 무정차 통과는 5~6월? · 철근 누락 기둥 80본",
+    "topic": "철근 누락 기둥 80본",
+    "publish_at": "2026-12-27T07:00:00+09:00",
+    "at": "2026-12-26T18:47:26+09:00",
+    "mode": "schedule",
+    "status": "scheduled",
+    "source": "youtube",
+    "recovered": true,
+    "verified_at": "2026-12-26T18:47:26+09:00"
    }
   }
  },
  "slots": {
   "crime": "20261220-07:00",
   "accident": "20261220-07:00",
-  "knowledge": "20261220-07:00",
-  "issue": "20261220-07:00"
+  "knowledge": "20261226-17:00",
+  "issue": "20261226-07:00"
  },
  "auto_uploads": {
   "crime": [
@@ -744,7 +545,8 @@
   ],
   "knowledge": [
    "2026-12-12T13:14:10+09:00",
-   "2026-12-20T18:04:46+09:00"
+   "2026-12-20T18:04:46+09:00",
+   "2026-12-26T19:04:08+09:00"
   ],
   "accident": [
    "2026-12-12T14:52:40+09:00",
@@ -763,14 +565,14 @@
    "at": "2026-12-20T18:32:13+09:00"
   },
   "knowledge": {
-   "date": "20261220",
+   "date": "20261226",
    "count": 1,
-   "at": "2026-12-20T17:39:19+09:00"
+   "at": "2026-12-26T18:47:26+09:00"
   },
   "issue": {
-   "date": "20261220",
+   "date": "20261226",
    "count": 1,
-   "at": "2026-12-20T17:39:19+09:00"
+   "at": "2026-12-26T18:47:26+09:00"
   }
  },
  "channels": {
@@ -799,19 +601,19 @@
    "grammar_fixes": []
   },
   "knowledge": {
-   "last_at": "2026-12-20T08:39:19+00:00",
-   "last_title": "1964 키티 제노비스 살인 사건의 기록",
+   "last_at": "2026-12-26T09:47:26+00:00",
+   "last_title": "하루에 50만 개가 사라지는 몸 · 1982 인체 피부 각질 탈락 현상",
    "ok": true,
-   "url": "https://youtube.com/shorts/fp9mlWH2Fp0",
+   "url": "https://youtube.com/shorts/lb9B93Le3OM",
    "error": null,
    "comment_status": "posted",
-   "comment_id": "UgwabHNuDLGWOVhRyYp4AaABAg",
-   "video_ratio": 0.125,
-   "direct_match_label": "직결 50% (4/8컷)",
+   "comment_id": "UgxUUU_xXVEQoj4CYYB4AaABAg",
+   "video_ratio": 0.0,
+   "direct_match_label": "직결 63% (5/8컷)",
    "grammar_fixes": []
   },
   "issue": {
-   "last_at": "2026-12-20T08:39:19+00:00",
+   "last_at": "2026-12-26T09:47:26+00:00",
    "last_title": "",
    "ok": false,
    "url": null,
@@ -825,13 +627,7 @@
      "where": "고정 댓글",
      "kind": "문장부호·띄어쓰기",
      "count": 1,
-     "sample": "이번 간담회에서 실효성 있는 대책이 나올지 여러분의 생각을 남겨 주세요 → 이번 간담회에서 실효성 있는 대책이 나올지 여러분의 생각을 남겨 주세요."
-    },
-    {
-     "where": "장면 8 나레이션",
-     "kind": "문장부호·띄어쓰기",
-     "count": 1,
-     "sample": "아파트 갈등을 풀 정부의 대책이 실효성이 있을지 지켜보게 되는군요 → 아파트 갈등을 풀 정부의 대책이 실효성이 있을지 지켜보게 되는군요."
+     "sample": "여러분은 이 빚투 열기 속에서 어떤 전략이 필요하다고 보시는지 의견 남겨 → 여러분은 이 빚투 열기 속에서 어떤 전략이 필요하다고 보시는지 의견 남겨"
     }
    ]
   }
@@ -871,7 +667,7 @@
   "published_at": "2026-12-04T17:01:00+09:00",
   "views": null,
   "source": "none",
-  "hours": 385.5,
+  "hours": 529.8,
   "samples": 4,
   "last12": [
    0,
@@ -883,23 +679,17 @@
   "ok": false,
   "reason": "조회수를 읽을 수 없어 확인 불가 — 올리지 않음",
   "reason_short": "조회수를 읽을 수 없어 확인 불가 — 올리지 않음",
-  "checked_at": "2026-12-20T18:32:13+09:00",
+  "checked_at": "2026-12-26T18:47:26+09:00",
   "gate_hours": 48,
   "gate_hourly_max": 100
  },
  "schedule_attempts": {
-  "crime": {
-   "20261220-07:00": {
-    "count": 1,
-    "at": "2026-12-20T18:32:13+09:00",
-    "last_reason": "대본 생성 실패(주제에 맞는 사실·자료 부족)"
-   }
-  },
+  "crime": {},
   "accident": {},
   "issue": {
-   "20261220-07:00": {
+   "20261226-07:00": {
     "count": 0,
-    "at": "2026-12-20T17:39:19+09:00",
+    "at": "2026-12-26T18:47:26+09:00",
     "quota": true
    }
   }

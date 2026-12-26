@@ -1,24 +1,24 @@
 {
  "channels": {
   "knowledge": {
-   "videos": 70,
-   "pairs": 45
+   "videos": 92,
+   "pairs": 56
   },
   "crime": {
-   "videos": 64,
-   "pairs": 10
+   "videos": 94,
+   "pairs": 16
   },
   "issue": {
-   "videos": 48,
-   "pairs": 23
+   "videos": 68,
+   "pairs": 63
   },
   "accident": {
-   "videos": 45,
+   "videos": 66,
    "pairs": 8
   },
   "just5s": {
-   "videos": 7,
-   "pairs": 10
+   "videos": 13,
+   "pairs": 55
   }
  },
  "pairs": [
@@ -42,6 +42,26 @@
     "눈을",
     "색을",
     "손끝"
+   ],
+   "channel": "knowledge"
+  },
+  {
+   "a": {
+    "video_id": "QhdVlYv3v-4",
+    "title": "침 속에 숨겨진 진통제 · 2006 오피오이드 펩타이드 오피르핀 발견",
+    "at": "2026-12-09T07:00:00+09:00",
+    "source": "uploads",
+    "topic": ""
+   },
+   "b": {
+    "video_id": "",
+    "title": "사람의 침 속에 숨겨진 천연 진통제 오피르핀 · 2006년 오피르핀 발견 사건",
+    "at": "2026-12-20T17:51:49+09:00",
+    "source": "history",
+    "topic": "사람의 침에는 통증을 지우는 성분이 있다"
+   },
+   "key": [
+    "E:침속천연진통제"
    ],
    "channel": "knowledge"
   },
@@ -109,6 +129,301 @@
   },
   {
    "a": {
+    "video_id": "DTURRGw-Tfg",
+    "title": "인류가 처음 달에서 지구를 봤다 · 1968 아폴로 8호",
+    "at": "2026-12-25T07:00:00+09:00",
+    "source": "schedule_state",
+    "topic": "1968 아폴로 8호"
+   },
+   "b": {
+    "video_id": "0n3hpuvlCvI",
+    "title": "달이 매년 3.8cm 멀어진다? 하루가 길어지는 진짜 이유 | 1분 잡지식",
+    "at": "2026-12-01T08:00:04Z",
+    "source": "api",
+    "topic": ""
+   },
+   "key": [
+    "아폴",
+    "지구"
+   ],
+   "channel": "knowledge"
+  },
+  {
+   "a": {
+    "video_id": "",
+    "title": "사람의 침 속에 숨겨진 천연 진통제 오피르핀 · 2006년 오피르핀 발견 사건",
+    "at": "2026-12-20T17:51:49+09:00",
+    "source": "history",
+    "topic": "사람의 침에는 통증을 지우는 성분이 있다"
+   },
+   "b": {
+    "video_id": "cetJKmqqnFk",
+    "title": "1973년 하버드에서 발견된 천연 진통제의 비밀 · 1973 하버드 대학교 신경과학 연구실 엔돌핀 발견 사건",
+    "at": "2026-12-08T22:00:00Z",
+    "source": "api",
+    "topic": ""
+   },
+   "key": [
+    "E:침속천연진통제"
+   ],
+   "channel": "knowledge"
+  },
+  {
+   "a": {
+    "video_id": "2KtvmYQVneM",
+    "title": "1933년, 미국은 강 하나를 통째로 바꾸기로 했다 · TVA",
+    "at": "2026-12-21T17:01:48Z",
+    "source": "api",
+    "topic": ""
+   },
+   "b": {
+    "video_id": "SL6s1AtgQ5A",
+    "title": "땅에 한 번도 안 닿는 32,090km 바닷길 vs 시차 21시간 3.8km 바다 #shorts",
+    "at": "2026-11-26T22:08:24Z",
+    "source": "api",
+    "topic": ""
+   },
+   "key": [
+    "미국",
+    "지나"
+   ],
+   "channel": "knowledge"
+  },
+  {
+   "a": {
+    "video_id": "dvnCrm3OHfw",
+    "title": "책상 밑으로 엎드리던 학교의 시간 · 1952 덕 앤 커버",
+    "at": "2026-12-21T17:01:44Z",
+    "source": "api",
+    "topic": ""
+   },
+   "b": {
+    "video_id": "JWd9kR3Ib4Y",
+    "title": "새벽 두 시에 보낸 문자가 아침에 창피한 이유 | 1분 잡지식 #shorts",
+    "at": "2026-12-03T08:00:04Z",
+    "source": "api",
+    "topic": ""
+   },
+   "key": [
+    "보낸",
+    "보면"
+   ],
+   "channel": "knowledge"
+  },
+  {
+   "a": {
+    "video_id": "agQgfs4ow1o",
+    "title": "마하 6.7, 유인 항공기 최고 속도는 아직 깨지지 않았다 · 1967 X-15",
+    "at": "2026-12-21T17:01:41Z",
+    "source": "api",
+    "topic": ""
+   },
+   "b": {
+    "video_id": "jS6ZwqKYmV0",
+    "title": "이륙하자마자 착륙합니다? 2.7km, 활주로보다 짧은 비행 | 1분 잡지식 #shorts",
+    "at": "2026-11-28T08:00:13Z",
+    "source": "api",
+    "topic": ""
+   },
+   "key": [
+    "비행",
+    "비행기"
+   ],
+   "channel": "knowledge"
+  },
+  {
+   "a": {
+    "video_id": "LLfgBux7Kqs",
+    "title": "1935년 4월 14일, 하늘이 검은 벽으로 변했다 · 더스트 볼",
+    "at": "2026-12-21T17:01:37Z",
+    "source": "api",
+    "topic": ""
+   },
+   "b": {
+    "video_id": "ZHmEkyi1108",
+    "title": "내일의 세계를 보러 4,500만 명이 왔다 · 1939 뉴욕 세계박람회",
+    "at": "2026-12-20T16:19:44Z",
+    "source": "api",
+    "topic": ""
+   },
+   "key": [
+    "명이",
+    "미국",
+    "하늘"
+   ],
+   "channel": "knowledge"
+  },
+  {
+   "a": {
+    "video_id": "3sIUKWkYxaQ",
+    "title": "대공황 한복판, 4,800만 명이 '미래'를 보러 왔다 · 1933 시카고 만국박람회",
+    "at": "2026-12-21T17:01:32Z",
+    "source": "api",
+    "topic": ""
+   },
+   "b": {
+    "video_id": "eMLDeiEM4Ok",
+    "title": "개통일 하루에 20만 명이 걸어서 건넜다 · 1937 골든 게이트 브리지",
+    "at": "2026-12-21T17:01:14Z",
+    "source": "api",
+    "topic": ""
+   },
+   "key": [
+    "동안",
+    "명이"
+   ],
+   "channel": "knowledge"
+  },
+  {
+   "a": {
+    "video_id": "05JL6fq9qMw",
+    "title": "두 바다 사이 82킬로미터, 10년 동안 파냈다 · 1914 파나마 운하",
+    "at": "2026-12-21T17:01:23Z",
+    "source": "api",
+    "topic": ""
+   },
+   "b": {
+    "video_id": "MoTfdnl1LPc",
+    "title": "2만 개 컨테이너, 왜 안 뒤집힐까 | 배 밑에 숨은 비밀 | 1분 잡지식 #shorts",
+    "at": "2026-11-30T08:00:09Z",
+    "source": "api",
+    "topic": ""
+   },
+   "key": [
+    "길이",
+    "배는"
+   ],
+   "channel": "knowledge"
+  },
+  {
+   "a": {
+    "video_id": "e26zYtDST-Q",
+    "title": "우주왕복선이 보잉 747 등에 얹혀 날았다 · 1977 엔터프라이즈",
+    "at": "2026-12-20T22:00:33Z",
+    "source": "api",
+    "topic": ""
+   },
+   "b": {
+    "video_id": "TTFKoZSgHbA",
+    "title": "화성에 내리기까지 7분, 로봇은 혼자였다 · 2012 큐리오시티",
+    "at": "2026-12-20T16:19:40Z",
+    "source": "api",
+    "topic": ""
+   },
+   "key": [
+    "없이",
+    "착륙",
+    "하늘"
+   ],
+   "channel": "knowledge"
+  },
+  {
+   "a": {
+    "video_id": "06OQbFNtPYw",
+    "title": "77세에 다시 우주로 간 최초의 미국인 · 존 글렌",
+    "at": "2026-12-20T16:19:48Z",
+    "source": "api",
+    "topic": ""
+   },
+   "b": {
+    "video_id": "i6vtUU37_Ng",
+    "title": "18시간 안 내림, 싱가포르→뉴욕 15,349km 직항 | 1분 잡지식 #shorts",
+    "at": "2026-11-29T11:35:32Z",
+    "source": "api",
+    "topic": ""
+   },
+   "key": [
+    "지구",
+    "타고"
+   ],
+   "channel": "knowledge"
+  },
+  {
+   "a": {
+    "video_id": "FG0UOZZzQNg",
+    "title": "달에 남은 마지막 발자국은 1972년의 것이다 · 아폴로 17호",
+    "at": "2026-12-20T16:19:37Z",
+    "source": "api",
+    "topic": ""
+   },
+   "b": {
+    "video_id": "0n3hpuvlCvI",
+    "title": "달이 매년 3.8cm 멀어진다? 하루가 길어지는 진짜 이유 | 1분 잡지식",
+    "at": "2026-12-01T08:00:04Z",
+    "source": "api",
+    "topic": ""
+   },
+   "key": [
+    "달에",
+    "아폴"
+   ],
+   "channel": "knowledge"
+  },
+  {
+   "a": {
+    "video_id": "SS_O2P6kt4g",
+    "title": "1900년 파리, 5천만 명이 전기궁전을 보러 왔다 · 파리 만국박람회",
+    "at": "2026-12-20T16:19:30Z",
+    "source": "api",
+    "topic": ""
+   },
+   "b": {
+    "video_id": "i6vtUU37_Ng",
+    "title": "18시간 안 내림, 싱가포르→뉴욕 15,349km 직항 | 1분 잡지식 #shorts",
+    "at": "2026-11-29T11:35:32Z",
+    "source": "api",
+    "topic": ""
+   },
+   "key": [
+    "거리",
+    "넘는"
+   ],
+   "channel": "knowledge"
+  },
+  {
+   "a": {
+    "video_id": "h390uorintc",
+    "title": "달에 첫 자동차를 몰고 나갔다 · 1971 아폴로 15호",
+    "at": "2026-12-20T16:19:27Z",
+    "source": "api",
+    "topic": ""
+   },
+   "b": {
+    "video_id": "0n3hpuvlCvI",
+    "title": "달이 매년 3.8cm 멀어진다? 하루가 길어지는 진짜 이유 | 1분 잡지식",
+    "at": "2026-12-01T08:00:04Z",
+    "source": "api",
+    "topic": ""
+   },
+   "key": [
+    "달에",
+    "아폴"
+   ],
+   "channel": "knowledge"
+  },
+  {
+   "a": {
+    "video_id": "h390uorintc",
+    "title": "달에 첫 자동차를 몰고 나갔다 · 1971 아폴로 15호",
+    "at": "2026-12-20T16:19:27Z",
+    "source": "api",
+    "topic": ""
+   },
+   "b": {
+    "video_id": "QBuRCyR1uC8",
+    "title": "손가락만 한 새우가 4,700도를 만든다? 태양 표면에 맞먹는 순간 | 1분 잡지식 #shorts",
+    "at": "2026-11-27T22:00:24Z",
+    "source": "api",
+    "topic": ""
+   },
+   "key": [
+    "시속",
+    "표면"
+   ],
+   "channel": "knowledge"
+  },
+  {
+   "a": {
     "video_id": "Wy4kxZttUPI",
     "title": "33만 킬로미터에서 산소 탱크가 터졌다 · 1970 아폴로 13호",
     "at": "2026-12-19T08:00:02Z",
@@ -147,90 +462,6 @@
     "연료",
     "지구",
     "타고"
-   ],
-   "channel": "knowledge"
-  },
-  {
-   "a": {
-    "video_id": "o0Rap0EbXro",
-    "title": "고장 난 우주정거장을 사람이 고쳤다 · 1973 스카이랩",
-    "at": "2026-12-18T09:11:17Z",
-    "source": "api",
-    "topic": ""
-   },
-   "b": {
-    "video_id": "QBuRCyR1uC8",
-    "title": "손가락만 한 새우가 4,700도를 만든다? 태양 표면에 맞먹는 순간 | 1분 잡지식 #shorts",
-    "at": "2026-11-27T22:00:24Z",
-    "source": "api",
-    "topic": ""
-   },
-   "key": [
-    "온도",
-    "하나"
-   ],
-   "channel": "knowledge"
-  },
-  {
-   "a": {
-    "video_id": "DTURRGw-Tfg",
-    "title": "인류가 처음 달에서 지구를 봤다 · 1968 아폴로 8호",
-    "at": "2026-12-18T09:11:08Z",
-    "source": "api",
-    "topic": ""
-   },
-   "b": {
-    "video_id": "0n3hpuvlCvI",
-    "title": "달이 매년 3.8cm 멀어진다? 하루가 길어지는 진짜 이유 | 1분 잡지식",
-    "at": "2026-12-01T08:00:04Z",
-    "source": "api",
-    "topic": ""
-   },
-   "key": [
-    "아폴",
-    "지구"
-   ],
-   "channel": "knowledge"
-  },
-  {
-   "a": {
-    "video_id": "Zr7QE5ydztM",
-    "title": "발사대에서 터진 위성 뒤에 미국의 첫 위성이 있었다 · 1958 뱅가드",
-    "at": "2026-12-18T09:11:01Z",
-    "source": "api",
-    "topic": ""
-   },
-   "b": {
-    "video_id": "0n3hpuvlCvI",
-    "title": "달이 매년 3.8cm 멀어진다? 하루가 길어지는 진짜 이유 | 1분 잡지식",
-    "at": "2026-12-01T08:00:04Z",
-    "source": "api",
-    "topic": ""
-   },
-   "key": [
-    "뒤에",
-    "지구"
-   ],
-   "channel": "knowledge"
-  },
-  {
-   "a": {
-    "video_id": "Zr7QE5ydztM",
-    "title": "발사대에서 터진 위성 뒤에 미국의 첫 위성이 있었다 · 1958 뱅가드",
-    "at": "2026-12-18T09:11:01Z",
-    "source": "api",
-    "topic": ""
-   },
-   "b": {
-    "video_id": "SL6s1AtgQ5A",
-    "title": "땅에 한 번도 안 닿는 32,090km 바닷길 vs 시차 21시간 3.8km 바다 #shorts",
-    "at": "2026-11-26T22:08:24Z",
-    "source": "api",
-    "topic": ""
-   },
-   "key": [
-    "미국",
-    "지구"
    ],
    "channel": "knowledge"
   },
@@ -1044,26 +1275,6 @@
   },
   {
    "a": {
-    "video_id": "1_Z4vGB3kvc",
-    "title": "화염에 갇힌 호텔 · 2008 뭄바이 테러 · 2008년 뭄바이 테러",
-    "at": "2026-12-10T07:00:00+09:00",
-    "source": "uploads",
-    "topic": ""
-   },
-   "b": {
-    "video_id": "",
-    "title": "상속녀가 쥔 총 · 1974 패트리시아 허스트 납치 사건",
-    "at": "2026-12-12T01:17:03+00:00",
-    "source": "history",
-    "topic": "2008 뭄바이 테러 사건"
-   },
-   "key": [
-    "E:뭄바이테러"
-   ],
-   "channel": "crime"
-  },
-  {
-   "a": {
     "video_id": "m4vp8pMnRRI",
     "title": "사라진 세 죄수 · 1962 알카트라즈 탈옥 사건",
     "at": "2026-12-11T07:00:00+09:00",
@@ -1079,6 +1290,207 @@
    },
    "key": [
     "E:알카트라즈"
+   ],
+   "channel": "crime"
+  },
+  {
+   "a": {
+    "video_id": "diVKrWD1U98",
+    "title": "악수하러 나선 사람이 권총을 꺼냈다 · 1901 매킨리 대통령 암살 | 그날의 범죄",
+    "at": "2026-12-22T17:00:00+09:00",
+    "source": "schedule_state",
+    "topic": "1901 매킨리 대통령 암살 | 그날의 범죄"
+   },
+   "b": {
+    "video_id": "X81bY2BW1jE",
+    "title": "대통령이 악수 줄에서 두 발을 맞았습니다 | 1901 매킨리 암살",
+    "at": "2026-12-05T08:00:04Z",
+    "source": "api",
+    "topic": ""
+   },
+   "key": [
+    "권총",
+    "대통령",
+    "매킨리",
+    "암살"
+   ],
+   "channel": "crime"
+  },
+  {
+   "a": {
+    "video_id": "-_pSYf4Cgzc",
+    "title": "송년 모임 중이던 카운티 사무실에 총성이 · 2015 샌버나디노 | 그날의 범죄",
+    "at": "2026-12-24T11:14:30Z",
+    "source": "api",
+    "topic": ""
+   },
+   "b": {
+    "video_id": "FZ63QzFZt1A",
+    "title": "금요일 밤, 파리 곳곳에서 동시에 터졌다 · 2015 파리 테러 | 그날의 범죄",
+    "at": "2026-12-24T11:14:27Z",
+    "source": "api",
+    "topic": ""
+   },
+   "key": [
+    "다쳤습니다",
+    "대통령",
+    "숨지고",
+    "오바마"
+   ],
+   "channel": "crime"
+  },
+  {
+   "a": {
+    "video_id": "-_pSYf4Cgzc",
+    "title": "송년 모임 중이던 카운티 사무실에 총성이 · 2015 샌버나디노 | 그날의 범죄",
+    "at": "2026-12-24T11:14:30Z",
+    "source": "api",
+    "topic": ""
+   },
+   "b": {
+    "video_id": "vdvpkACVaiQ",
+    "title": "만평을 실은 주간지 사무실에 총을 들고 들어왔다 · 2015 샤를리 엡도 | 그날의 범죄",
+    "at": "2026-12-24T11:14:24Z",
+    "source": "api",
+    "topic": ""
+   },
+   "key": [
+    "끝에",
+    "사무실"
+   ],
+   "channel": "crime"
+  },
+  {
+   "a": {
+    "video_id": "-_pSYf4Cgzc",
+    "title": "송년 모임 중이던 카운티 사무실에 총성이 · 2015 샌버나디노 | 그날의 범죄",
+    "at": "2026-12-24T11:14:30Z",
+    "source": "api",
+    "topic": ""
+   },
+   "b": {
+    "video_id": "jB_K2HEbylg",
+    "title": "자정의 영화관, 400명 관객 앞에서 총성이 · 2012 오로라 | 그날의 범죄",
+    "at": "2026-12-24T11:14:21Z",
+    "source": "api",
+    "topic": ""
+   },
+   "key": [
+    "다쳤습니다",
+    "숨지고",
+    "총격"
+   ],
+   "channel": "crime"
+  },
+  {
+   "a": {
+    "video_id": "FZ63QzFZt1A",
+    "title": "금요일 밤, 파리 곳곳에서 동시에 터졌다 · 2015 파리 테러 | 그날의 범죄",
+    "at": "2026-12-24T11:14:27Z",
+    "source": "api",
+    "topic": ""
+   },
+   "b": {
+    "video_id": "jB_K2HEbylg",
+    "title": "자정의 영화관, 400명 관객 앞에서 총성이 · 2012 오로라 | 그날의 범죄",
+    "at": "2026-12-24T11:14:21Z",
+    "source": "api",
+    "topic": ""
+   },
+   "key": [
+    "관객",
+    "다쳤습니다",
+    "벌어졌습니다",
+    "숨지고"
+   ],
+   "channel": "crime"
+  },
+  {
+   "a": {
+    "video_id": "jB_K2HEbylg",
+    "title": "자정의 영화관, 400명 관객 앞에서 총성이 · 2012 오로라 | 그날의 범죄",
+    "at": "2026-12-24T11:14:21Z",
+    "source": "api",
+    "topic": ""
+   },
+   "b": {
+    "video_id": "1BsgHBVnkps",
+    "title": "마트 앞에서 총성이 울렸다 · 2011 애리조나 턱슨 총격 | 그날의 범죄",
+    "at": "2026-12-21T17:14:20Z",
+    "source": "api",
+    "topic": ""
+   },
+   "key": [
+    "다쳤습니다",
+    "선고받았습니다",
+    "숨지고",
+    "앞에서"
+   ],
+   "channel": "crime"
+  },
+  {
+   "a": {
+    "video_id": "zLMFgwUhbjA",
+    "title": "기지 안 처리 센터에서 총성이 · 2009 포트후드 | 그날의 범죄",
+    "at": "2026-12-24T11:14:17Z",
+    "source": "api",
+    "topic": ""
+   },
+   "b": {
+    "video_id": "c5cdHx-lujQ",
+    "title": "결승선에 폭탄 두 개가 터졌다 · 2013 보스턴 마라톤 폭탄 테러 | 그날의 범죄",
+    "at": "2026-12-21T17:14:17Z",
+    "source": "api",
+    "topic": ""
+   },
+   "key": [
+    "다쳤습니다",
+    "숨지고",
+    "오후"
+   ],
+   "channel": "crime"
+  },
+  {
+   "a": {
+    "video_id": "9gIe_CkLG3E",
+    "title": "아침 11시 19분, 고등학교에 총성이 울렸다 · 1999 콜럼바인 | 그날의 범죄",
+    "at": "2026-12-24T11:14:10Z",
+    "source": "api",
+    "topic": ""
+   },
+   "b": {
+    "video_id": "FCsUHHAeoOA",
+    "title": "그런 관계는 없었다고 말했다 · 1998 빌 클린턴 탄핵 | 그날의 범죄",
+    "at": "2026-12-20T16:11:46Z",
+    "source": "api",
+    "topic": ""
+   },
+   "key": [
+    "대통령",
+    "백악관",
+    "클린턴"
+   ],
+   "channel": "crime"
+  },
+  {
+   "a": {
+    "video_id": "i0pG3QuYsOs",
+    "title": "아침 연습을 하던 야구장에 총성이 울렸다 · 2017 의회 야구장 총격 | 그날의 범죄",
+    "at": "2026-12-21T17:14:13Z",
+    "source": "api",
+    "topic": ""
+   },
+   "b": {
+    "video_id": "ai2pERGHXAM",
+    "title": "이만 명의 야외 공연장에 총성이 울렸다 · 2017 라스베이거스 총격 | 그날의 범죄",
+    "at": "2026-12-21T17:14:06Z",
+    "source": "api",
+    "topic": ""
+   },
+   "key": [
+    "범인",
+    "울렸다",
+    "총격"
    ],
    "channel": "crime"
   },
@@ -1123,51 +1535,6 @@
     "계획한",
     "부잣집",
     "시카고"
-   ],
-   "channel": "crime"
-  },
-  {
-   "a": {
-    "video_id": "TMgXfU1izhU",
-    "title": "하얀 브롱코 한 대가 고속도로를 달렸다 · 1994 O.J. 심슨 | 그날의 범죄",
-    "at": "2026-12-18T09:10:57Z",
-    "source": "api",
-    "topic": ""
-   },
-   "b": {
-    "video_id": "rVgF7tSUjRs",
-    "title": "오전 9시 2분, 렌터카가 건물 앞에 섰다 · 1995 오클라호마시티 폭탄 | 그날의 범죄",
-    "at": "2026-12-18T09:10:33Z",
-    "source": "api",
-    "topic": ""
-   },
-   "key": [
-    "근거",
-    "사실",
-    "위키백"
-   ],
-   "channel": "crime"
-  },
-  {
-   "a": {
-    "video_id": "diVKrWD1U98",
-    "title": "악수하러 나선 사람이 권총을 꺼냈다 · 1901 매킨리 대통령 암살 | 그날의 범죄",
-    "at": "2026-12-18T09:10:26Z",
-    "source": "api",
-    "topic": ""
-   },
-   "b": {
-    "video_id": "X81bY2BW1jE",
-    "title": "대통령이 악수 줄에서 두 발을 맞았습니다 | 1901 매킨리 암살",
-    "at": "2026-12-05T08:00:04Z",
-    "source": "api",
-    "topic": ""
-   },
-   "key": [
-    "권총",
-    "뉴욕",
-    "대통령",
-    "레온"
    ],
    "channel": "crime"
   },
@@ -1239,31 +1606,879 @@
   },
   {
    "a": {
-    "video_id": "YXwcfX9SrLA",
-    "title": "챗GPT 구독료·마라탕도 물가에 들어간다고? · 5년 만에 바뀐 장바구니",
-    "at": "2026-12-20T01:02:57Z",
+    "video_id": "t-DEWncsof4",
+    "title": "아이 낳으면 첫째 1,000만 원 · 내년부터 '아이맞이지원금'이 온다",
+    "at": "2026-12-26T08:00:25Z",
     "source": "api",
     "topic": ""
    },
    "b": {
-    "video_id": "-xzaaHdajR8",
-    "title": "올해의 검색어 1위 '제미나이' · 뉴스 1위는 민생지원금",
-    "at": "2026-12-18T22:00:32Z",
+    "video_id": "HLkSfec9pIs",
+    "title": "세 주고 다른 집 전세 살면? · 내년부터 전세대출 막힌다",
+    "at": "2026-12-25T08:00:11Z",
     "source": "api",
     "topic": ""
    },
    "key": [
-    "발표했습니다",
-    "제미나",
-    "챗gpt"
+    "기준",
+    "내년"
    ],
    "channel": "issue"
   },
   {
    "a": {
-    "video_id": "YXwcfX9SrLA",
-    "title": "챗GPT 구독료·마라탕도 물가에 들어간다고? · 5년 만에 바뀐 장바구니",
-    "at": "2026-12-20T01:02:57Z",
+    "video_id": "t-DEWncsof4",
+    "title": "아이 낳으면 첫째 1,000만 원 · 내년부터 '아이맞이지원금'이 온다",
+    "at": "2026-12-26T08:00:25Z",
+    "source": "api",
+    "topic": ""
+   },
+   "b": {
+    "video_id": "1WUg33-PQOk",
+    "title": "월세 세액공제 한도, 1,400만 원으로 올랐습니다 · 근로장려금도 커진다",
+    "at": "2026-12-24T08:00:18Z",
+    "source": "api",
+    "topic": ""
+   },
+   "key": [
+    "000만",
+    "200만",
+    "500만",
+    "기준"
+   ],
+   "channel": "issue"
+  },
+  {
+   "a": {
+    "video_id": "t-DEWncsof4",
+    "title": "아이 낳으면 첫째 1,000만 원 · 내년부터 '아이맞이지원금'이 온다",
+    "at": "2026-12-26T08:00:25Z",
+    "source": "api",
+    "topic": ""
+   },
+   "b": {
+    "video_id": "oQFKmfTly7w",
+    "title": "기술집약 부사관 3년 복무 · 장려금 1,200만·월 400만 원",
+    "at": "2026-12-21T20:51:44Z",
+    "source": "api",
+    "topic": ""
+   },
+   "key": [
+    "200만",
+    "내년"
+   ],
+   "channel": "issue"
+  },
+  {
+   "a": {
+    "video_id": "t-DEWncsof4",
+    "title": "아이 낳으면 첫째 1,000만 원 · 내년부터 '아이맞이지원금'이 온다",
+    "at": "2026-12-26T08:00:25Z",
+    "source": "api",
+    "topic": ""
+   },
+   "b": {
+    "video_id": "asycA69z2jw",
+    "title": "한국은행을 대구·세종으로? · 총재 \"심장을 떼어내는 일\"",
+    "at": "2026-12-20T22:00:13Z",
+    "source": "api",
+    "topic": ""
+   },
+   "key": [
+    "내년",
+    "예산"
+   ],
+   "channel": "issue"
+  },
+  {
+   "a": {
+    "video_id": "t-DEWncsof4",
+    "title": "아이 낳으면 첫째 1,000만 원 · 내년부터 '아이맞이지원금'이 온다",
+    "at": "2026-12-26T08:00:25Z",
+    "source": "api",
+    "topic": ""
+   },
+   "b": {
+    "video_id": "GBc6SqYsp_k",
+    "title": "둘째 낳으면 특별공급 한 번 더 · 결혼 페널티 손질",
+    "at": "2026-12-17T08:00:29Z",
+    "source": "api",
+    "topic": ""
+   },
+   "key": [
+    "낳으면",
+    "둘째"
+   ],
+   "channel": "issue"
+  },
+  {
+   "a": {
+    "video_id": "HLkSfec9pIs",
+    "title": "세 주고 다른 집 전세 살면? · 내년부터 전세대출 막힌다",
+    "at": "2026-12-25T08:00:11Z",
+    "source": "api",
+    "topic": ""
+   },
+   "b": {
+    "video_id": "1WUg33-PQOk",
+    "title": "월세 세액공제 한도, 1,400만 원으로 올랐습니다 · 근로장려금도 커진다",
+    "at": "2026-12-24T08:00:18Z",
+    "source": "api",
+    "topic": ""
+   },
+   "key": [
+    "1일부터",
+    "기준",
+    "대상"
+   ],
+   "channel": "issue"
+  },
+  {
+   "a": {
+    "video_id": "HLkSfec9pIs",
+    "title": "세 주고 다른 집 전세 살면? · 내년부터 전세대출 막힌다",
+    "at": "2026-12-25T08:00:11Z",
+    "source": "api",
+    "topic": ""
+   },
+   "b": {
+    "video_id": "Aso1UT2dkaM",
+    "title": "종부세 5년간 5조 2천억 더 · 실거주 공제 14억 vs 비거주 12억",
+    "at": "2026-12-22T22:00:39Z",
+    "source": "api",
+    "topic": ""
+   },
+   "key": [
+    "모두",
+    "주택"
+   ],
+   "channel": "issue"
+  },
+  {
+   "a": {
+    "video_id": "HLkSfec9pIs",
+    "title": "세 주고 다른 집 전세 살면? · 내년부터 전세대출 막힌다",
+    "at": "2026-12-25T08:00:11Z",
+    "source": "api",
+    "topic": ""
+   },
+   "b": {
+    "video_id": "VPIA-sXEkrg",
+    "title": "PG사가 망해도 판매자 대금은? · 정산자금 60% 외부관리",
+    "at": "2026-12-21T20:52:00Z",
+    "source": "api",
+    "topic": ""
+   },
+   "key": [
+    "금융위원회",
+    "따라"
+   ],
+   "channel": "issue"
+  },
+  {
+   "a": {
+    "video_id": "HLkSfec9pIs",
+    "title": "세 주고 다른 집 전세 살면? · 내년부터 전세대출 막힌다",
+    "at": "2026-12-25T08:00:11Z",
+    "source": "api",
+    "topic": ""
+   },
+   "b": {
+    "video_id": "oQFKmfTly7w",
+    "title": "기술집약 부사관 3년 복무 · 장려금 1,200만·월 400만 원",
+    "at": "2026-12-21T20:51:44Z",
+    "source": "api",
+    "topic": ""
+   },
+   "key": [
+    "내년",
+    "만기"
+   ],
+   "channel": "issue"
+  },
+  {
+   "a": {
+    "video_id": "HLkSfec9pIs",
+    "title": "세 주고 다른 집 전세 살면? · 내년부터 전세대출 막힌다",
+    "at": "2026-12-25T08:00:11Z",
+    "source": "api",
+    "topic": ""
+   },
+   "b": {
+    "video_id": "asycA69z2jw",
+    "title": "한국은행을 대구·세종으로? · 총재 \"심장을 떼어내는 일\"",
+    "at": "2026-12-20T22:00:13Z",
+    "source": "api",
+    "topic": ""
+   },
+   "key": [
+    "내년",
+    "수도권"
+   ],
+   "channel": "issue"
+  },
+  {
+   "a": {
+    "video_id": "HLkSfec9pIs",
+    "title": "세 주고 다른 집 전세 살면? · 내년부터 전세대출 막힌다",
+    "at": "2026-12-25T08:00:11Z",
+    "source": "api",
+    "topic": ""
+   },
+   "b": {
+    "video_id": "geIdE0as-_c",
+    "title": "청약통장 사서 아파트 39채 당첨, 419억 브로커 일당 | 1분 이슈 #shorts",
+    "at": "2026-12-01T22:00:14Z",
+    "source": "api",
+    "topic": ""
+   },
+   "key": [
+    "수도권",
+    "아파트",
+    "주고"
+   ],
+   "channel": "issue"
+  },
+  {
+   "a": {
+    "video_id": "wLSViTl3B2w",
+    "title": "60세 이상 실업급여 3명 중 1명 · 62세 은퇴 땐 10명 중 6명 노후자금 부족",
+    "at": "2026-12-24T22:00:35Z",
+    "source": "api",
+    "topic": ""
+   },
+   "b": {
+    "video_id": "BaRfuV08Fb8",
+    "title": "국세청, 고액체납자 914명 추적 · 3조 2천억 원을 환수했다",
+    "at": "2026-12-21T20:53:18Z",
+    "source": "api",
+    "topic": ""
+   },
+   "key": [
+    "따르면",
+    "올해"
+   ],
+   "channel": "issue"
+  },
+  {
+   "a": {
+    "video_id": "wLSViTl3B2w",
+    "title": "60세 이상 실업급여 3명 중 1명 · 62세 은퇴 땐 10명 중 6명 노후자금 부족",
+    "at": "2026-12-24T22:00:35Z",
+    "source": "api",
+    "topic": ""
+   },
+   "b": {
+    "video_id": "bk3KDV9ysY8",
+    "title": "금메달 따면 군대 안 가는 길, 이제 아시안게임은 빠집니다 | 1분 이슈 #shorts",
+    "at": "2026-12-03T21:53:00Z",
+    "source": "api",
+    "topic": ""
+   },
+   "key": [
+    "올해",
+    "이상"
+   ],
+   "channel": "issue"
+  },
+  {
+   "a": {
+    "video_id": "1WUg33-PQOk",
+    "title": "월세 세액공제 한도, 1,400만 원으로 올랐습니다 · 근로장려금도 커진다",
+    "at": "2026-12-24T08:00:18Z",
+    "source": "api",
+    "topic": ""
+   },
+   "b": {
+    "video_id": "BaRfuV08Fb8",
+    "title": "국세청, 고액체납자 914명 추적 · 3조 2천억 원을 환수했다",
+    "at": "2026-12-21T20:53:18Z",
+    "source": "api",
+    "topic": ""
+   },
+   "key": [
+    "대상",
+    "원에서"
+   ],
+   "channel": "issue"
+  },
+  {
+   "a": {
+    "video_id": "1WUg33-PQOk",
+    "title": "월세 세액공제 한도, 1,400만 원으로 올랐습니다 · 근로장려금도 커진다",
+    "at": "2026-12-24T08:00:18Z",
+    "source": "api",
+    "topic": ""
+   },
+   "b": {
+    "video_id": "-1rxRLW1Jqk",
+    "title": "건강보험료율 7.19% 동결 · 장기요양 13.90% 인상",
+    "at": "2026-12-21T20:51:55Z",
+    "source": "api",
+    "topic": ""
+   },
+   "key": [
+    "기준",
+    "오릅니다"
+   ],
+   "channel": "issue"
+  },
+  {
+   "a": {
+    "video_id": "1WUg33-PQOk",
+    "title": "월세 세액공제 한도, 1,400만 원으로 올랐습니다 · 근로장려금도 커진다",
+    "at": "2026-12-24T08:00:18Z",
+    "source": "api",
+    "topic": ""
+   },
+   "b": {
+    "video_id": "oQFKmfTly7w",
+    "title": "기술집약 부사관 3년 복무 · 장려금 1,200만·월 400만 원",
+    "at": "2026-12-21T20:51:44Z",
+    "source": "api",
+    "topic": ""
+   },
+   "key": [
+    "200만",
+    "400만"
+   ],
+   "channel": "issue"
+  },
+  {
+   "a": {
+    "video_id": "1WUg33-PQOk",
+    "title": "월세 세액공제 한도, 1,400만 원으로 올랐습니다 · 근로장려금도 커진다",
+    "at": "2026-12-24T08:00:18Z",
+    "source": "api",
+    "topic": ""
+   },
+   "b": {
+    "video_id": "FebHEV_0SB8",
+    "title": "연 4% 예금이 돌아왔다 · 12월 은행 특판 경쟁",
+    "at": "2026-12-16T22:00:23Z",
+    "source": "api",
+    "topic": ""
+   },
+   "key": [
+    "올랐습니다",
+    "한도"
+   ],
+   "channel": "issue"
+  },
+  {
+   "a": {
+    "video_id": "1WUg33-PQOk",
+    "title": "월세 세액공제 한도, 1,400만 원으로 올랐습니다 · 근로장려금도 커진다",
+    "at": "2026-12-24T08:00:18Z",
+    "source": "api",
+    "topic": ""
+   },
+   "b": {
+    "video_id": "JlLjkPol8i8",
+    "title": "825조원, 역대 최대 예산 확정 · 어디에 늘었나",
+    "at": "2026-12-15T22:00:02Z",
+    "source": "api",
+    "topic": ""
+   },
+   "key": [
+    "국회",
+    "본회의",
+    "정부안"
+   ],
+   "channel": "issue"
+  },
+  {
+   "a": {
+    "video_id": "1WUg33-PQOk",
+    "title": "월세 세액공제 한도, 1,400만 원으로 올랐습니다 · 근로장려금도 커진다",
+    "at": "2026-12-24T08:00:18Z",
+    "source": "api",
+    "topic": ""
+   },
+   "b": {
+    "video_id": "5F7aqbza18k",
+    "title": "대당 109만원, 반쪽짜리 전기차 세액공제 · 2026 국내생산세액공제",
+    "at": "2026-12-15T08:00:17Z",
+    "source": "api",
+    "topic": ""
+   },
+   "key": [
+    "국회",
+    "기준",
+    "대상",
+    "세액공제"
+   ],
+   "channel": "issue"
+  },
+  {
+   "a": {
+    "video_id": "1WUg33-PQOk",
+    "title": "월세 세액공제 한도, 1,400만 원으로 올랐습니다 · 근로장려금도 커진다",
+    "at": "2026-12-24T08:00:18Z",
+    "source": "api",
+    "topic": ""
+   },
+   "b": {
+    "video_id": "oCZlceWcjJs",
+    "title": "900만원 넣으면 148만원 · 2026 연말정산 연금저축·IRP 세액공제",
+    "at": "2026-12-14T08:00:09Z",
+    "source": "api",
+    "topic": ""
+   },
+   "key": [
+    "기준",
+    "세액공제",
+    "총급여"
+   ],
+   "channel": "issue"
+  },
+  {
+   "a": {
+    "video_id": "zlM8Lo3l66I",
+    "title": "딸기 -42%, 애호박 +62% · '슈퍼 엘니뇨' 겨울 장바구니",
+    "at": "2026-12-23T22:00:00Z",
+    "source": "api",
+    "topic": ""
+   },
+   "b": {
+    "video_id": "5F7aqbza18k",
+    "title": "대당 109만원, 반쪽짜리 전기차 세액공제 · 2026 국내생산세액공제",
+    "at": "2026-12-15T08:00:17Z",
+    "source": "api",
+    "topic": ""
+   },
+   "key": [
+    "기준",
+    "평균"
+   ],
+   "channel": "issue"
+  },
+  {
+   "a": {
+    "video_id": "YFPTpnyQbjk",
+    "title": "지붕마다 태양광? · 내년 재생에너지 '최소 10GW'",
+    "at": "2026-12-23T08:00:28Z",
+    "source": "api",
+    "topic": ""
+   },
+   "b": {
+    "video_id": "oQFKmfTly7w",
+    "title": "기술집약 부사관 3년 복무 · 장려금 1,200만·월 400만 원",
+    "at": "2026-12-21T20:51:44Z",
+    "source": "api",
+    "topic": ""
+   },
+   "key": [
+    "내년",
+    "밝혔습니다"
+   ],
+   "channel": "issue"
+  },
+  {
+   "a": {
+    "video_id": "YFPTpnyQbjk",
+    "title": "지붕마다 태양광? · 내년 재생에너지 '최소 10GW'",
+    "at": "2026-12-23T08:00:28Z",
+    "source": "api",
+    "topic": ""
+   },
+   "b": {
+    "video_id": "asycA69z2jw",
+    "title": "한국은행을 대구·세종으로? · 총재 \"심장을 떼어내는 일\"",
+    "at": "2026-12-20T22:00:13Z",
+    "source": "api",
+    "topic": ""
+   },
+   "key": [
+    "내년",
+    "장관"
+   ],
+   "channel": "issue"
+  },
+  {
+   "a": {
+    "video_id": "YFPTpnyQbjk",
+    "title": "지붕마다 태양광? · 내년 재생에너지 '최소 10GW'",
+    "at": "2026-12-23T08:00:28Z",
+    "source": "api",
+    "topic": ""
+   },
+   "b": {
+    "video_id": "F7Xzz6cHHLI",
+    "title": "수수료 15% 상한, 올해는 못 넘었다 · 배달앱 규제법 무산",
+    "at": "2026-12-14T22:00:36Z",
+    "source": "api",
+    "topic": ""
+   },
+   "key": [
+    "올해",
+    "지난"
+   ],
+   "channel": "issue"
+  },
+  {
+   "a": {
+    "video_id": "6DDXmnjLoFo",
+    "title": "기준금리 3.25%·물가 2.7%, 한은이 꼽은 변수 '칩플레이션'",
+    "at": "2026-12-22T08:00:35Z",
+    "source": "api",
+    "topic": ""
+   },
+   "b": {
+    "video_id": "BaRfuV08Fb8",
+    "title": "국세청, 고액체납자 914명 추적 · 3조 2천억 원을 환수했다",
+    "at": "2026-12-21T20:53:18Z",
+    "source": "api",
+    "topic": ""
+   },
+   "key": [
+    "올해",
+    "지난해"
+   ],
+   "channel": "issue"
+  },
+  {
+   "a": {
+    "video_id": "6DDXmnjLoFo",
+    "title": "기준금리 3.25%·물가 2.7%, 한은이 꼽은 변수 '칩플레이션'",
+    "at": "2026-12-22T08:00:35Z",
+    "source": "api",
+    "topic": ""
+   },
+   "b": {
+    "video_id": "OU7wbI-u94w",
+    "title": "1기 신도시 특별정비구역 9만 9천 호 · 일산 3만 1천·중동 2만 3천",
+    "at": "2026-12-21T20:51:26Z",
+    "source": "api",
+    "topic": ""
+   },
+   "key": [
+    "보다",
+    "중동"
+   ],
+   "channel": "issue"
+  },
+  {
+   "a": {
+    "video_id": "Aa9DgMq88S0",
+    "title": "수출 1조 달러 · 1인당 소득 4만 달러, 세계 4번째·6번째",
+    "at": "2026-12-21T20:57:33Z",
+    "source": "api",
+    "topic": ""
+   },
+   "b": {
+    "video_id": "e6g10tFRT78",
+    "title": "한국산에 15% 관세, 그런데 자동차와 반도체는 빠졌습니다 | 301조 과잉생산 관세",
+    "at": "2026-12-04T21:22:23Z",
+    "source": "api",
+    "topic": ""
+   },
+   "key": [
+    "미국",
+    "반도체"
+   ],
+   "channel": "issue"
+  },
+  {
+   "a": {
+    "video_id": "BaRfuV08Fb8",
+    "title": "국세청, 고액체납자 914명 추적 · 3조 2천억 원을 환수했다",
+    "at": "2026-12-21T20:53:18Z",
+    "source": "api",
+    "topic": ""
+   },
+   "b": {
+    "video_id": "-1rxRLW1Jqk",
+    "title": "건강보험료율 7.19% 동결 · 장기요양 13.90% 인상",
+    "at": "2026-12-21T20:51:55Z",
+    "source": "api",
+    "topic": ""
+   },
+   "key": [
+    "같은",
+    "올해"
+   ],
+   "channel": "issue"
+  },
+  {
+   "a": {
+    "video_id": "BaRfuV08Fb8",
+    "title": "국세청, 고액체납자 914명 추적 · 3조 2천억 원을 환수했다",
+    "at": "2026-12-21T20:53:18Z",
+    "source": "api",
+    "topic": ""
+   },
+   "b": {
+    "video_id": "ALc_WIrgx7I",
+    "title": "참외로 6,529억 벌었는데 인구는 4만 명 · 성주군의 방어전",
+    "at": "2026-12-19T08:00:10Z",
+    "source": "api",
+    "topic": ""
+   },
+   "key": [
+    "기간",
+    "올해"
+   ],
+   "channel": "issue"
+  },
+  {
+   "a": {
+    "video_id": "BaRfuV08Fb8",
+    "title": "국세청, 고액체납자 914명 추적 · 3조 2천억 원을 환수했다",
+    "at": "2026-12-21T20:53:18Z",
+    "source": "api",
+    "topic": ""
+   },
+   "b": {
+    "video_id": "JlLjkPol8i8",
+    "title": "825조원, 역대 최대 예산 확정 · 어디에 늘었나",
+    "at": "2026-12-15T22:00:02Z",
+    "source": "api",
+    "topic": ""
+   },
+   "key": [
+    "규모입니다",
+    "늘어난",
+    "올해"
+   ],
+   "channel": "issue"
+  },
+  {
+   "a": {
+    "video_id": "BaRfuV08Fb8",
+    "title": "국세청, 고액체납자 914명 추적 · 3조 2천억 원을 환수했다",
+    "at": "2026-12-21T20:53:18Z",
+    "source": "api",
+    "topic": ""
+   },
+   "b": {
+    "video_id": "oCZlceWcjJs",
+    "title": "900만원 넣으면 148만원 · 2026 연말정산 연금저축·IRP 세액공제",
+    "at": "2026-12-14T08:00:09Z",
+    "source": "api",
+    "topic": ""
+   },
+   "key": [
+    "국세청",
+    "올해"
+   ],
+   "channel": "issue"
+  },
+  {
+   "a": {
+    "video_id": "-1rxRLW1Jqk",
+    "title": "건강보험료율 7.19% 동결 · 장기요양 13.90% 인상",
+    "at": "2026-12-21T20:51:55Z",
+    "source": "api",
+    "topic": ""
+   },
+   "b": {
+    "video_id": "F7Xzz6cHHLI",
+    "title": "수수료 15% 상한, 올해는 못 넘었다 · 배달앱 규제법 무산",
+    "at": "2026-12-14T22:00:36Z",
+    "source": "api",
+    "topic": ""
+   },
+   "key": [
+    "부담",
+    "올해"
+   ],
+   "channel": "issue"
+  },
+  {
+   "a": {
+    "video_id": "-1rxRLW1Jqk",
+    "title": "건강보험료율 7.19% 동결 · 장기요양 13.90% 인상",
+    "at": "2026-12-21T20:51:55Z",
+    "source": "api",
+    "topic": ""
+   },
+   "b": {
+    "video_id": "oCZlceWcjJs",
+    "title": "900만원 넣으면 148만원 · 2026 연말정산 연금저축·IRP 세액공제",
+    "at": "2026-12-14T08:00:09Z",
+    "source": "api",
+    "topic": ""
+   },
+   "key": [
+    "기준",
+    "올해"
+   ],
+   "channel": "issue"
+  },
+  {
+   "a": {
+    "video_id": "-1rxRLW1Jqk",
+    "title": "건강보험료율 7.19% 동결 · 장기요양 13.90% 인상",
+    "at": "2026-12-21T20:51:55Z",
+    "source": "api",
+    "topic": ""
+   },
+   "b": {
+    "video_id": "E17dxRJJVaQ",
+    "title": "월급 223만원인데 국민연금 15만원 · 2027년 달라지는 것",
+    "at": "2026-12-13T22:00:13Z",
+    "source": "api",
+    "topic": ""
+   },
+   "key": [
+    "오릅니다",
+    "올해"
+   ],
+   "channel": "issue"
+  },
+  {
+   "a": {
+    "video_id": "oQFKmfTly7w",
+    "title": "기술집약 부사관 3년 복무 · 장려금 1,200만·월 400만 원",
+    "at": "2026-12-21T20:51:44Z",
+    "source": "api",
+    "topic": ""
+   },
+   "b": {
+    "video_id": "GBc6SqYsp_k",
+    "title": "둘째 낳으면 특별공급 한 번 더 · 결혼 페널티 손질",
+    "at": "2026-12-17T08:00:29Z",
+    "source": "api",
+    "topic": ""
+   },
+   "key": [
+    "적금",
+    "청년"
+   ],
+   "channel": "issue"
+  },
+  {
+   "a": {
+    "video_id": "oQFKmfTly7w",
+    "title": "기술집약 부사관 3년 복무 · 장려금 1,200만·월 400만 원",
+    "at": "2026-12-21T20:51:44Z",
+    "source": "api",
+    "topic": ""
+   },
+   "b": {
+    "video_id": "e6g10tFRT78",
+    "title": "한국산에 15% 관세, 그런데 자동차와 반도체는 빠졌습니다 | 301조 과잉생산 관세",
+    "at": "2026-12-04T21:22:23Z",
+    "source": "api",
+    "topic": ""
+   },
+   "key": [
+    "밝혔습니다",
+    "최대"
+   ],
+   "channel": "issue"
+  },
+  {
+   "a": {
+    "video_id": "-DzGIz2FEuc",
+    "title": "충남이 10번째 경제자유구역, 32조 생산유발 가능할까",
+    "at": "2026-12-21T20:51:40Z",
+    "source": "api",
+    "topic": ""
+   },
+   "b": {
+    "video_id": "F3Ze_TwefKg",
+    "title": "택시 4,700원·수도 480원 · 연말 공공요금 도미노",
+    "at": "2026-12-16T08:00:15Z",
+    "source": "api",
+    "topic": ""
+   },
+   "key": [
+    "울산",
+    "전국"
+   ],
+   "channel": "issue"
+  },
+  {
+   "a": {
+    "video_id": "rcJrrOhOCTc",
+    "title": "2029년부터 코인에 세금이 붙는다 · 손실은 3년 이월공제",
+    "at": "2026-12-21T20:51:35Z",
+    "source": "api",
+    "topic": ""
+   },
+   "b": {
+    "video_id": "JlLjkPol8i8",
+    "title": "825조원, 역대 최대 예산 확정 · 어디에 늘었나",
+    "at": "2026-12-15T22:00:02Z",
+    "source": "api",
+    "topic": ""
+   },
+   "key": [
+    "국회",
+    "통과했습니다"
+   ],
+   "channel": "issue"
+  },
+  {
+   "a": {
+    "video_id": "rcJrrOhOCTc",
+    "title": "2029년부터 코인에 세금이 붙는다 · 손실은 3년 이월공제",
+    "at": "2026-12-21T20:51:35Z",
+    "source": "api",
+    "topic": ""
+   },
+   "b": {
+    "video_id": "F7Xzz6cHHLI",
+    "title": "수수료 15% 상한, 올해는 못 넘었다 · 배달앱 규제법 무산",
+    "at": "2026-12-14T22:00:36Z",
+    "source": "api",
+    "topic": ""
+   },
+   "key": [
+    "국회",
+    "지난"
+   ],
+   "channel": "issue"
+  },
+  {
+   "a": {
+    "video_id": "LOgEKyuzFIs",
+    "title": "자율주행차 3,000대 투입 · 2028년 로보택시, 2029년 5억km",
+    "at": "2026-12-21T20:51:31Z",
+    "source": "api",
+    "topic": ""
+   },
+   "b": {
+    "video_id": "asycA69z2jw",
+    "title": "한국은행을 대구·세종으로? · 총재 \"심장을 떼어내는 일\"",
+    "at": "2026-12-20T22:00:13Z",
+    "source": "api",
+    "topic": ""
+   },
+   "key": [
+    "국토교통부",
+    "내년"
+   ],
+   "channel": "issue"
+  },
+  {
+   "a": {
+    "video_id": "OU7wbI-u94w",
+    "title": "1기 신도시 특별정비구역 9만 9천 호 · 일산 3만 1천·중동 2만 3천",
+    "at": "2026-12-21T20:51:26Z",
+    "source": "api",
+    "topic": ""
+   },
+   "b": {
+    "video_id": "hY6XJKA7mak",
+    "title": "공장 세 곳을 더 짓는데 사람이 없습니다 · 삼성 1,330억 달러",
+    "at": "2026-12-19T22:00:34Z",
+    "source": "api",
+    "topic": ""
+   },
+   "key": [
+    "기존",
+    "늘어난"
+   ],
+   "channel": "issue"
+  },
+  {
+   "a": {
+    "video_id": "csS_OfP4mqc",
+    "title": "GTX 삼성역, 무정차 통과는 5~6월? · 철근 누락 기둥 80본",
+    "at": "2026-12-21T20:51:17Z",
     "source": "api",
     "topic": ""
    },
@@ -1276,7 +2491,7 @@
    },
    "key": [
     "결과",
-    "기준"
+    "방안"
    ],
    "channel": "issue"
   },
@@ -1840,10 +3055,10 @@
    },
    "b": {
     "video_id": "HrU2IJCMIkg",
-    "title": "1900 갤버스턴 허리케인",
-    "at": "2026-12-15T13:20:00+09:00",
-    "source": "schedule_state",
-    "topic": "1900 갤버스턴 허리케인"
+    "title": "섬의 가장 높은 곳은 2.6미터였다 · 1900 갤버스턴 허리케인 | 그날의 사고",
+    "at": "2026-12-15T08:00:12Z",
+    "source": "api",
+    "topic": ""
    },
    "key": [
     "갤버스턴",
@@ -1871,6 +3086,1038 @@
     "오후"
    ],
    "channel": "accident"
+  },
+  {
+   "a": {
+    "video_id": "6e4X1Ica9Eo",
+    "title": "만약 지구의 전기가 5일 동안 모두 끊긴다면? | What If All Electricity on Earth Went Out for 5 Days? #shorts",
+    "at": "2026-12-26T01:50:56Z",
+    "source": "api",
+    "topic": ""
+   },
+   "b": {
+    "video_id": "n1W9qC2UWPo",
+    "title": "만약 지구의 바다가 5일 만에 모두 증발한다면? | What If All the Oceans Evaporated in 5 Days? #shorts",
+    "at": "2026-12-25T09:00:01Z",
+    "source": "api",
+    "topic": ""
+   },
+   "key": [
+    "days",
+    "what",
+    "될까요",
+    "만약"
+   ],
+   "channel": "just5s"
+  },
+  {
+   "a": {
+    "video_id": "6e4X1Ica9Eo",
+    "title": "만약 지구의 전기가 5일 동안 모두 끊긴다면? | What If All Electricity on Earth Went Out for 5 Days? #shorts",
+    "at": "2026-12-26T01:50:56Z",
+    "source": "api",
+    "topic": ""
+   },
+   "b": {
+    "video_id": "sDdD2AHgbNc",
+    "title": "만약 지구의 모든 얼음이 5일 만에 녹는다면? | What If All the Ice on Earth Melted in 5 Days? #shorts",
+    "at": "2026-12-24T09:00:30Z",
+    "source": "api",
+    "topic": ""
+   },
+   "key": [
+    "days",
+    "earth",
+    "what",
+    "거리"
+   ],
+   "channel": "just5s"
+  },
+  {
+   "a": {
+    "video_id": "6e4X1Ica9Eo",
+    "title": "만약 지구의 전기가 5일 동안 모두 끊긴다면? | What If All Electricity on Earth Went Out for 5 Days? #shorts",
+    "at": "2026-12-26T01:50:56Z",
+    "source": "api",
+    "topic": ""
+   },
+   "b": {
+    "video_id": "yodH8d4t0ls",
+    "title": "만약 초대형 태양폭풍이 5일 동안 지구를 강타한다면? | What If a Colossal Solar Storm Hit Earth for 5 Days?",
+    "at": "2026-12-23T09:00:26Z",
+    "source": "api",
+    "topic": ""
+   },
+   "key": [
+    "days",
+    "earth",
+    "what",
+    "도시"
+   ],
+   "channel": "just5s"
+  },
+  {
+   "a": {
+    "video_id": "6e4X1Ica9Eo",
+    "title": "만약 지구의 전기가 5일 동안 모두 끊긴다면? | What If All Electricity on Earth Went Out for 5 Days? #shorts",
+    "at": "2026-12-26T01:50:56Z",
+    "source": "api",
+    "topic": ""
+   },
+   "b": {
+    "video_id": "zdbfVFQ_61g",
+    "title": "만약 초거대 화산이 5일 동안 폭발한다면? | What If a Supervolcano Erupted for 5 Days?",
+    "at": "2026-12-22T09:00:17Z",
+    "source": "api",
+    "topic": ""
+   },
+   "key": [
+    "days",
+    "what",
+    "도시",
+    "동안"
+   ],
+   "channel": "just5s"
+  },
+  {
+   "a": {
+    "video_id": "6e4X1Ica9Eo",
+    "title": "만약 지구의 전기가 5일 동안 모두 끊긴다면? | What If All Electricity on Earth Went Out for 5 Days? #shorts",
+    "at": "2026-12-26T01:50:56Z",
+    "source": "api",
+    "topic": ""
+   },
+   "b": {
+    "video_id": "RF30YVawL28",
+    "title": "만약 태양이 5일 동안 떠오르지 않는다면? | What If the Sun Didn't Rise for 5 Days?",
+    "at": "2026-12-21T09:00:18Z",
+    "source": "api",
+    "topic": ""
+   },
+   "key": [
+    "days",
+    "what",
+    "도시",
+    "동안"
+   ],
+   "channel": "just5s"
+  },
+  {
+   "a": {
+    "video_id": "6e4X1Ica9Eo",
+    "title": "만약 지구의 전기가 5일 동안 모두 끊긴다면? | What If All Electricity on Earth Went Out for 5 Days? #shorts",
+    "at": "2026-12-26T01:50:56Z",
+    "source": "api",
+    "topic": ""
+   },
+   "b": {
+    "video_id": "jvHWM13ANX0",
+    "title": "만약 달이 지구와 5시간 만에 충돌한다면? | What If the Moon Crashed Into Earth in 5 Hours? #shorts",
+    "at": "2026-12-20T03:16:06Z",
+    "source": "api",
+    "topic": ""
+   },
+   "key": [
+    "earth",
+    "what",
+    "도시",
+    "될까요"
+   ],
+   "channel": "just5s"
+  },
+  {
+   "a": {
+    "video_id": "6e4X1Ica9Eo",
+    "title": "만약 지구의 전기가 5일 동안 모두 끊긴다면? | What If All Electricity on Earth Went Out for 5 Days? #shorts",
+    "at": "2026-12-26T01:50:56Z",
+    "source": "api",
+    "topic": ""
+   },
+   "b": {
+    "video_id": "1HIl7DtJ5b4",
+    "title": "만약 지구가 블랙홀에 빨려 들어간다면? | What If Earth Fell Into a Black Hole? #shorts",
+    "at": "2026-12-19T09:00:16Z",
+    "source": "api",
+    "topic": ""
+   },
+   "key": [
+    "earth",
+    "what",
+    "도시",
+    "될까요"
+   ],
+   "channel": "just5s"
+  },
+  {
+   "a": {
+    "video_id": "6e4X1Ica9Eo",
+    "title": "만약 지구의 전기가 5일 동안 모두 끊긴다면? | What If All Electricity on Earth Went Out for 5 Days? #shorts",
+    "at": "2026-12-26T01:50:56Z",
+    "source": "api",
+    "topic": ""
+   },
+   "b": {
+    "video_id": "MVbPZFyEZzc",
+    "title": "만약 지구의 중력이 5초 동안 사라진다면? | What If Earth Lost Gravity for 5 Seconds? #shorts",
+    "at": "2026-12-17T09:00:03Z",
+    "source": "api",
+    "topic": ""
+   },
+   "key": [
+    "earth",
+    "what",
+    "도시",
+    "동안"
+   ],
+   "channel": "just5s"
+  },
+  {
+   "a": {
+    "video_id": "6e4X1Ica9Eo",
+    "title": "만약 지구의 전기가 5일 동안 모두 끊긴다면? | What If All Electricity on Earth Went Out for 5 Days? #shorts",
+    "at": "2026-12-26T01:50:56Z",
+    "source": "api",
+    "topic": ""
+   },
+   "b": {
+    "video_id": "adREEN2JLj0",
+    "title": "만약 지구 자전이 5초 동안 멈춘다면? | What If Earth Stopped Spinning for 5 Seconds? #shorts",
+    "at": "2026-12-16T09:00:06Z",
+    "source": "api",
+    "topic": ""
+   },
+   "key": [
+    "earth",
+    "what",
+    "도시",
+    "동안"
+   ],
+   "channel": "just5s"
+  },
+  {
+   "a": {
+    "video_id": "6e4X1Ica9Eo",
+    "title": "만약 지구의 전기가 5일 동안 모두 끊긴다면? | What If All Electricity on Earth Went Out for 5 Days? #shorts",
+    "at": "2026-12-26T01:50:56Z",
+    "source": "api",
+    "topic": ""
+   },
+   "b": {
+    "video_id": "m2Al-okbIoE",
+    "title": "만약 하늘의 구름이 모두 사라진다면? | What If All Clouds Disappeared? #shorts",
+    "at": "2026-12-15T11:05:02Z",
+    "source": "api",
+    "topic": ""
+   },
+   "key": [
+    "what",
+    "거리",
+    "만약",
+    "멈추고"
+   ],
+   "channel": "just5s"
+  },
+  {
+   "a": {
+    "video_id": "n1W9qC2UWPo",
+    "title": "만약 지구의 바다가 5일 만에 모두 증발한다면? | What If All the Oceans Evaporated in 5 Days? #shorts",
+    "at": "2026-12-25T09:00:01Z",
+    "source": "api",
+    "topic": ""
+   },
+   "b": {
+    "video_id": "sDdD2AHgbNc",
+    "title": "만약 지구의 모든 얼음이 5일 만에 녹는다면? | What If All the Ice on Earth Melted in 5 Days? #shorts",
+    "at": "2026-12-24T09:00:30Z",
+    "source": "api",
+    "topic": ""
+   },
+   "key": [
+    "days",
+    "what",
+    "거대한",
+    "되어"
+   ],
+   "channel": "just5s"
+  },
+  {
+   "a": {
+    "video_id": "n1W9qC2UWPo",
+    "title": "만약 지구의 바다가 5일 만에 모두 증발한다면? | What If All the Oceans Evaporated in 5 Days? #shorts",
+    "at": "2026-12-25T09:00:01Z",
+    "source": "api",
+    "topic": ""
+   },
+   "b": {
+    "video_id": "yodH8d4t0ls",
+    "title": "만약 초대형 태양폭풍이 5일 동안 지구를 강타한다면? | What If a Colossal Solar Storm Hit Earth for 5 Days?",
+    "at": "2026-12-23T09:00:26Z",
+    "source": "api",
+    "topic": ""
+   },
+   "key": [
+    "days",
+    "what",
+    "거대한",
+    "될까요"
+   ],
+   "channel": "just5s"
+  },
+  {
+   "a": {
+    "video_id": "n1W9qC2UWPo",
+    "title": "만약 지구의 바다가 5일 만에 모두 증발한다면? | What If All the Oceans Evaporated in 5 Days? #shorts",
+    "at": "2026-12-25T09:00:01Z",
+    "source": "api",
+    "topic": ""
+   },
+   "b": {
+    "video_id": "zdbfVFQ_61g",
+    "title": "만약 초거대 화산이 5일 동안 폭발한다면? | What If a Supervolcano Erupted for 5 Days?",
+    "at": "2026-12-22T09:00:17Z",
+    "source": "api",
+    "topic": ""
+   },
+   "key": [
+    "days",
+    "what",
+    "거대한",
+    "구름"
+   ],
+   "channel": "just5s"
+  },
+  {
+   "a": {
+    "video_id": "n1W9qC2UWPo",
+    "title": "만약 지구의 바다가 5일 만에 모두 증발한다면? | What If All the Oceans Evaporated in 5 Days? #shorts",
+    "at": "2026-12-25T09:00:01Z",
+    "source": "api",
+    "topic": ""
+   },
+   "b": {
+    "video_id": "RF30YVawL28",
+    "title": "만약 태양이 5일 동안 떠오르지 않는다면? | What If the Sun Didn't Rise for 5 Days?",
+    "at": "2026-12-21T09:00:18Z",
+    "source": "api",
+    "topic": ""
+   },
+   "key": [
+    "days",
+    "what",
+    "될까요",
+    "만약"
+   ],
+   "channel": "just5s"
+  },
+  {
+   "a": {
+    "video_id": "n1W9qC2UWPo",
+    "title": "만약 지구의 바다가 5일 만에 모두 증발한다면? | What If All the Oceans Evaporated in 5 Days? #shorts",
+    "at": "2026-12-25T09:00:01Z",
+    "source": "api",
+    "topic": ""
+   },
+   "b": {
+    "video_id": "jvHWM13ANX0",
+    "title": "만약 달이 지구와 5시간 만에 충돌한다면? | What If the Moon Crashed Into Earth in 5 Hours? #shorts",
+    "at": "2026-12-20T03:16:06Z",
+    "source": "api",
+    "topic": ""
+   },
+   "key": [
+    "what",
+    "가득",
+    "거대한",
+    "될까요"
+   ],
+   "channel": "just5s"
+  },
+  {
+   "a": {
+    "video_id": "n1W9qC2UWPo",
+    "title": "만약 지구의 바다가 5일 만에 모두 증발한다면? | What If All the Oceans Evaporated in 5 Days? #shorts",
+    "at": "2026-12-25T09:00:01Z",
+    "source": "api",
+    "topic": ""
+   },
+   "b": {
+    "video_id": "1HIl7DtJ5b4",
+    "title": "만약 지구가 블랙홀에 빨려 들어간다면? | What If Earth Fell Into a Black Hole? #shorts",
+    "at": "2026-12-19T09:00:16Z",
+    "source": "api",
+    "topic": ""
+   },
+   "key": [
+    "what",
+    "거대한",
+    "될까요",
+    "만약"
+   ],
+   "channel": "just5s"
+  },
+  {
+   "a": {
+    "video_id": "n1W9qC2UWPo",
+    "title": "만약 지구의 바다가 5일 만에 모두 증발한다면? | What If All the Oceans Evaporated in 5 Days? #shorts",
+    "at": "2026-12-25T09:00:01Z",
+    "source": "api",
+    "topic": ""
+   },
+   "b": {
+    "video_id": "MVbPZFyEZzc",
+    "title": "만약 지구의 중력이 5초 동안 사라진다면? | What If Earth Lost Gravity for 5 Seconds? #shorts",
+    "at": "2026-12-17T09:00:03Z",
+    "source": "api",
+    "topic": ""
+   },
+   "key": [
+    "what",
+    "될까요",
+    "만약",
+    "배들"
+   ],
+   "channel": "just5s"
+  },
+  {
+   "a": {
+    "video_id": "n1W9qC2UWPo",
+    "title": "만약 지구의 바다가 5일 만에 모두 증발한다면? | What If All the Oceans Evaporated in 5 Days? #shorts",
+    "at": "2026-12-25T09:00:01Z",
+    "source": "api",
+    "topic": ""
+   },
+   "b": {
+    "video_id": "adREEN2JLj0",
+    "title": "만약 지구 자전이 5초 동안 멈춘다면? | What If Earth Stopped Spinning for 5 Seconds? #shorts",
+    "at": "2026-12-16T09:00:06Z",
+    "source": "api",
+    "topic": ""
+   },
+   "key": [
+    "what",
+    "만약",
+    "지구",
+    "하늘"
+   ],
+   "channel": "just5s"
+  },
+  {
+   "a": {
+    "video_id": "n1W9qC2UWPo",
+    "title": "만약 지구의 바다가 5일 만에 모두 증발한다면? | What If All the Oceans Evaporated in 5 Days? #shorts",
+    "at": "2026-12-25T09:00:01Z",
+    "source": "api",
+    "topic": ""
+   },
+   "b": {
+    "video_id": "m2Al-okbIoE",
+    "title": "만약 하늘의 구름이 모두 사라진다면? | What If All Clouds Disappeared? #shorts",
+    "at": "2026-12-15T11:05:02Z",
+    "source": "api",
+    "topic": ""
+   },
+   "key": [
+    "what",
+    "구름",
+    "만약",
+    "모두"
+   ],
+   "channel": "just5s"
+  },
+  {
+   "a": {
+    "video_id": "sDdD2AHgbNc",
+    "title": "만약 지구의 모든 얼음이 5일 만에 녹는다면? | What If All the Ice on Earth Melted in 5 Days? #shorts",
+    "at": "2026-12-24T09:00:30Z",
+    "source": "api",
+    "topic": ""
+   },
+   "b": {
+    "video_id": "yodH8d4t0ls",
+    "title": "만약 초대형 태양폭풍이 5일 동안 지구를 강타한다면? | What If a Colossal Solar Storm Hit Earth for 5 Days?",
+    "at": "2026-12-23T09:00:26Z",
+    "source": "api",
+    "topic": ""
+   },
+   "key": [
+    "days",
+    "earth",
+    "what",
+    "거대한"
+   ],
+   "channel": "just5s"
+  },
+  {
+   "a": {
+    "video_id": "sDdD2AHgbNc",
+    "title": "만약 지구의 모든 얼음이 5일 만에 녹는다면? | What If All the Ice on Earth Melted in 5 Days? #shorts",
+    "at": "2026-12-24T09:00:30Z",
+    "source": "api",
+    "topic": ""
+   },
+   "b": {
+    "video_id": "zdbfVFQ_61g",
+    "title": "만약 초거대 화산이 5일 동안 폭발한다면? | What If a Supervolcano Erupted for 5 Days?",
+    "at": "2026-12-22T09:00:17Z",
+    "source": "api",
+    "topic": ""
+   },
+   "key": [
+    "days",
+    "what",
+    "거대한",
+    "도로"
+   ],
+   "channel": "just5s"
+  },
+  {
+   "a": {
+    "video_id": "sDdD2AHgbNc",
+    "title": "만약 지구의 모든 얼음이 5일 만에 녹는다면? | What If All the Ice on Earth Melted in 5 Days? #shorts",
+    "at": "2026-12-24T09:00:30Z",
+    "source": "api",
+    "topic": ""
+   },
+   "b": {
+    "video_id": "RF30YVawL28",
+    "title": "만약 태양이 5일 동안 떠오르지 않는다면? | What If the Sun Didn't Rise for 5 Days?",
+    "at": "2026-12-21T09:00:18Z",
+    "source": "api",
+    "topic": ""
+   },
+   "key": [
+    "days",
+    "what",
+    "도시",
+    "동안"
+   ],
+   "channel": "just5s"
+  },
+  {
+   "a": {
+    "video_id": "sDdD2AHgbNc",
+    "title": "만약 지구의 모든 얼음이 5일 만에 녹는다면? | What If All the Ice on Earth Melted in 5 Days? #shorts",
+    "at": "2026-12-24T09:00:30Z",
+    "source": "api",
+    "topic": ""
+   },
+   "b": {
+    "video_id": "jvHWM13ANX0",
+    "title": "만약 달이 지구와 5시간 만에 충돌한다면? | What If the Moon Crashed Into Earth in 5 Hours? #shorts",
+    "at": "2026-12-20T03:16:06Z",
+    "source": "api",
+    "topic": ""
+   },
+   "key": [
+    "earth",
+    "what",
+    "거대한",
+    "도시"
+   ],
+   "channel": "just5s"
+  },
+  {
+   "a": {
+    "video_id": "sDdD2AHgbNc",
+    "title": "만약 지구의 모든 얼음이 5일 만에 녹는다면? | What If All the Ice on Earth Melted in 5 Days? #shorts",
+    "at": "2026-12-24T09:00:30Z",
+    "source": "api",
+    "topic": ""
+   },
+   "b": {
+    "video_id": "1HIl7DtJ5b4",
+    "title": "만약 지구가 블랙홀에 빨려 들어간다면? | What If Earth Fell Into a Black Hole? #shorts",
+    "at": "2026-12-19T09:00:16Z",
+    "source": "api",
+    "topic": ""
+   },
+   "key": [
+    "earth",
+    "what",
+    "거대한",
+    "도로"
+   ],
+   "channel": "just5s"
+  },
+  {
+   "a": {
+    "video_id": "sDdD2AHgbNc",
+    "title": "만약 지구의 모든 얼음이 5일 만에 녹는다면? | What If All the Ice on Earth Melted in 5 Days? #shorts",
+    "at": "2026-12-24T09:00:30Z",
+    "source": "api",
+    "topic": ""
+   },
+   "b": {
+    "video_id": "MVbPZFyEZzc",
+    "title": "만약 지구의 중력이 5초 동안 사라진다면? | What If Earth Lost Gravity for 5 Seconds? #shorts",
+    "at": "2026-12-17T09:00:03Z",
+    "source": "api",
+    "topic": ""
+   },
+   "key": [
+    "earth",
+    "what",
+    "도시",
+    "동안"
+   ],
+   "channel": "just5s"
+  },
+  {
+   "a": {
+    "video_id": "sDdD2AHgbNc",
+    "title": "만약 지구의 모든 얼음이 5일 만에 녹는다면? | What If All the Ice on Earth Melted in 5 Days? #shorts",
+    "at": "2026-12-24T09:00:30Z",
+    "source": "api",
+    "topic": ""
+   },
+   "b": {
+    "video_id": "adREEN2JLj0",
+    "title": "만약 지구 자전이 5초 동안 멈춘다면? | What If Earth Stopped Spinning for 5 Seconds? #shorts",
+    "at": "2026-12-16T09:00:06Z",
+    "source": "api",
+    "topic": ""
+   },
+   "key": [
+    "earth",
+    "what",
+    "도시",
+    "동안"
+   ],
+   "channel": "just5s"
+  },
+  {
+   "a": {
+    "video_id": "sDdD2AHgbNc",
+    "title": "만약 지구의 모든 얼음이 5일 만에 녹는다면? | What If All the Ice on Earth Melted in 5 Days? #shorts",
+    "at": "2026-12-24T09:00:30Z",
+    "source": "api",
+    "topic": ""
+   },
+   "b": {
+    "video_id": "m2Al-okbIoE",
+    "title": "만약 하늘의 구름이 모두 사라진다면? | What If All Clouds Disappeared? #shorts",
+    "at": "2026-12-15T11:05:02Z",
+    "source": "api",
+    "topic": ""
+   },
+   "key": [
+    "what",
+    "거리",
+    "만약",
+    "쏟아집니다"
+   ],
+   "channel": "just5s"
+  },
+  {
+   "a": {
+    "video_id": "yodH8d4t0ls",
+    "title": "만약 초대형 태양폭풍이 5일 동안 지구를 강타한다면? | What If a Colossal Solar Storm Hit Earth for 5 Days?",
+    "at": "2026-12-23T09:00:26Z",
+    "source": "api",
+    "topic": ""
+   },
+   "b": {
+    "video_id": "zdbfVFQ_61g",
+    "title": "만약 초거대 화산이 5일 동안 폭발한다면? | What If a Supervolcano Erupted for 5 Days?",
+    "at": "2026-12-22T09:00:17Z",
+    "source": "api",
+    "topic": ""
+   },
+   "key": [
+    "days",
+    "what",
+    "거대한",
+    "도시"
+   ],
+   "channel": "just5s"
+  },
+  {
+   "a": {
+    "video_id": "yodH8d4t0ls",
+    "title": "만약 초대형 태양폭풍이 5일 동안 지구를 강타한다면? | What If a Colossal Solar Storm Hit Earth for 5 Days?",
+    "at": "2026-12-23T09:00:26Z",
+    "source": "api",
+    "topic": ""
+   },
+   "b": {
+    "video_id": "RF30YVawL28",
+    "title": "만약 태양이 5일 동안 떠오르지 않는다면? | What If the Sun Didn't Rise for 5 Days?",
+    "at": "2026-12-21T09:00:18Z",
+    "source": "api",
+    "topic": ""
+   },
+   "key": [
+    "days",
+    "what",
+    "도시",
+    "동안"
+   ],
+   "channel": "just5s"
+  },
+  {
+   "a": {
+    "video_id": "yodH8d4t0ls",
+    "title": "만약 초대형 태양폭풍이 5일 동안 지구를 강타한다면? | What If a Colossal Solar Storm Hit Earth for 5 Days?",
+    "at": "2026-12-23T09:00:26Z",
+    "source": "api",
+    "topic": ""
+   },
+   "b": {
+    "video_id": "jvHWM13ANX0",
+    "title": "만약 달이 지구와 5시간 만에 충돌한다면? | What If the Moon Crashed Into Earth in 5 Hours? #shorts",
+    "at": "2026-12-20T03:16:06Z",
+    "source": "api",
+    "topic": ""
+   },
+   "key": [
+    "earth",
+    "what",
+    "거대한",
+    "도시"
+   ],
+   "channel": "just5s"
+  },
+  {
+   "a": {
+    "video_id": "yodH8d4t0ls",
+    "title": "만약 초대형 태양폭풍이 5일 동안 지구를 강타한다면? | What If a Colossal Solar Storm Hit Earth for 5 Days?",
+    "at": "2026-12-23T09:00:26Z",
+    "source": "api",
+    "topic": ""
+   },
+   "b": {
+    "video_id": "1HIl7DtJ5b4",
+    "title": "만약 지구가 블랙홀에 빨려 들어간다면? | What If Earth Fell Into a Black Hole? #shorts",
+    "at": "2026-12-19T09:00:16Z",
+    "source": "api",
+    "topic": ""
+   },
+   "key": [
+    "earth",
+    "what",
+    "거대한",
+    "도시"
+   ],
+   "channel": "just5s"
+  },
+  {
+   "a": {
+    "video_id": "yodH8d4t0ls",
+    "title": "만약 초대형 태양폭풍이 5일 동안 지구를 강타한다면? | What If a Colossal Solar Storm Hit Earth for 5 Days?",
+    "at": "2026-12-23T09:00:26Z",
+    "source": "api",
+    "topic": ""
+   },
+   "b": {
+    "video_id": "MVbPZFyEZzc",
+    "title": "만약 지구의 중력이 5초 동안 사라진다면? | What If Earth Lost Gravity for 5 Seconds? #shorts",
+    "at": "2026-12-17T09:00:03Z",
+    "source": "api",
+    "topic": ""
+   },
+   "key": [
+    "earth",
+    "what",
+    "도시",
+    "동안"
+   ],
+   "channel": "just5s"
+  },
+  {
+   "a": {
+    "video_id": "yodH8d4t0ls",
+    "title": "만약 초대형 태양폭풍이 5일 동안 지구를 강타한다면? | What If a Colossal Solar Storm Hit Earth for 5 Days?",
+    "at": "2026-12-23T09:00:26Z",
+    "source": "api",
+    "topic": ""
+   },
+   "b": {
+    "video_id": "adREEN2JLj0",
+    "title": "만약 지구 자전이 5초 동안 멈춘다면? | What If Earth Stopped Spinning for 5 Seconds? #shorts",
+    "at": "2026-12-16T09:00:06Z",
+    "source": "api",
+    "topic": ""
+   },
+   "key": [
+    "earth",
+    "what",
+    "도시",
+    "동안"
+   ],
+   "channel": "just5s"
+  },
+  {
+   "a": {
+    "video_id": "yodH8d4t0ls",
+    "title": "만약 초대형 태양폭풍이 5일 동안 지구를 강타한다면? | What If a Colossal Solar Storm Hit Earth for 5 Days?",
+    "at": "2026-12-23T09:00:26Z",
+    "source": "api",
+    "topic": ""
+   },
+   "b": {
+    "video_id": "m2Al-okbIoE",
+    "title": "만약 하늘의 구름이 모두 사라진다면? | What If All Clouds Disappeared? #shorts",
+    "at": "2026-12-15T11:05:02Z",
+    "source": "api",
+    "topic": ""
+   },
+   "key": [
+    "what",
+    "만약"
+   ],
+   "channel": "just5s"
+  },
+  {
+   "a": {
+    "video_id": "zdbfVFQ_61g",
+    "title": "만약 초거대 화산이 5일 동안 폭발한다면? | What If a Supervolcano Erupted for 5 Days?",
+    "at": "2026-12-22T09:00:17Z",
+    "source": "api",
+    "topic": ""
+   },
+   "b": {
+    "video_id": "RF30YVawL28",
+    "title": "만약 태양이 5일 동안 떠오르지 않는다면? | What If the Sun Didn't Rise for 5 Days?",
+    "at": "2026-12-21T09:00:18Z",
+    "source": "api",
+    "topic": ""
+   },
+   "key": [
+    "days",
+    "what",
+    "갑니다",
+    "도시"
+   ],
+   "channel": "just5s"
+  },
+  {
+   "a": {
+    "video_id": "zdbfVFQ_61g",
+    "title": "만약 초거대 화산이 5일 동안 폭발한다면? | What If a Supervolcano Erupted for 5 Days?",
+    "at": "2026-12-22T09:00:17Z",
+    "source": "api",
+    "topic": ""
+   },
+   "b": {
+    "video_id": "jvHWM13ANX0",
+    "title": "만약 달이 지구와 5시간 만에 충돌한다면? | What If the Moon Crashed Into Earth in 5 Hours? #shorts",
+    "at": "2026-12-20T03:16:06Z",
+    "source": "api",
+    "topic": ""
+   },
+   "key": [
+    "what",
+    "거대한",
+    "덮칩니다",
+    "도시"
+   ],
+   "channel": "just5s"
+  },
+  {
+   "a": {
+    "video_id": "zdbfVFQ_61g",
+    "title": "만약 초거대 화산이 5일 동안 폭발한다면? | What If a Supervolcano Erupted for 5 Days?",
+    "at": "2026-12-22T09:00:17Z",
+    "source": "api",
+    "topic": ""
+   },
+   "b": {
+    "video_id": "1HIl7DtJ5b4",
+    "title": "만약 지구가 블랙홀에 빨려 들어간다면? | What If Earth Fell Into a Black Hole? #shorts",
+    "at": "2026-12-19T09:00:16Z",
+    "source": "api",
+    "topic": ""
+   },
+   "key": [
+    "what",
+    "거대한",
+    "도로",
+    "도시"
+   ],
+   "channel": "just5s"
+  },
+  {
+   "a": {
+    "video_id": "zdbfVFQ_61g",
+    "title": "만약 초거대 화산이 5일 동안 폭발한다면? | What If a Supervolcano Erupted for 5 Days?",
+    "at": "2026-12-22T09:00:17Z",
+    "source": "api",
+    "topic": ""
+   },
+   "b": {
+    "video_id": "MVbPZFyEZzc",
+    "title": "만약 지구의 중력이 5초 동안 사라진다면? | What If Earth Lost Gravity for 5 Seconds? #shorts",
+    "at": "2026-12-17T09:00:03Z",
+    "source": "api",
+    "topic": ""
+   },
+   "key": [
+    "what",
+    "도시",
+    "동안",
+    "될까요"
+   ],
+   "channel": "just5s"
+  },
+  {
+   "a": {
+    "video_id": "zdbfVFQ_61g",
+    "title": "만약 초거대 화산이 5일 동안 폭발한다면? | What If a Supervolcano Erupted for 5 Days?",
+    "at": "2026-12-22T09:00:17Z",
+    "source": "api",
+    "topic": ""
+   },
+   "b": {
+    "video_id": "adREEN2JLj0",
+    "title": "만약 지구 자전이 5초 동안 멈춘다면? | What If Earth Stopped Spinning for 5 Seconds? #shorts",
+    "at": "2026-12-16T09:00:06Z",
+    "source": "api",
+    "topic": ""
+   },
+   "key": [
+    "what",
+    "덮칩니다",
+    "도시",
+    "동안"
+   ],
+   "channel": "just5s"
+  },
+  {
+   "a": {
+    "video_id": "zdbfVFQ_61g",
+    "title": "만약 초거대 화산이 5일 동안 폭발한다면? | What If a Supervolcano Erupted for 5 Days?",
+    "at": "2026-12-22T09:00:17Z",
+    "source": "api",
+    "topic": ""
+   },
+   "b": {
+    "video_id": "m2Al-okbIoE",
+    "title": "만약 하늘의 구름이 모두 사라진다면? | What If All Clouds Disappeared? #shorts",
+    "at": "2026-12-15T11:05:02Z",
+    "source": "api",
+    "topic": ""
+   },
+   "key": [
+    "what",
+    "구름",
+    "만약",
+    "하늘"
+   ],
+   "channel": "just5s"
+  },
+  {
+   "a": {
+    "video_id": "RF30YVawL28",
+    "title": "만약 태양이 5일 동안 떠오르지 않는다면? | What If the Sun Didn't Rise for 5 Days?",
+    "at": "2026-12-21T09:00:18Z",
+    "source": "api",
+    "topic": ""
+   },
+   "b": {
+    "video_id": "jvHWM13ANX0",
+    "title": "만약 달이 지구와 5시간 만에 충돌한다면? | What If the Moon Crashed Into Earth in 5 Hours? #shorts",
+    "at": "2026-12-20T03:16:06Z",
+    "source": "api",
+    "topic": ""
+   },
+   "key": [
+    "what",
+    "도시",
+    "될까요",
+    "만약"
+   ],
+   "channel": "just5s"
+  },
+  {
+   "a": {
+    "video_id": "RF30YVawL28",
+    "title": "만약 태양이 5일 동안 떠오르지 않는다면? | What If the Sun Didn't Rise for 5 Days?",
+    "at": "2026-12-21T09:00:18Z",
+    "source": "api",
+    "topic": ""
+   },
+   "b": {
+    "video_id": "1HIl7DtJ5b4",
+    "title": "만약 지구가 블랙홀에 빨려 들어간다면? | What If Earth Fell Into a Black Hole? #shorts",
+    "at": "2026-12-19T09:00:16Z",
+    "source": "api",
+    "topic": ""
+   },
+   "key": [
+    "what",
+    "도시",
+    "될까요",
+    "만약"
+   ],
+   "channel": "just5s"
+  },
+  {
+   "a": {
+    "video_id": "RF30YVawL28",
+    "title": "만약 태양이 5일 동안 떠오르지 않는다면? | What If the Sun Didn't Rise for 5 Days?",
+    "at": "2026-12-21T09:00:18Z",
+    "source": "api",
+    "topic": ""
+   },
+   "b": {
+    "video_id": "MVbPZFyEZzc",
+    "title": "만약 지구의 중력이 5초 동안 사라진다면? | What If Earth Lost Gravity for 5 Seconds? #shorts",
+    "at": "2026-12-17T09:00:03Z",
+    "source": "api",
+    "topic": ""
+   },
+   "key": [
+    "what",
+    "도시",
+    "동안",
+    "될까요"
+   ],
+   "channel": "just5s"
+  },
+  {
+   "a": {
+    "video_id": "RF30YVawL28",
+    "title": "만약 태양이 5일 동안 떠오르지 않는다면? | What If the Sun Didn't Rise for 5 Days?",
+    "at": "2026-12-21T09:00:18Z",
+    "source": "api",
+    "topic": ""
+   },
+   "b": {
+    "video_id": "adREEN2JLj0",
+    "title": "만약 지구 자전이 5초 동안 멈춘다면? | What If Earth Stopped Spinning for 5 Seconds? #shorts",
+    "at": "2026-12-16T09:00:06Z",
+    "source": "api",
+    "topic": ""
+   },
+   "key": [
+    "what",
+    "도시",
+    "동안",
+    "만약"
+   ],
+   "channel": "just5s"
+  },
+  {
+   "a": {
+    "video_id": "RF30YVawL28",
+    "title": "만약 태양이 5일 동안 떠오르지 않는다면? | What If the Sun Didn't Rise for 5 Days?",
+    "at": "2026-12-21T09:00:18Z",
+    "source": "api",
+    "topic": ""
+   },
+   "b": {
+    "video_id": "m2Al-okbIoE",
+    "title": "만약 하늘의 구름이 모두 사라진다면? | What If All Clouds Disappeared? #shorts",
+    "at": "2026-12-15T11:05:02Z",
+    "source": "api",
+    "topic": ""
+   },
+   "key": [
+    "what",
+    "기온",
+    "만약"
+   ],
+   "channel": "just5s"
   },
   {
    "a": {
@@ -2222,9 +4469,201 @@
     "topic": "1961 예일대 밀그램 복종 실험"
    },
    {
+    "video_id": "fp9mlWH2Fp0",
+    "title": "1964 키티 제노비스 살인 사건의 기록",
+    "at": "2026-12-20T18:04:45+09:00",
+    "topic": "군중 속에서 판단이 사라지는 심리"
+   },
+   {
     "video_id": "",
     "title": "수동 제작(호야)",
     "at": "2026-12-15T13:20:00+09:00",
+    "topic": ""
+   },
+   {
+    "video_id": "IwCMQFpUmZ8",
+    "title": "지구에서 가장 먼 물건을 만들었다 · 1977 보이저",
+    "at": "2026-12-26T07:00:00+09:00",
+    "topic": "1977 보이저"
+   },
+   {
+    "video_id": "o0Rap0EbXro",
+    "title": "고장 난 우주정거장을 사람이 고쳤다 · 1973 스카이랩",
+    "at": "2026-12-25T17:00:00+09:00",
+    "topic": "1973 스카이랩"
+   },
+   {
+    "video_id": "DTURRGw-Tfg",
+    "title": "인류가 처음 달에서 지구를 봤다 · 1968 아폴로 8호",
+    "at": "2026-12-25T07:00:00+09:00",
+    "topic": "1968 아폴로 8호"
+   },
+   {
+    "video_id": "Zr7QE5ydztM",
+    "title": "발사대에서 터진 위성 뒤에 미국의 첫 위성이 있었다 · 1958 뱅가드",
+    "at": "2026-12-24T17:00:00+09:00",
+    "topic": "1958 뱅가드"
+   },
+   {
+    "video_id": "1NVS2-r-f98",
+    "title": "겨울, 도시 220만 명이 하늘로 구호품을 받았다 · 1948 베를린 공수",
+    "at": "2026-12-24T07:00:00+09:00",
+    "topic": "1948 베를린 공수"
+   },
+   {
+    "video_id": "uv4eZsBlLFI",
+    "title": "사라진 비행기, 마지막 교신은 '하울랜드 위'였다 · 1937 어밀리아 에어하트",
+    "at": "2026-12-23T17:00:00+09:00",
+    "topic": "1937 어밀리아 에어하트"
+   },
+   {
+    "video_id": "T6kMziGF1DE",
+    "title": "뉴욕에서 파리까지 33시간 30분 · 1927 린드버그",
+    "at": "2026-12-23T07:00:00+09:00",
+    "topic": "1927 린드버그"
+   },
+   {
+    "video_id": "oDIFx-40X1M",
+    "title": "2초짜리 영상이 영화의 시작이었다 · 1888 라운드헤이 정원",
+    "at": "2026-12-22T17:00:00+09:00",
+    "topic": "1888 라운드헤이 정원"
+   },
+   {
+    "video_id": "kfm-uZif7qw",
+    "title": "달에 간 사람들은 1902년에 이미 있었다 · 조르주 멜리에스",
+    "at": "2026-12-22T07:00:00+09:00",
+    "topic": "조르주 멜리에스"
+   },
+   {
+    "video_id": "KkXAHMh9VeI",
+    "title": "1895년 12월 28일, 파리 카페 지하의 33명 · 영화가 태어난 날",
+    "at": "2026-12-21T17:00:00+09:00",
+    "topic": "영화가 태어난 날"
+   },
+   {
+    "video_id": "",
+    "title": "사람의 침 속에 숨겨진 천연 진통제 오피르핀 · 2006년 오피르핀 발견 사건",
+    "at": "2026-12-20T17:51:49+09:00",
+    "topic": "사람의 침에는 통증을 지우는 성분이 있다"
+   },
+   {
+    "video_id": "GwBngvuzMNY",
+    "title": "우주에 올린 거울이 2.2마이크로미터 어긋났다 · 1990 허블",
+    "at": "2026-12-26T08:00:20Z",
+    "topic": ""
+   },
+   {
+    "video_id": "2KtvmYQVneM",
+    "title": "1933년, 미국은 강 하나를 통째로 바꾸기로 했다 · TVA",
+    "at": "2026-12-21T17:01:48Z",
+    "topic": ""
+   },
+   {
+    "video_id": "dvnCrm3OHfw",
+    "title": "책상 밑으로 엎드리던 학교의 시간 · 1952 덕 앤 커버",
+    "at": "2026-12-21T17:01:44Z",
+    "topic": ""
+   },
+   {
+    "video_id": "agQgfs4ow1o",
+    "title": "마하 6.7, 유인 항공기 최고 속도는 아직 깨지지 않았다 · 1967 X-15",
+    "at": "2026-12-21T17:01:41Z",
+    "topic": ""
+   },
+   {
+    "video_id": "LLfgBux7Kqs",
+    "title": "1935년 4월 14일, 하늘이 검은 벽으로 변했다 · 더스트 볼",
+    "at": "2026-12-21T17:01:37Z",
+    "topic": ""
+   },
+   {
+    "video_id": "3sIUKWkYxaQ",
+    "title": "대공황 한복판, 4,800만 명이 '미래'를 보러 왔다 · 1933 시카고 만국박람회",
+    "at": "2026-12-21T17:01:32Z",
+    "topic": ""
+   },
+   {
+    "video_id": "odyDWQFCKJY",
+    "title": "차 한 대 조립 시간, 12시간에서 93분으로 · 1913 포드 조립 라인",
+    "at": "2026-12-21T17:01:27Z",
+    "topic": ""
+   },
+   {
+    "video_id": "05JL6fq9qMw",
+    "title": "두 바다 사이 82킬로미터, 10년 동안 파냈다 · 1914 파나마 운하",
+    "at": "2026-12-21T17:01:23Z",
+    "topic": ""
+   },
+   {
+    "video_id": "XjZRHmud8JM",
+    "title": "콘크리트 325만 입방야드를 강 한가운데 부었다 · 1935 후버 댐",
+    "at": "2026-12-21T17:01:18Z",
+    "topic": ""
+   },
+   {
+    "video_id": "eMLDeiEM4Ok",
+    "title": "개통일 하루에 20만 명이 걸어서 건넜다 · 1937 골든 게이트 브리지",
+    "at": "2026-12-21T17:01:14Z",
+    "topic": ""
+   },
+   {
+    "video_id": "tCk4KLa1Fwg",
+    "title": "102층을 1년 45일 만에 올렸다 · 1931 엠파이어 스테이트 빌딩",
+    "at": "2026-12-21T17:01:09Z",
+    "topic": ""
+   },
+   {
+    "video_id": "e26zYtDST-Q",
+    "title": "우주왕복선이 보잉 747 등에 얹혀 날았다 · 1977 엔터프라이즈",
+    "at": "2026-12-20T22:00:33Z",
+    "topic": ""
+   },
+   {
+    "video_id": "sFknArXRdk8",
+    "title": "크리스마스에 우주로 간 망원경, 접힌 채로 출발했다 · 제임스 웹",
+    "at": "2026-12-20T16:20:00Z",
+    "topic": ""
+   },
+   {
+    "video_id": "RNcnOJ5pWHM",
+    "title": "사람 대신 인형 셋을 태우고 달을 돌아왔다 · 2022 아르테미스 1호",
+    "at": "2026-12-20T16:19:56Z",
+    "topic": ""
+   },
+   {
+    "video_id": "06OQbFNtPYw",
+    "title": "77세에 다시 우주로 간 최초의 미국인 · 존 글렌",
+    "at": "2026-12-20T16:19:48Z",
+    "topic": ""
+   },
+   {
+    "video_id": "ZHmEkyi1108",
+    "title": "내일의 세계를 보러 4,500만 명이 왔다 · 1939 뉴욕 세계박람회",
+    "at": "2026-12-20T16:19:44Z",
+    "topic": ""
+   },
+   {
+    "video_id": "TTFKoZSgHbA",
+    "title": "화성에 내리기까지 7분, 로봇은 혼자였다 · 2012 큐리오시티",
+    "at": "2026-12-20T16:19:40Z",
+    "topic": ""
+   },
+   {
+    "video_id": "FG0UOZZzQNg",
+    "title": "달에 남은 마지막 발자국은 1972년의 것이다 · 아폴로 17호",
+    "at": "2026-12-20T16:19:37Z",
+    "topic": ""
+   },
+   {
+    "video_id": "SS_O2P6kt4g",
+    "title": "1900년 파리, 5천만 명이 전기궁전을 보러 왔다 · 파리 만국박람회",
+    "at": "2026-12-20T16:19:30Z",
+    "topic": ""
+   },
+   {
+    "video_id": "h390uorintc",
+    "title": "달에 첫 자동차를 몰고 나갔다 · 1971 아폴로 15호",
+    "at": "2026-12-20T16:19:27Z",
     "topic": ""
    },
    {
@@ -2249,66 +4688,6 @@
     "video_id": "iIqwHtKv21w",
     "title": "살은 보이지 않고 뼈와 반지만 · 1895 뢴트겐의 X선",
     "at": "2026-12-18T22:00:35Z",
-    "topic": ""
-   },
-   {
-    "video_id": "IwCMQFpUmZ8",
-    "title": "지구에서 가장 먼 물건을 만들었다 · 1977 보이저",
-    "at": "2026-12-18T09:11:25Z",
-    "topic": ""
-   },
-   {
-    "video_id": "o0Rap0EbXro",
-    "title": "고장 난 우주정거장을 사람이 고쳤다 · 1973 스카이랩",
-    "at": "2026-12-18T09:11:17Z",
-    "topic": ""
-   },
-   {
-    "video_id": "DTURRGw-Tfg",
-    "title": "인류가 처음 달에서 지구를 봤다 · 1968 아폴로 8호",
-    "at": "2026-12-18T09:11:08Z",
-    "topic": ""
-   },
-   {
-    "video_id": "Zr7QE5ydztM",
-    "title": "발사대에서 터진 위성 뒤에 미국의 첫 위성이 있었다 · 1958 뱅가드",
-    "at": "2026-12-18T09:11:01Z",
-    "topic": ""
-   },
-   {
-    "video_id": "1NVS2-r-f98",
-    "title": "겨울, 도시 220만 명이 하늘로 구호품을 받았다 · 1948 베를린 공수",
-    "at": "2026-12-18T09:10:53Z",
-    "topic": ""
-   },
-   {
-    "video_id": "uv4eZsBlLFI",
-    "title": "사라진 비행기, 마지막 교신은 '하울랜드 위'였다 · 1937 어밀리아 에어하트",
-    "at": "2026-12-18T09:10:46Z",
-    "topic": ""
-   },
-   {
-    "video_id": "T6kMziGF1DE",
-    "title": "뉴욕에서 파리까지 33시간 30분 · 1927 린드버그",
-    "at": "2026-12-18T09:10:38Z",
-    "topic": ""
-   },
-   {
-    "video_id": "oDIFx-40X1M",
-    "title": "2초짜리 영상이 영화의 시작이었다 · 1888 라운드헤이 정원",
-    "at": "2026-12-18T09:10:29Z",
-    "topic": ""
-   },
-   {
-    "video_id": "kfm-uZif7qw",
-    "title": "달에 간 사람들은 1902년에 이미 있었다 · 조르주 멜리에스",
-    "at": "2026-12-18T09:10:22Z",
-    "topic": ""
-   },
-   {
-    "video_id": "KkXAHMh9VeI",
-    "title": "1895년 12월 28일, 파리 카페 지하의 33명 · 영화가 태어난 날",
-    "at": "2026-12-18T09:10:15Z",
     "topic": ""
    },
    {
@@ -2620,12 +4999,6 @@
     "topic": "1979년 이란 미국 대사관 인질 사건"
    },
    {
-    "video_id": "ggWbEYM0m5k",
-    "title": "잠긴 문 하나가 146명을 죽였다 · 1911 트라이앵글 셔츠웨이스트 화재",
-    "at": "2026-12-12T11:14:00+09:00",
-    "topic": "1911 트라이앵글 셔츠웨이스트 화재"
-   },
-   {
     "video_id": "f10hQwCXslA",
     "title": "1914 사라예보 암살",
     "at": "2026-12-15T13:20:00+09:00",
@@ -2644,10 +5017,256 @@
     "topic": ""
    },
    {
-    "video_id": "",
-    "title": "상속녀가 쥔 총 · 1974 패트리시아 허스트 납치 사건",
-    "at": "2026-12-12T01:17:03+00:00",
-    "topic": "2008 뭄바이 테러 사건"
+    "video_id": "fK9bLVQfDJo",
+    "title": "테이프 한 장이 대통령을 끌어내렸다 · 1972 워터게이트 | 그날의 범죄",
+    "at": "2026-12-21T17:00:00+09:00",
+    "topic": "1972 워터게이트 | 그날의 범죄"
+   },
+   {
+    "video_id": "TBswhMligiE",
+    "title": "팔아서 번 돈으로 다른 반군을 도왔다 · 1986 이란-콘트라 | 그날의 범죄",
+    "at": "2026-12-26T07:00:00+09:00",
+    "topic": "1986 이란-콘트라 | 그날의 범죄"
+   },
+   {
+    "video_id": "P_c7WFURROQ",
+    "title": "가짜 아랍 셰이크가 의원 7명을 잡았다 · 1980 FBI 압스캠 | 그날의 범죄",
+    "at": "2026-12-25T17:00:00+09:00",
+    "topic": "1980 FBI 압스캠 | 그날의 범죄"
+   },
+   {
+    "video_id": "HuS3xWtjHKA",
+    "title": "한 장의 종이, 장교 한 사람의 삶을 부쉈다 · 1894 드레퓌스 사건 | 그날의 범죄",
+    "at": "2026-12-25T07:00:00+09:00",
+    "topic": "1894 드레퓌스 사건 | 그날의 범죄"
+   },
+   {
+    "video_id": "TMgXfU1izhU",
+    "title": "하얀 브롱코 한 대가 고속도로를 달렸다 · 1994 O.J. 심슨 | 그날의 범죄",
+    "at": "2026-12-24T17:00:00+09:00",
+    "topic": "1994 O.J. 심슨 | 그날의 범죄"
+   },
+   {
+    "video_id": "HtasIKh02Ls",
+    "title": "51일의 포위, 그리고 불 · 1993 웨이코 포위전 | 그날의 범죄",
+    "at": "2026-12-24T07:00:00+09:00",
+    "topic": "1993 웨이코 포위전 | 그날의 범죄"
+   },
+   {
+    "video_id": "Hx-Zi1ih7IQ",
+    "title": "혜성 뒤에 우주선이 있다고 믿었다 · 1997 헤븐스 게이트 | 그날의 범죄",
+    "at": "2026-12-23T17:00:00+09:00",
+    "topic": "1997 헤븐스 게이트 | 그날의 범죄"
+   },
+   {
+    "video_id": "rVgF7tSUjRs",
+    "title": "오전 9시 2분, 렌터카가 건물 앞에 섰다 · 1995 오클라호마시티 폭탄 | 그날의 범죄",
+    "at": "2026-12-23T07:00:00+09:00",
+    "topic": "1995 오클라호마시티 폭탄 | 그날의 범죄"
+   },
+   {
+    "video_id": "diVKrWD1U98",
+    "title": "악수하러 나선 사람이 권총을 꺼냈다 · 1901 매킨리 대통령 암살 | 그날의 범죄",
+    "at": "2026-12-22T17:00:00+09:00",
+    "topic": "1901 매킨리 대통령 암살 | 그날의 범죄"
+   },
+   {
+    "video_id": "WOd_Tg794RI",
+    "title": "전쟁을 일으킨 것도 죄가 될 수 있을까 · 1945 뉘른베르크 재판 | 그날의 범죄",
+    "at": "2026-12-22T07:00:00+09:00",
+    "topic": "1945 뉘른베르크 재판 | 그날의 범죄"
+   },
+   {
+    "video_id": "-5XuH09v-hA",
+    "title": "왜 그녀의 이름은 검은 달리아가 됐을까 · 1947 엘리자베스 쇼트 사건 | 그날의 범죄",
+    "at": "2026-12-21T07:00:00+09:00",
+    "topic": "1947 엘리자베스 쇼트 사건 | 그날의 범죄"
+   },
+   {
+    "video_id": "HROJr55I8Ig",
+    "title": "2만 미터 상공에서 미사일이 올라왔다 · 1960 U-2 격추 사건 | 그날의 범죄",
+    "at": "2026-12-26T08:00:23Z",
+    "topic": ""
+   },
+   {
+    "video_id": "oYSgrXCjPyI",
+    "title": "probe",
+    "at": "2026-12-24T11:44:47Z",
+    "topic": ""
+   },
+   {
+    "video_id": "Gk31FMBj0dQ",
+    "title": "금요 예배 중인 두 모스크에 총성이 · 2019 크라이스트처치 | 그날의 범죄",
+    "at": "2026-12-24T11:14:38Z",
+    "topic": ""
+   },
+   {
+    "video_id": "BiXzdAy-Yn4",
+    "title": "시위가 열리던 저녁, 저격수가 경찰을 겨냥했다 · 2016 댈러스 | 그날의 범죄",
+    "at": "2026-12-24T11:14:34Z",
+    "topic": ""
+   },
+   {
+    "video_id": "-_pSYf4Cgzc",
+    "title": "송년 모임 중이던 카운티 사무실에 총성이 · 2015 샌버나디노 | 그날의 범죄",
+    "at": "2026-12-24T11:14:30Z",
+    "topic": ""
+   },
+   {
+    "video_id": "FZ63QzFZt1A",
+    "title": "금요일 밤, 파리 곳곳에서 동시에 터졌다 · 2015 파리 테러 | 그날의 범죄",
+    "at": "2026-12-24T11:14:27Z",
+    "topic": ""
+   },
+   {
+    "video_id": "vdvpkACVaiQ",
+    "title": "만평을 실은 주간지 사무실에 총을 들고 들어왔다 · 2015 샤를리 엡도 | 그날의 범죄",
+    "at": "2026-12-24T11:14:24Z",
+    "topic": ""
+   },
+   {
+    "video_id": "jB_K2HEbylg",
+    "title": "자정의 영화관, 400명 관객 앞에서 총성이 · 2012 오로라 | 그날의 범죄",
+    "at": "2026-12-24T11:14:21Z",
+    "topic": ""
+   },
+   {
+    "video_id": "zLMFgwUhbjA",
+    "title": "기지 안 처리 센터에서 총성이 · 2009 포트후드 | 그날의 범죄",
+    "at": "2026-12-24T11:14:17Z",
+    "topic": ""
+   },
+   {
+    "video_id": "Iw9RyNgrhs8",
+    "title": "예멘 항구에 정박한 구축함에서 폭발이 · 2000 USS 콜 | 그날의 범죄",
+    "at": "2026-12-24T11:14:14Z",
+    "topic": ""
+   },
+   {
+    "video_id": "9gIe_CkLG3E",
+    "title": "아침 11시 19분, 고등학교에 총성이 울렸다 · 1999 콜럼바인 | 그날의 범죄",
+    "at": "2026-12-24T11:14:10Z",
+    "topic": ""
+   },
+   {
+    "video_id": "Iy2uvFrOXgs",
+    "title": "평결이 나온 날, 로스앤젤레스에 불이 붙었다 · 1992 LA 폭동 | 그날의 범죄",
+    "at": "2026-12-24T11:14:07Z",
+    "topic": ""
+   },
+   {
+    "video_id": "agFi_lBKEvM",
+    "title": "미국 영사관이 공격받은 밤 · 2012 벵가지 공격 | 그날의 범죄",
+    "at": "2026-12-21T17:14:23Z",
+    "topic": ""
+   },
+   {
+    "video_id": "1BsgHBVnkps",
+    "title": "마트 앞에서 총성이 울렸다 · 2011 애리조나 턱슨 총격 | 그날의 범죄",
+    "at": "2026-12-21T17:14:20Z",
+    "topic": ""
+   },
+   {
+    "video_id": "c5cdHx-lujQ",
+    "title": "결승선에 폭탄 두 개가 터졌다 · 2013 보스턴 마라톤 폭탄 테러 | 그날의 범죄",
+    "at": "2026-12-21T17:14:17Z",
+    "topic": ""
+   },
+   {
+    "video_id": "i0pG3QuYsOs",
+    "title": "아침 연습을 하던 야구장에 총성이 울렸다 · 2017 의회 야구장 총격 | 그날의 범죄",
+    "at": "2026-12-21T17:14:13Z",
+    "topic": ""
+   },
+   {
+    "video_id": "O8BvEBJJ0nU",
+    "title": "새벽 2시의 총성, 새벽 5시에 끝났다 · 2016 올랜도 펄스 나이트클럽 | 그날의 범죄",
+    "at": "2026-12-21T17:14:10Z",
+    "topic": ""
+   },
+   {
+    "video_id": "ai2pERGHXAM",
+    "title": "이만 명의 야외 공연장에 총성이 울렸다 · 2017 라스베이거스 총격 | 그날의 범죄",
+    "at": "2026-12-21T17:14:06Z",
+    "topic": ""
+   },
+   {
+    "video_id": "uJstJFDzyz0",
+    "title": "여섯 발의 총성, 그리고 농담 한 마디 · 1981 레이건 암살 미수 | 그날의 범죄",
+    "at": "2026-12-21T17:14:03Z",
+    "topic": ""
+   },
+   {
+    "video_id": "YrQUi2-mJkA",
+    "title": "승리 퍼레이드에 총성이 울렸다 · 1981 안와르 사다트 암살 | 그날의 범죄",
+    "at": "2026-12-21T17:13:58Z",
+    "topic": ""
+   },
+   {
+    "video_id": "Vwmxdl-sNSY",
+    "title": "기도회로 걷던 순간, 세 발의 총성 · 1948 간디 암살 | 그날의 범죄",
+    "at": "2026-12-21T17:13:55Z",
+    "topic": ""
+   },
+   {
+    "video_id": "HVplsln0fqc",
+    "title": "오전 10시 반, 대사관 주차장에 트럭이 들어왔다 · 1998 케냐 미국 대사관 폭탄 | 그날의 범죄",
+    "at": "2026-12-21T17:13:51Z",
+    "topic": ""
+   },
+   {
+    "video_id": "WJsTSm21jls",
+    "title": "1945년 1월 27일, 철문이 열렸다 · 아우슈비츠 해방 | 그날의 범죄",
+    "at": "2026-12-20T16:11:59Z",
+    "topic": ""
+   },
+   {
+    "video_id": "GOgOPiAXTf8",
+    "title": "6시 1분, 모텔 발코니의 총성 · 1968 마틴 루터 킹 암살 | 그날의 범죄",
+    "at": "2026-12-20T16:11:56Z",
+    "topic": ""
+   },
+   {
+    "video_id": "B-WkAbtx7nA",
+    "title": "4천 킬로미터를 날아간 구출 작전 · 1976 엔테베 | 그날의 범죄",
+    "at": "2026-12-20T16:11:53Z",
+    "topic": ""
+   },
+   {
+    "video_id": "GnwzTixZwYQ",
+    "title": "'경찰 폭동'이라 불린 밤 · 1968 시카고 민주당 전당대회 | 그날의 범죄",
+    "at": "2026-12-20T16:11:50Z",
+    "topic": ""
+   },
+   {
+    "video_id": "FCsUHHAeoOA",
+    "title": "그런 관계는 없었다고 말했다 · 1998 빌 클린턴 탄핵 | 그날의 범죄",
+    "at": "2026-12-20T16:11:46Z",
+    "topic": ""
+   },
+   {
+    "video_id": "IX5WowJmki8",
+    "title": "10년을 지켜본 FBI, 그리고 빨간 머리 여자 · 2010 러시아 스파이단 | 그날의 범죄",
+    "at": "2026-12-20T16:11:43Z",
+    "topic": ""
+   },
+   {
+    "video_id": "1fNJdkc3S_I",
+    "title": "의사당 문이 열린 날 · 2021년 1월 6일 | 그날의 범죄",
+    "at": "2026-12-20T16:11:39Z",
+    "topic": ""
+   },
+   {
+    "video_id": "WDd3oQk-CdU",
+    "title": "40년 만에 잡힌 밤의 침입자 · 골든스테이트 킬러 | 그날의 범죄",
+    "at": "2026-12-20T16:11:34Z",
+    "topic": ""
+   },
+   {
+    "video_id": "hPU8jKf2LXU",
+    "title": "평화의 노래를 부른 밤, 총성이 울렸다 · 1995 라빈 총리 암살 | 그날의 범죄",
+    "at": "2026-12-20T16:11:27Z",
+    "topic": ""
    },
    {
     "video_id": "n89BcyD6fUI",
@@ -2668,75 +5287,9 @@
     "topic": ""
    },
    {
-    "video_id": "fK9bLVQfDJo",
-    "title": "테이프 한 장이 대통령을 끌어내렸다 · 1972 워터게이트 | 그날의 범죄",
-    "at": "2026-12-18T09:19:08Z",
-    "topic": ""
-   },
-   {
-    "video_id": "TBswhMligiE",
-    "title": "팔아서 번 돈으로 다른 반군을 도왔다 · 1986 이란-콘트라 | 그날의 범죄",
-    "at": "2026-12-18T09:11:21Z",
-    "topic": ""
-   },
-   {
-    "video_id": "P_c7WFURROQ",
-    "title": "가짜 아랍 셰이크가 의원 7명을 잡았다 · 1980 FBI 압스캠 | 그날의 범죄",
-    "at": "2026-12-18T09:11:11Z",
-    "topic": ""
-   },
-   {
-    "video_id": "HuS3xWtjHKA",
-    "title": "한 장의 종이, 장교 한 사람의 삶을 부쉈다 · 1894 드레퓌스 사건 | 그날의 범죄",
-    "at": "2026-12-18T09:11:05Z",
-    "topic": ""
-   },
-   {
-    "video_id": "TMgXfU1izhU",
-    "title": "하얀 브롱코 한 대가 고속도로를 달렸다 · 1994 O.J. 심슨 | 그날의 범죄",
-    "at": "2026-12-18T09:10:57Z",
-    "topic": ""
-   },
-   {
-    "video_id": "HtasIKh02Ls",
-    "title": "51일의 포위, 그리고 불 · 1993 웨이코 포위전 | 그날의 범죄",
-    "at": "2026-12-18T09:10:49Z",
-    "topic": ""
-   },
-   {
-    "video_id": "Hx-Zi1ih7IQ",
-    "title": "혜성 뒤에 우주선이 있다고 믿었다 · 1997 헤븐스 게이트 | 그날의 범죄",
-    "at": "2026-12-18T09:10:41Z",
-    "topic": ""
-   },
-   {
-    "video_id": "rVgF7tSUjRs",
-    "title": "오전 9시 2분, 렌터카가 건물 앞에 섰다 · 1995 오클라호마시티 폭탄 | 그날의 범죄",
-    "at": "2026-12-18T09:10:33Z",
-    "topic": ""
-   },
-   {
-    "video_id": "diVKrWD1U98",
-    "title": "악수하러 나선 사람이 권총을 꺼냈다 · 1901 매킨리 대통령 암살 | 그날의 범죄",
-    "at": "2026-12-18T09:10:26Z",
-    "topic": ""
-   },
-   {
-    "video_id": "WOd_Tg794RI",
-    "title": "전쟁을 일으킨 것도 죄가 될 수 있을까 · 1945 뉘른베르크 재판 | 그날의 범죄",
-    "at": "2026-12-18T09:10:19Z",
-    "topic": ""
-   },
-   {
     "video_id": "wLp9QGUWpwY",
     "title": "그녀는 무죄로 풀려났고, 그 집은 민박집이 됐다 · 1892 리지 보든 사건 | 그날의 범죄",
     "at": "2026-12-18T08:00:25Z",
-    "topic": ""
-   },
-   {
-    "video_id": "-5XuH09v-hA",
-    "title": "왜 그녀의 이름은 검은 달리아가 됐을까 · 1947 엘리자베스 쇼트 사건 | 그날의 범죄",
-    "at": "2026-12-17T21:48:56Z",
     "topic": ""
    },
    {
@@ -2791,6 +5344,12 @@
     "video_id": "hG2Y2ozRr0g",
     "title": "15년 도망친 남자를 끝낸 건 버스 정류장이었다 · 1960 아돌프 아이히만 체포 | 그날의 범죄",
     "at": "2026-12-13T08:00:18Z",
+    "topic": ""
+   },
+   {
+    "video_id": "ggWbEYM0m5k",
+    "title": "잠긴 문 하나가 146명을 죽였다 · 1911 트라이앵글 셔츠웨이스트 화재 | 그날의 범죄",
+    "at": "2026-12-12T02:14:01Z",
     "topic": ""
    },
    {
@@ -3024,21 +5583,141 @@
     "topic": ""
    },
    {
-    "video_id": "ldOD2L2KTEo",
-    "title": "취업자는 늘었는데 20대만 빠졌습니다 · 11월 고용동향",
-    "at": "2026-12-20T08:00:18Z",
-    "topic": ""
-   },
-   {
     "video_id": "ECGZB5JjDR8",
     "title": "집값은 3주째 내렸는데 토지거래허가구역은 6개월 더 묶였습니다 · 서울 전역·경기 12곳",
-    "at": "2026-12-20T01:03:01Z",
-    "topic": ""
+    "at": "2026-12-22T07:00:00+09:00",
+    "topic": "서울 전역·경기 12곳"
    },
    {
     "video_id": "YXwcfX9SrLA",
     "title": "챗GPT 구독료·마라탕도 물가에 들어간다고? · 5년 만에 바뀐 장바구니",
-    "at": "2026-12-20T01:02:57Z",
+    "at": "2026-12-21T17:00:00+09:00",
+    "topic": "5년 만에 바뀐 장바구니"
+   },
+   {
+    "video_id": "t-DEWncsof4",
+    "title": "아이 낳으면 첫째 1,000만 원 · 내년부터 '아이맞이지원금'이 온다",
+    "at": "2026-12-26T08:00:25Z",
+    "topic": ""
+   },
+   {
+    "video_id": "HC8XS8KHI2c",
+    "title": "부채증명서 5천 원 · 개인회생 서류 준비 2~4주가 줄어든다",
+    "at": "2026-12-25T22:00:10Z",
+    "topic": ""
+   },
+   {
+    "video_id": "HLkSfec9pIs",
+    "title": "세 주고 다른 집 전세 살면? · 내년부터 전세대출 막힌다",
+    "at": "2026-12-25T08:00:11Z",
+    "topic": ""
+   },
+   {
+    "video_id": "wLSViTl3B2w",
+    "title": "60세 이상 실업급여 3명 중 1명 · 62세 은퇴 땐 10명 중 6명 노후자금 부족",
+    "at": "2026-12-24T22:00:35Z",
+    "topic": ""
+   },
+   {
+    "video_id": "1WUg33-PQOk",
+    "title": "월세 세액공제 한도, 1,400만 원으로 올랐습니다 · 근로장려금도 커진다",
+    "at": "2026-12-24T08:00:18Z",
+    "topic": ""
+   },
+   {
+    "video_id": "zlM8Lo3l66I",
+    "title": "딸기 -42%, 애호박 +62% · '슈퍼 엘니뇨' 겨울 장바구니",
+    "at": "2026-12-23T22:00:00Z",
+    "topic": ""
+   },
+   {
+    "video_id": "YFPTpnyQbjk",
+    "title": "지붕마다 태양광? · 내년 재생에너지 '최소 10GW'",
+    "at": "2026-12-23T08:00:28Z",
+    "topic": ""
+   },
+   {
+    "video_id": "Aso1UT2dkaM",
+    "title": "종부세 5년간 5조 2천억 더 · 실거주 공제 14억 vs 비거주 12억",
+    "at": "2026-12-22T22:00:39Z",
+    "topic": ""
+   },
+   {
+    "video_id": "6DDXmnjLoFo",
+    "title": "기준금리 3.25%·물가 2.7%, 한은이 꼽은 변수 '칩플레이션'",
+    "at": "2026-12-22T08:00:35Z",
+    "topic": ""
+   },
+   {
+    "video_id": "Aa9DgMq88S0",
+    "title": "수출 1조 달러 · 1인당 소득 4만 달러, 세계 4번째·6번째",
+    "at": "2026-12-21T20:57:33Z",
+    "topic": ""
+   },
+   {
+    "video_id": "BaRfuV08Fb8",
+    "title": "국세청, 고액체납자 914명 추적 · 3조 2천억 원을 환수했다",
+    "at": "2026-12-21T20:53:18Z",
+    "topic": ""
+   },
+   {
+    "video_id": "VPIA-sXEkrg",
+    "title": "PG사가 망해도 판매자 대금은? · 정산자금 60% 외부관리",
+    "at": "2026-12-21T20:52:00Z",
+    "topic": ""
+   },
+   {
+    "video_id": "-1rxRLW1Jqk",
+    "title": "건강보험료율 7.19% 동결 · 장기요양 13.90% 인상",
+    "at": "2026-12-21T20:51:55Z",
+    "topic": ""
+   },
+   {
+    "video_id": "oQFKmfTly7w",
+    "title": "기술집약 부사관 3년 복무 · 장려금 1,200만·월 400만 원",
+    "at": "2026-12-21T20:51:44Z",
+    "topic": ""
+   },
+   {
+    "video_id": "-DzGIz2FEuc",
+    "title": "충남이 10번째 경제자유구역, 32조 생산유발 가능할까",
+    "at": "2026-12-21T20:51:40Z",
+    "topic": ""
+   },
+   {
+    "video_id": "rcJrrOhOCTc",
+    "title": "2029년부터 코인에 세금이 붙는다 · 손실은 3년 이월공제",
+    "at": "2026-12-21T20:51:35Z",
+    "topic": ""
+   },
+   {
+    "video_id": "LOgEKyuzFIs",
+    "title": "자율주행차 3,000대 투입 · 2028년 로보택시, 2029년 5억km",
+    "at": "2026-12-21T20:51:31Z",
+    "topic": ""
+   },
+   {
+    "video_id": "OU7wbI-u94w",
+    "title": "1기 신도시 특별정비구역 9만 9천 호 · 일산 3만 1천·중동 2만 3천",
+    "at": "2026-12-21T20:51:26Z",
+    "topic": ""
+   },
+   {
+    "video_id": "csS_OfP4mqc",
+    "title": "GTX 삼성역, 무정차 통과는 5~6월? · 철근 누락 기둥 80본",
+    "at": "2026-12-21T20:51:17Z",
+    "topic": ""
+   },
+   {
+    "video_id": "asycA69z2jw",
+    "title": "한국은행을 대구·세종으로? · 총재 \"심장을 떼어내는 일\"",
+    "at": "2026-12-20T22:00:13Z",
+    "topic": ""
+   },
+   {
+    "video_id": "ldOD2L2KTEo",
+    "title": "취업자는 늘었는데 20대만 빠졌습니다 · 11월 고용동향",
+    "at": "2026-12-20T08:00:18Z",
     "topic": ""
    },
    {
@@ -3302,34 +5981,10 @@
     "topic": "2004년 인도양 지진 해일"
    },
    {
-    "video_id": "HrU2IJCMIkg",
-    "title": "1900 갤버스턴 허리케인",
-    "at": "2026-12-15T13:20:00+09:00",
-    "topic": "1900 갤버스턴 허리케인"
-   },
-   {
-    "video_id": "TmcoGm43NIE",
-    "title": "1903 이로쿼이 극장 화재",
-    "at": "2026-12-15T13:20:00+09:00",
-    "topic": "1903 이로쿼이 극장 화재"
-   },
-   {
-    "video_id": "YvK_WsmGAnE",
-    "title": "1908 메시나 지진",
-    "at": "2026-12-15T13:20:00+09:00",
-    "topic": "1908 메시나 지진"
-   },
-   {
-    "video_id": "QNMV4BmfM7U",
-    "title": "1902 몽펠레 화산",
-    "at": "2026-12-15T13:20:00+09:00",
-    "topic": "1902 몽펠레 화산"
-   },
-   {
-    "video_id": "Yg5sVjCOWPw",
-    "title": "1980 세인트헬렌스",
-    "at": "2026-12-15T13:20:00+09:00",
-    "topic": "1980 세인트헬렌스"
+    "video_id": "7HQVLRnUQAU",
+    "title": "1904년 볼티모어 대화재",
+    "at": "2026-12-20T18:56:34+09:00",
+    "topic": "1904년 볼티모어 대화재"
    },
    {
     "video_id": "ndYerkj4Zq4",
@@ -3356,6 +6011,192 @@
     "topic": "1923 간토 대지진"
    },
    {
+    "video_id": "P5aErA_-2KI",
+    "title": "3분 만에 두 엔진이 멈췄다 · 2009 허드슨강 불시착 | 그날의 사고",
+    "at": "2026-12-26T07:00:00+09:00",
+    "topic": "2009 허드슨강 불시착 | 그날의 사고"
+   },
+   {
+    "video_id": "jTh3-OiD6u0",
+    "title": "오후 2시 46분, 바닷물이 마을을 삼켰다 · 2011 도호쿠 대지진 | 그날의 사고",
+    "at": "2026-12-25T17:00:00+09:00",
+    "topic": "2011 도호쿠 대지진 | 그날의 사고"
+   },
+   {
+    "video_id": "eywVx9yIYA8",
+    "title": "73초, 하늘에 갈라진 연기 · 1986 챌린저호 | 그날의 사고",
+    "at": "2026-12-25T07:00:00+09:00",
+    "topic": "1986 챌린저호 | 그날의 사고"
+   },
+   {
+    "video_id": "THjEf-Yw_nw",
+    "title": "발사도 못 한 채 타버린 우주선 · 1967 아폴로 1호 화재 | 그날의 사고",
+    "at": "2026-12-24T17:00:00+09:00",
+    "topic": "1967 아폴로 1호 화재 | 그날의 사고"
+   },
+   {
+    "video_id": "B2AcFBZVfSY",
+    "title": "세 채의 집을 뚫고 떨어진 비행기 · 1946 하워드 휴즈 XF-11 추락 | 그날의 사고",
+    "at": "2026-12-24T07:00:00+09:00",
+    "topic": "1946 하워드 휴즈 XF-11 추락 | 그날의 사고"
+   },
+   {
+    "video_id": "WDAN597jqsM",
+    "title": "마지막 분화는 전쟁 중에 왔습니다 · 1944 베수비오 화산 | 그날의 사고",
+    "at": "2026-12-23T17:00:00+09:00",
+    "topic": "1944 베수비오 화산 | 그날의 사고"
+   },
+   {
+    "video_id": "HiTxyHahxac",
+    "title": "두 허리케인이 지나간 뒤 · 1955 북동부 대홍수 | 그날의 사고",
+    "at": "2026-12-23T07:00:00+09:00",
+    "topic": "1955 북동부 대홍수 | 그날의 사고"
+   },
+   {
+    "video_id": "JAmqW9e4lMA",
+    "title": "24시간 만에 지구 반대편까지 · 1960 발디비아 대지진 | 그날의 사고",
+    "at": "2026-12-22T17:00:00+09:00",
+    "topic": "1960 발디비아 대지진 | 그날의 사고"
+   },
+   {
+    "video_id": "-c2lpuXhoZI",
+    "title": "아무도 믿지 않은 예보 · 1938 뉴잉글랜드 허리케인 | 그날의 사고",
+    "at": "2026-12-22T07:00:00+09:00",
+    "topic": "1938 뉴잉글랜드 허리케인 | 그날의 사고"
+   },
+   {
+    "video_id": "355ynb9z_O0",
+    "title": "바람이 부는 날마다 흔들린 다리 · 1940 터코마 내로스 다리 | 그날의 사고",
+    "at": "2026-12-21T17:00:00+09:00",
+    "topic": "1940 터코마 내로스 다리 | 그날의 사고"
+   },
+   {
+    "video_id": "bPHE-eu9lH4",
+    "title": "눈이 녹은 활주로, 세 번째 이륙 · 1958 뮌헨 비행기 참사 | 그날의 사고",
+    "at": "2026-12-21T07:00:00+09:00",
+    "topic": "1958 뮌헨 비행기 참사 | 그날의 사고"
+   },
+   {
+    "video_id": "6UpBNNH2uvE",
+    "title": "부두에 세워 둔 2,300톤의 비료 · 1947 텍사스시티 폭발 | 그날의 사고",
+    "at": "2026-12-26T08:00:17Z",
+    "topic": ""
+   },
+   {
+    "video_id": "_3pUDupOduY",
+    "title": "도심을 삼킨 강물 · 1927 리노 홍수 | 그날의 사고",
+    "at": "2026-12-21T17:04:17Z",
+    "topic": ""
+   },
+   {
+    "video_id": "UhboGChQJg4",
+    "title": "오후 4시 40분, 소용돌이 다섯이 하나로 · 1974 제니아 토네이도 | 그날의 사고",
+    "at": "2026-12-21T17:04:14Z",
+    "topic": ""
+   },
+   {
+    "video_id": "OBCpRjT-8jw",
+    "title": "새벽 3시 1분, 39초의 진동 · 1976 과테말라 대지진 | 그날의 사고",
+    "at": "2026-12-21T17:04:10Z",
+    "topic": ""
+   },
+   {
+    "video_id": "Fu03RdaGeAA",
+    "title": "새벽 2시 50분, 배에 불이 붙었다 · 1934 모로캐슬호 화재 | 그날의 사고",
+    "at": "2026-12-21T17:04:07Z",
+    "topic": ""
+   },
+   {
+    "video_id": "vbkVvcwz8ZE",
+    "title": "역사상 첫 10억 달러 허리케인 · 1965 허리케인 벳시 | 그날의 사고",
+    "at": "2026-12-21T17:04:03Z",
+    "topic": ""
+   },
+   {
+    "video_id": "4UpS1jQ0Ro8",
+    "title": "용암 호수가 사라진 뒤, 화산이 터졌다 · 1924 할레마우마우 폭발 | 그날의 사고",
+    "at": "2026-12-21T17:03:59Z",
+    "topic": ""
+   },
+   {
+    "video_id": "b8GRkNFZLt0",
+    "title": "80피트의 강물 · 1937 오하이오강 대홍수 | 그날의 사고",
+    "at": "2026-12-21T17:03:56Z",
+    "topic": ""
+   },
+   {
+    "video_id": "lIcIOKfAA2s",
+    "title": "저녁 8시 30분, 예고는 없었다 · 1953 플린트-비처 토네이도 | 그날의 사고",
+    "at": "2026-12-21T17:03:53Z",
+    "topic": ""
+   },
+   {
+    "video_id": "wClsBJ6WNVI",
+    "title": "밤 10시 18분, 부두가 사라졌다 · 1944 포트시카고 폭발 | 그날의 사고",
+    "at": "2026-12-21T17:03:48Z",
+    "topic": ""
+   },
+   {
+    "video_id": "JLpPiqTzqb8",
+    "title": "저녁 7시, 닻이 끌렸다 · 1954 도야마루 침몰 | 그날의 사고",
+    "at": "2026-12-21T17:03:44Z",
+    "topic": ""
+   },
+   {
+    "video_id": "UFLPwx8XE08",
+    "title": "용암 분수 580미터 · 1959 킬라우에아 이키 분화 | 그날의 사고",
+    "at": "2026-12-21T03:23:39Z",
+    "topic": ""
+   },
+   {
+    "video_id": "5hytwUH3vAg",
+    "title": "카테고리 5, 해일 7.5미터 · 1969 허리케인 카밀 | 그날의 사고",
+    "at": "2026-12-20T16:11:29Z",
+    "topic": ""
+   },
+   {
+    "video_id": "kUUtpa1jGmE",
+    "title": "공항이 잠기고, 불은 다섯 시간 뒤에 왔다 · 1964 니가타 지진 | 그날의 사고",
+    "at": "2026-12-20T16:11:25Z",
+    "topic": ""
+   },
+   {
+    "video_id": "ZZ4C3KBE2bY",
+    "title": "286명이 들어간 갱도에서 23명만 나왔다 · 1913 도슨 탄광 폭발 | 그날의 사고",
+    "at": "2026-12-20T16:10:36Z",
+    "topic": ""
+   },
+   {
+    "video_id": "BU6FKQwy-E0",
+    "title": "예고도 없이 새벽 6시 · 1971 샌퍼낸도 지진 | 그날의 사고",
+    "at": "2026-12-20T16:10:32Z",
+    "topic": ""
+   },
+   {
+    "video_id": "UrvbCJ72Vdc",
+    "title": "불을 부른 건 북동풍이었다 · 1923 버클리 산불 | 그날의 사고",
+    "at": "2026-12-20T16:10:27Z",
+    "topic": ""
+   },
+   {
+    "video_id": "bTQAW8FOOoA",
+    "title": "63만 명이 강을 잃었다 · 1927 미시시피 대홍수 | 그날의 사고",
+    "at": "2026-12-20T16:09:43Z",
+    "topic": ""
+   },
+   {
+    "video_id": "QT4APtoQ1F4",
+    "title": "물이 도시를 덮은 성 패트릭의 날 · 1936 피츠버그 대홍수 | 그날의 사고",
+    "at": "2026-12-20T16:09:40Z",
+    "topic": ""
+   },
+   {
+    "video_id": "NpShQ1OStmc",
+    "title": "금요일 저녁 5시 54분, 학교 70곳이 무너졌다 · 1933 롱비치 지진 | 그날의 사고",
+    "at": "2026-12-20T16:09:36Z",
+    "topic": ""
+   },
+   {
     "video_id": "UYq0JLBox4Q",
     "title": "비행선은 폭풍 속에서 꼬리부터 부러졌다 · 1933 USS 애크런 추락 | 그날의 사고",
     "at": "2026-12-20T08:00:31Z",
@@ -3368,69 +6209,33 @@
     "topic": ""
    },
    {
-    "video_id": "P5aErA_-2KI",
-    "title": "3분 만에 두 엔진이 멈췄다 · 2009 허드슨강 불시착 | 그날의 사고",
-    "at": "2026-12-18T19:17:41Z",
+    "video_id": "Yg5sVjCOWPw",
+    "title": "화산은 왜 정상이 아니라 옆구리에서 터졌나 · 1980 세인트헬렌스 화산 폭발 | 그날의 사고",
+    "at": "2026-12-17T08:00:13Z",
     "topic": ""
    },
    {
-    "video_id": "jTh3-OiD6u0",
-    "title": "오후 2시 46분, 바닷물이 마을을 삼켰다 · 2011 도호쿠 대지진 | 그날의 사고",
-    "at": "2026-12-18T19:17:29Z",
+    "video_id": "QNMV4BmfM7U",
+    "title": "아침 8시, 3만 명의 도시가 지도에서 사라졌다 · 1902 몽펠레 화산 | 그날의 사고",
+    "at": "2026-12-16T22:00:09Z",
     "topic": ""
    },
    {
-    "video_id": "eywVx9yIYA8",
-    "title": "73초, 하늘에 갈라진 연기 · 1986 챌린저호 | 그날의 사고",
-    "at": "2026-12-18T19:17:24Z",
+    "video_id": "YvK_WsmGAnE",
+    "title": "새벽 5시 20분, 37초 · 1908 메시나 지진 | 그날의 사고",
+    "at": "2026-12-16T08:00:24Z",
     "topic": ""
    },
    {
-    "video_id": "THjEf-Yw_nw",
-    "title": "발사도 못 한 채 타버린 우주선 · 1967 아폴로 1호 화재 | 그날의 사고",
-    "at": "2026-12-18T19:17:12Z",
+    "video_id": "TmcoGm43NIE",
+    "title": "안쪽으로 열리는 문 · 1903 이로쿼이 극장 화재 | 그날의 사고",
+    "at": "2026-12-15T22:00:23Z",
     "topic": ""
    },
    {
-    "video_id": "B2AcFBZVfSY",
-    "title": "세 채의 집을 뚫고 떨어진 비행기 · 1946 하워드 휴즈 XF-11 추락 | 그날의 사고",
-    "at": "2026-12-18T19:17:06Z",
-    "topic": ""
-   },
-   {
-    "video_id": "WDAN597jqsM",
-    "title": "마지막 분화는 전쟁 중에 왔습니다 · 1944 베수비오 화산 | 그날의 사고",
-    "at": "2026-12-18T19:17:02Z",
-    "topic": ""
-   },
-   {
-    "video_id": "HiTxyHahxac",
-    "title": "두 허리케인이 지나간 뒤 · 1955 북동부 대홍수 | 그날의 사고",
-    "at": "2026-12-18T19:16:59Z",
-    "topic": ""
-   },
-   {
-    "video_id": "JAmqW9e4lMA",
-    "title": "24시간 만에 지구 반대편까지 · 1960 발디비아 대지진 | 그날의 사고",
-    "at": "2026-12-18T19:16:55Z",
-    "topic": ""
-   },
-   {
-    "video_id": "-c2lpuXhoZI",
-    "title": "아무도 믿지 않은 예보 · 1938 뉴잉글랜드 허리케인 | 그날의 사고",
-    "at": "2026-12-18T19:16:49Z",
-    "topic": ""
-   },
-   {
-    "video_id": "355ynb9z_O0",
-    "title": "바람이 부는 날마다 흔들린 다리 · 1940 터코마 내로스 다리 | 그날의 사고",
-    "at": "2026-12-18T19:13:30Z",
-    "topic": ""
-   },
-   {
-    "video_id": "bPHE-eu9lH4",
-    "title": "눈이 녹은 활주로, 세 번째 이륙 · 1958 뮌헨 비행기 참사 | 그날의 사고",
-    "at": "2026-12-17T21:39:32Z",
+    "video_id": "HrU2IJCMIkg",
+    "title": "섬의 가장 높은 곳은 2.6미터였다 · 1900 갤버스턴 허리케인 | 그날의 사고",
+    "at": "2026-12-15T08:00:12Z",
     "topic": ""
    },
    {
@@ -3484,6 +6289,42 @@
     "topic": ""
    },
    {
+    "video_id": "6e4X1Ica9Eo",
+    "title": "만약 지구의 전기가 5일 동안 모두 끊긴다면? | What If All Electricity on Earth Went Out for 5 Days? #shorts",
+    "at": "2026-12-26T01:50:56Z",
+    "topic": ""
+   },
+   {
+    "video_id": "n1W9qC2UWPo",
+    "title": "만약 지구의 바다가 5일 만에 모두 증발한다면? | What If All the Oceans Evaporated in 5 Days? #shorts",
+    "at": "2026-12-25T09:00:01Z",
+    "topic": ""
+   },
+   {
+    "video_id": "sDdD2AHgbNc",
+    "title": "만약 지구의 모든 얼음이 5일 만에 녹는다면? | What If All the Ice on Earth Melted in 5 Days? #shorts",
+    "at": "2026-12-24T09:00:30Z",
+    "topic": ""
+   },
+   {
+    "video_id": "yodH8d4t0ls",
+    "title": "만약 초대형 태양폭풍이 5일 동안 지구를 강타한다면? | What If a Colossal Solar Storm Hit Earth for 5 Days?",
+    "at": "2026-12-23T09:00:26Z",
+    "topic": ""
+   },
+   {
+    "video_id": "zdbfVFQ_61g",
+    "title": "만약 초거대 화산이 5일 동안 폭발한다면? | What If a Supervolcano Erupted for 5 Days?",
+    "at": "2026-12-22T09:00:17Z",
+    "topic": ""
+   },
+   {
+    "video_id": "RF30YVawL28",
+    "title": "만약 태양이 5일 동안 떠오르지 않는다면? | What If the Sun Didn't Rise for 5 Days?",
+    "at": "2026-12-21T09:00:18Z",
+    "topic": ""
+   },
+   {
     "video_id": "jvHWM13ANX0",
     "title": "만약 달이 지구와 5시간 만에 충돌한다면? | What If the Moon Crashed Into Earth in 5 Hours? #shorts",
     "at": "2026-12-20T03:16:06Z",
@@ -3515,5 +6356,5 @@
    }
   ]
  },
- "total_pairs": 96
+ "total_pairs": 198
 }

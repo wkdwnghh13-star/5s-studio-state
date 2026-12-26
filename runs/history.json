@@ -1,5 +1,94 @@
 [
  {
+  "at": "2026-12-26T19:08:33+09:00",
+  "topic": "빚투 열기, 다시 불 붙는다 반도체·기술주 대신 이 업종",
+  "title": "26조 3천억 원으로 불어난 빚투 열기 · 2026년 국내 증시 신용거래융자 잔고 증가 사안",
+  "job_id": "261226-190439-po01",
+  "status": "failed",
+  "mode": "full",
+  "channel": "issue",
+  "channel_name": null,
+  "duration": null,
+  "elapsed_seconds": 233.6,
+  "audio": null,
+  "files": {},
+  "artifact": "5s-render-261226-190439-po01",
+  "run_url": "https://github.com/wkdwnghh13-star/5s-studio-cloud/actions/runs/51808459954",
+  "preview": "",
+  "preview_files": {},
+  "error": "RuntimeError: 모든 후보 실패: pixabay:191304: 다운로드 실패: 429 Client Error: Too Many Requests for url: https://cdn.pixabay.com/video/2023/11/29/191304-889685064_small.mp4 | pixabay:24602: 다운로드 실패: 429 Client Error: Too Many Requests for url: https://cdn.pixabay.com/video/2019/06/23/24602-344986228_small.mp4 | pixabay:3080",
+  "story_source": "gemini",
+  "hook": null,
+  "next_title": null,
+  "fact": null,
+  "description": null,
+  "tags": null,
+  "comment": null,
+  "news_cards": null,
+  "news_cards_kind": null,
+  "direct_match_pct": null,
+  "direct_match_cuts": null,
+  "total_cuts": null,
+  "direct_match_label": ""
+ },
+ {
+  "at": "2026-12-26T19:03:39+09:00",
+  "topic": "모르는 척하는 목소리가 먼저 흔들린다",
+  "title": "하루에 50만 개가 사라지는 몸 · 1982 인체 피부 각질 탈락 현상",
+  "job_id": "261226-184859-rzvq",
+  "status": "done",
+  "mode": "full",
+  "channel": "knowledge",
+  "channel_name": null,
+  "duration": 54.1,
+  "elapsed_seconds": 868.8,
+  "audio": {
+   "lufs": -14.1,
+   "true_peak": -2.9
+  },
+  "files": {
+   "final.mp4": {
+    "size": 15995678
+   },
+   "sheet.jpg": {
+    "size": 579755
+   },
+   "cover.jpg": {
+    "size": 17656
+   }
+  },
+  "artifact": "5s-render-261226-184859-rzvq",
+  "run_url": "https://github.com/wkdwnghh13-star/5s-studio-cloud/actions/runs/51808459954",
+  "preview": "https://gofile.io/d/rHJSLpjt",
+  "preview_files": {
+   "final.mp4": "https://gofile.io/d/rHJSLpjt",
+   "sheet.jpg": "https://gofile.io/d/pCqTSiqL",
+   "cover.jpg": "https://gofile.io/d/aiyL2Q6G"
+  },
+  "error": null,
+  "story_source": "gemini",
+  "hook": "매일 아침 침대 위에는 눈에 보이지 않는 50만 개의 피부 조각이 흩어집니다.",
+  "next_title": null,
+  "fact": null,
+  "description": "매일 아침 침대 위에 흩어지는 50만 개 피부 조각의 비밀. 알버트 클리그만의 1982년 연구로 밝혀진 인체 각질의 진짜 정체.\n#1분잡지식 #인체미스터리 #피부각질 #과학기록\n\n[이미지 출처 · 실제 자료]\n- Microscope view of Trichoderma viride 08.jpg, Korinna, Wikimedia Commons, CC BY 4.0 (https://commons.wikimedia.org/wiki/File:Microscope_view_of_Trichoderma_viride_08.jpg)\n- Diagram of human skin.jpg, Wikimedia Commons contributor, Wikimedia Commons, CC BY-SA 3.0 (https://commons.wikimedia.org/wiki/File:Diagram_of_human_skin.jpg)\n- Microscope, Claude-Siméon Passemant, The Met, Public Domain (CC0) (https://www.metmuseum.org/art/collection/search/207549)\n- Journal d'histoire naturelle BHL6009716.jpg, Bruguière, Jean Guillaume; Lamarck, Jean-Baptiste, Wikimedia Commons, Public domain (https://commons.wikimedia.org/wiki/File:Journal_d%27histoire_naturelle_BHL6009716.jpg)\n- A July visit to Christ Church, Port Sunlight (18) - geograph.org.uk - 3064824.jpg, Basher Eyre, Wikimedia Commons, CC BY-SA 2.0 (https://commons.wikimedia.org/wiki/File:A_July_visit_to_Christ_Church,_Port_Sunlight_(18)_-_geograph.org.uk_-_3064824.jpg)\n- Microscope, The Metropolitan Museum of Art, The Met, Public Domain (CC0) (https://www.metmuseum.org/art/collection/search/206892)",
+  "tags": [
+   "1분잡지식",
+   "인체미스터리",
+   "피부각질",
+   "과학기록"
+  ],
+  "comment": "당신이 머무는 방 안에는 어떤 흔적들이 쌓여 있을까요?",
+  "news_cards": 0,
+  "news_cards_kind": {
+   "news": 0,
+   "community": 0
+  },
+  "direct_match_pct": 63,
+  "direct_match_cuts": 5,
+  "total_cuts": 8,
+  "direct_match_label": "직결 63% (5/8컷)"
+ },
+ {
   "at": "2026-12-26T18:48:41+09:00",
   "topic": "뇌의 10퍼센트만 쓴다는 말의 출처",
   "title": "뇌의 10퍼센트만 쓴다는 말의 출처",
@@ -702,95 +791,5 @@
   "direct_match_cuts": 6,
   "total_cuts": 9,
   "direct_match_label": "직결 67% (6/9컷)"
- },
- {
-  "at": "2026-12-12T14:14:02+09:00",
-  "topic": "1981년 레이건 대통령 저격 미수 사건",
-  "title": "1981년 레이건 대통령 저격 미수 사건",
-  "job_id": "261212-141341-gm1v",
-  "status": "failed",
-  "mode": "full",
-  "channel": "crime",
-  "channel_name": null,
-  "duration": null,
-  "elapsed_seconds": 21.7,
-  "audio": null,
-  "files": {},
-  "artifact": "5s-render-261212-141341-gm1v",
-  "run_url": "https://github.com/wkdwnghh13-star/5s-studio-cloud/actions/runs/48935000177",
-  "preview": "",
-  "preview_files": {},
-  "error": "InsufficientMaterial: 렌더 전 자료 부족 — '대통령을 향한 총성 · 1981 레이건 저격 미수 사건' 장면 절반 이상에 실제 자료가 없습니다(9/5). 다음 주제로 넘어갑니다.",
-  "story_source": null,
-  "hook": null,
-  "next_title": null,
-  "fact": null,
-  "description": null,
-  "tags": null,
-  "comment": null,
-  "news_cards": null,
-  "news_cards_kind": null,
-  "direct_match_pct": null,
-  "direct_match_cuts": null,
-  "total_cuts": null,
-  "direct_match_label": ""
- },
- {
-  "at": "2026-12-12T13:13:42+09:00",
-  "topic": "1961 예일대 밀그램 복종 실험",
-  "title": "1961년 예일대 밀그램 복종 실험의 진실",
-  "job_id": "261212-130315-udqz",
-  "status": "done",
-  "mode": "full",
-  "channel": "knowledge",
-  "channel_name": null,
-  "duration": 47.9,
-  "elapsed_seconds": 616.8,
-  "audio": {
-   "lufs": -13.9,
-   "true_peak": -3.9
-  },
-  "files": {
-   "final.mp4": {
-    "size": 15041819
-   },
-   "sheet.jpg": {
-    "size": 564910
-   },
-   "cover.jpg": {
-    "size": 13808
-   }
-  },
-  "artifact": "5s-render-261212-130315-udqz",
-  "run_url": "https://github.com/wkdwnghh13-star/5s-studio-cloud/actions/runs/48928505936",
-  "preview": "https://gofile.io/d/8c5Pfigz",
-  "preview_files": {
-   "final.mp4": "https://gofile.io/d/8c5Pfigz",
-   "sheet.jpg": "https://gofile.io/d/WtzvW9ia",
-   "cover.jpg": "https://gofile.io/d/oaIGG8Y4"
-  },
-  "error": null,
-  "story_source": "gemini",
-  "hook": "평범한 이웃이 명령 한마디에 450볼트 전류를 올렸습니다.",
-  "next_title": null,
-  "fact": null,
-  "description": "1961년 예일대에서 벌어진 스탠리 밀그램의 충격적인 복종 실험 진실.\n#1분잡지식 #심리학실험 #밀그램복종실험 #역사기록\n\n[이미지 출처 · 실제 자료]\n- Yale University Old Campus 04.JPG, Ad Meskens, Wikimedia Commons, CC BY-SA 3.0 (https://commons.wikimedia.org/wiki/File:Yale_University_Old_Campus_04.JPG)\n- Becsült és tényleges behódolás.jpg, Kurucz Marcsi, Wikimedia Commons, CC BY-SA 4.0 (https://commons.wikimedia.org/wiki/File:Becs%C3%BClt_%C3%A9s_t%C3%A9nyleges_beh%C3%B3dol%C3%A1s.jpg)\n- Expérience de Milgram.png, Paulr, Wikimedia Commons, CC BY-SA 3.0 (https://commons.wikimedia.org/wiki/File:Exp%C3%A9rience_de_Milgram.png)",
-  "tags": [
-   "밀그램복종실험",
-   "예일대학교",
-   "심리학",
-   "역사기록",
-   "1분잡지식"
-  ],
-  "comment": "권위의 명령 앞에서 당신은 어디까지 멈출 수 있겠습니까?",
-  "news_cards": 0,
-  "news_cards_kind": {
-   "news": 0,
-   "community": 0
-  },
-  "direct_match_pct": 50,
-  "direct_match_cuts": 4,
-  "total_cuts": 8,
-  "direct_match_label": "직결 50% (4/8컷)"
  }
 ]

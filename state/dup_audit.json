@@ -1,12 +1,12 @@
 {
- "at": "2026-12-20T17:39:19+09:00",
- "total_pairs": 96,
+ "at": "2026-12-26T18:47:26+09:00",
+ "total_pairs": 198,
  "channels": {
-  "knowledge": 70,
-  "crime": 64,
-  "issue": 48,
-  "accident": 45,
-  "just5s": 7
+  "knowledge": 92,
+  "crime": 94,
+  "issue": 68,
+  "accident": 66,
+  "just5s": 13
  },
  "pairs": [
   {
@@ -29,6 +29,26 @@
     "눈을",
     "색을",
     "손끝"
+   ],
+   "channel": "knowledge"
+  },
+  {
+   "a": {
+    "video_id": "QhdVlYv3v-4",
+    "title": "침 속에 숨겨진 진통제 · 2006 오피오이드 펩타이드 오피르핀 발견",
+    "at": "2026-12-09T07:00:00+09:00",
+    "source": "uploads",
+    "topic": ""
+   },
+   "b": {
+    "video_id": "",
+    "title": "사람의 침 속에 숨겨진 천연 진통제 오피르핀 · 2006년 오피르핀 발견 사건",
+    "at": "2026-12-20T17:51:49+09:00",
+    "source": "history",
+    "topic": "사람의 침에는 통증을 지우는 성분이 있다"
+   },
+   "key": [
+    "E:침속천연진통제"
    ],
    "channel": "knowledge"
   },
@@ -96,6 +116,301 @@
   },
   {
    "a": {
+    "video_id": "DTURRGw-Tfg",
+    "title": "인류가 처음 달에서 지구를 봤다 · 1968 아폴로 8호",
+    "at": "2026-12-25T07:00:00+09:00",
+    "source": "schedule_state",
+    "topic": "1968 아폴로 8호"
+   },
+   "b": {
+    "video_id": "0n3hpuvlCvI",
+    "title": "달이 매년 3.8cm 멀어진다? 하루가 길어지는 진짜 이유 | 1분 잡지식",
+    "at": "2026-12-01T08:00:04Z",
+    "source": "api",
+    "topic": ""
+   },
+   "key": [
+    "아폴",
+    "지구"
+   ],
+   "channel": "knowledge"
+  },
+  {
+   "a": {
+    "video_id": "",
+    "title": "사람의 침 속에 숨겨진 천연 진통제 오피르핀 · 2006년 오피르핀 발견 사건",
+    "at": "2026-12-20T17:51:49+09:00",
+    "source": "history",
+    "topic": "사람의 침에는 통증을 지우는 성분이 있다"
+   },
+   "b": {
+    "video_id": "cetJKmqqnFk",
+    "title": "1973년 하버드에서 발견된 천연 진통제의 비밀 · 1973 하버드 대학교 신경과학 연구실 엔돌핀 발견 사건",
+    "at": "2026-12-08T22:00:00Z",
+    "source": "api",
+    "topic": ""
+   },
+   "key": [
+    "E:침속천연진통제"
+   ],
+   "channel": "knowledge"
+  },
+  {
+   "a": {
+    "video_id": "2KtvmYQVneM",
+    "title": "1933년, 미국은 강 하나를 통째로 바꾸기로 했다 · TVA",
+    "at": "2026-12-21T17:01:48Z",
+    "source": "api",
+    "topic": ""
+   },
+   "b": {
+    "video_id": "SL6s1AtgQ5A",
+    "title": "땅에 한 번도 안 닿는 32,090km 바닷길 vs 시차 21시간 3.8km 바다 #shorts",
+    "at": "2026-11-26T22:08:24Z",
+    "source": "api",
+    "topic": ""
+   },
+   "key": [
+    "미국",
+    "지나"
+   ],
+   "channel": "knowledge"
+  },
+  {
+   "a": {
+    "video_id": "dvnCrm3OHfw",
+    "title": "책상 밑으로 엎드리던 학교의 시간 · 1952 덕 앤 커버",
+    "at": "2026-12-21T17:01:44Z",
+    "source": "api",
+    "topic": ""
+   },
+   "b": {
+    "video_id": "JWd9kR3Ib4Y",
+    "title": "새벽 두 시에 보낸 문자가 아침에 창피한 이유 | 1분 잡지식 #shorts",
+    "at": "2026-12-03T08:00:04Z",
+    "source": "api",
+    "topic": ""
+   },
+   "key": [
+    "보낸",
+    "보면"
+   ],
+   "channel": "knowledge"
+  },
+  {
+   "a": {
+    "video_id": "agQgfs4ow1o",
+    "title": "마하 6.7, 유인 항공기 최고 속도는 아직 깨지지 않았다 · 1967 X-15",
+    "at": "2026-12-21T17:01:41Z",
+    "source": "api",
+    "topic": ""
+   },
+   "b": {
+    "video_id": "jS6ZwqKYmV0",
+    "title": "이륙하자마자 착륙합니다? 2.7km, 활주로보다 짧은 비행 | 1분 잡지식 #shorts",
+    "at": "2026-11-28T08:00:13Z",
+    "source": "api",
+    "topic": ""
+   },
+   "key": [
+    "비행",
+    "비행기"
+   ],
+   "channel": "knowledge"
+  },
+  {
+   "a": {
+    "video_id": "LLfgBux7Kqs",
+    "title": "1935년 4월 14일, 하늘이 검은 벽으로 변했다 · 더스트 볼",
+    "at": "2026-12-21T17:01:37Z",
+    "source": "api",
+    "topic": ""
+   },
+   "b": {
+    "video_id": "ZHmEkyi1108",
+    "title": "내일의 세계를 보러 4,500만 명이 왔다 · 1939 뉴욕 세계박람회",
+    "at": "2026-12-20T16:19:44Z",
+    "source": "api",
+    "topic": ""
+   },
+   "key": [
+    "명이",
+    "미국",
+    "하늘"
+   ],
+   "channel": "knowledge"
+  },
+  {
+   "a": {
+    "video_id": "3sIUKWkYxaQ",
+    "title": "대공황 한복판, 4,800만 명이 '미래'를 보러 왔다 · 1933 시카고 만국박람회",
+    "at": "2026-12-21T17:01:32Z",
+    "source": "api",
+    "topic": ""
+   },
+   "b": {
+    "video_id": "eMLDeiEM4Ok",
+    "title": "개통일 하루에 20만 명이 걸어서 건넜다 · 1937 골든 게이트 브리지",
+    "at": "2026-12-21T17:01:14Z",
+    "source": "api",
+    "topic": ""
+   },
+   "key": [
+    "동안",
+    "명이"
+   ],
+   "channel": "knowledge"
+  },
+  {
+   "a": {
+    "video_id": "05JL6fq9qMw",
+    "title": "두 바다 사이 82킬로미터, 10년 동안 파냈다 · 1914 파나마 운하",
+    "at": "2026-12-21T17:01:23Z",
+    "source": "api",
+    "topic": ""
+   },
+   "b": {
+    "video_id": "MoTfdnl1LPc",
+    "title": "2만 개 컨테이너, 왜 안 뒤집힐까 | 배 밑에 숨은 비밀 | 1분 잡지식 #shorts",
+    "at": "2026-11-30T08:00:09Z",
+    "source": "api",
+    "topic": ""
+   },
+   "key": [
+    "길이",
+    "배는"
+   ],
+   "channel": "knowledge"
+  },
+  {
+   "a": {
+    "video_id": "e26zYtDST-Q",
+    "title": "우주왕복선이 보잉 747 등에 얹혀 날았다 · 1977 엔터프라이즈",
+    "at": "2026-12-20T22:00:33Z",
+    "source": "api",
+    "topic": ""
+   },
+   "b": {
+    "video_id": "TTFKoZSgHbA",
+    "title": "화성에 내리기까지 7분, 로봇은 혼자였다 · 2012 큐리오시티",
+    "at": "2026-12-20T16:19:40Z",
+    "source": "api",
+    "topic": ""
+   },
+   "key": [
+    "없이",
+    "착륙",
+    "하늘"
+   ],
+   "channel": "knowledge"
+  },
+  {
+   "a": {
+    "video_id": "06OQbFNtPYw",
+    "title": "77세에 다시 우주로 간 최초의 미국인 · 존 글렌",
+    "at": "2026-12-20T16:19:48Z",
+    "source": "api",
+    "topic": ""
+   },
+   "b": {
+    "video_id": "i6vtUU37_Ng",
+    "title": "18시간 안 내림, 싱가포르→뉴욕 15,349km 직항 | 1분 잡지식 #shorts",
+    "at": "2026-11-29T11:35:32Z",
+    "source": "api",
+    "topic": ""
+   },
+   "key": [
+    "지구",
+    "타고"
+   ],
+   "channel": "knowledge"
+  },
+  {
+   "a": {
+    "video_id": "FG0UOZZzQNg",
+    "title": "달에 남은 마지막 발자국은 1972년의 것이다 · 아폴로 17호",
+    "at": "2026-12-20T16:19:37Z",
+    "source": "api",
+    "topic": ""
+   },
+   "b": {
+    "video_id": "0n3hpuvlCvI",
+    "title": "달이 매년 3.8cm 멀어진다? 하루가 길어지는 진짜 이유 | 1분 잡지식",
+    "at": "2026-12-01T08:00:04Z",
+    "source": "api",
+    "topic": ""
+   },
+   "key": [
+    "달에",
+    "아폴"
+   ],
+   "channel": "knowledge"
+  },
+  {
+   "a": {
+    "video_id": "SS_O2P6kt4g",
+    "title": "1900년 파리, 5천만 명이 전기궁전을 보러 왔다 · 파리 만국박람회",
+    "at": "2026-12-20T16:19:30Z",
+    "source": "api",
+    "topic": ""
+   },
+   "b": {
+    "video_id": "i6vtUU37_Ng",
+    "title": "18시간 안 내림, 싱가포르→뉴욕 15,349km 직항 | 1분 잡지식 #shorts",
+    "at": "2026-11-29T11:35:32Z",
+    "source": "api",
+    "topic": ""
+   },
+   "key": [
+    "거리",
+    "넘는"
+   ],
+   "channel": "knowledge"
+  },
+  {
+   "a": {
+    "video_id": "h390uorintc",
+    "title": "달에 첫 자동차를 몰고 나갔다 · 1971 아폴로 15호",
+    "at": "2026-12-20T16:19:27Z",
+    "source": "api",
+    "topic": ""
+   },
+   "b": {
+    "video_id": "0n3hpuvlCvI",
+    "title": "달이 매년 3.8cm 멀어진다? 하루가 길어지는 진짜 이유 | 1분 잡지식",
+    "at": "2026-12-01T08:00:04Z",
+    "source": "api",
+    "topic": ""
+   },
+   "key": [
+    "달에",
+    "아폴"
+   ],
+   "channel": "knowledge"
+  },
+  {
+   "a": {
+    "video_id": "h390uorintc",
+    "title": "달에 첫 자동차를 몰고 나갔다 · 1971 아폴로 15호",
+    "at": "2026-12-20T16:19:27Z",
+    "source": "api",
+    "topic": ""
+   },
+   "b": {
+    "video_id": "QBuRCyR1uC8",
+    "title": "손가락만 한 새우가 4,700도를 만든다? 태양 표면에 맞먹는 순간 | 1분 잡지식 #shorts",
+    "at": "2026-11-27T22:00:24Z",
+    "source": "api",
+    "topic": ""
+   },
+   "key": [
+    "시속",
+    "표면"
+   ],
+   "channel": "knowledge"
+  },
+  {
+   "a": {
     "video_id": "Wy4kxZttUPI",
     "title": "33만 킬로미터에서 산소 탱크가 터졌다 · 1970 아폴로 13호",
     "at": "2026-12-19T08:00:02Z",
@@ -134,90 +449,6 @@
     "연료",
     "지구",
     "타고"
-   ],
-   "channel": "knowledge"
-  },
-  {
-   "a": {
-    "video_id": "o0Rap0EbXro",
-    "title": "고장 난 우주정거장을 사람이 고쳤다 · 1973 스카이랩",
-    "at": "2026-12-18T09:11:17Z",
-    "source": "api",
-    "topic": ""
-   },
-   "b": {
-    "video_id": "QBuRCyR1uC8",
-    "title": "손가락만 한 새우가 4,700도를 만든다? 태양 표면에 맞먹는 순간 | 1분 잡지식 #shorts",
-    "at": "2026-11-27T22:00:24Z",
-    "source": "api",
-    "topic": ""
-   },
-   "key": [
-    "온도",
-    "하나"
-   ],
-   "channel": "knowledge"
-  },
-  {
-   "a": {
-    "video_id": "DTURRGw-Tfg",
-    "title": "인류가 처음 달에서 지구를 봤다 · 1968 아폴로 8호",
-    "at": "2026-12-18T09:11:08Z",
-    "source": "api",
-    "topic": ""
-   },
-   "b": {
-    "video_id": "0n3hpuvlCvI",
-    "title": "달이 매년 3.8cm 멀어진다? 하루가 길어지는 진짜 이유 | 1분 잡지식",
-    "at": "2026-12-01T08:00:04Z",
-    "source": "api",
-    "topic": ""
-   },
-   "key": [
-    "아폴",
-    "지구"
-   ],
-   "channel": "knowledge"
-  },
-  {
-   "a": {
-    "video_id": "Zr7QE5ydztM",
-    "title": "발사대에서 터진 위성 뒤에 미국의 첫 위성이 있었다 · 1958 뱅가드",
-    "at": "2026-12-18T09:11:01Z",
-    "source": "api",
-    "topic": ""
-   },
-   "b": {
-    "video_id": "0n3hpuvlCvI",
-    "title": "달이 매년 3.8cm 멀어진다? 하루가 길어지는 진짜 이유 | 1분 잡지식",
-    "at": "2026-12-01T08:00:04Z",
-    "source": "api",
-    "topic": ""
-   },
-   "key": [
-    "뒤에",
-    "지구"
-   ],
-   "channel": "knowledge"
-  },
-  {
-   "a": {
-    "video_id": "Zr7QE5ydztM",
-    "title": "발사대에서 터진 위성 뒤에 미국의 첫 위성이 있었다 · 1958 뱅가드",
-    "at": "2026-12-18T09:11:01Z",
-    "source": "api",
-    "topic": ""
-   },
-   "b": {
-    "video_id": "SL6s1AtgQ5A",
-    "title": "땅에 한 번도 안 닿는 32,090km 바닷길 vs 시차 21시간 3.8km 바다 #shorts",
-    "at": "2026-11-26T22:08:24Z",
-    "source": "api",
-    "topic": ""
-   },
-   "key": [
-    "미국",
-    "지구"
    ],
    "channel": "knowledge"
   },
@@ -635,249 +866,6 @@
     "자체",
     "주아체",
     "폰트"
-   ],
-   "channel": "knowledge"
-  },
-  {
-   "a": {
-    "video_id": "MvaSio6liuM",
-    "title": "사하라에서 하마 뼈가 쏟아졌습니다, 6000년 전 초록 초원의 흔적 | 1분 잡지식 #shorts",
-    "at": "2026-12-01T22:00:21Z",
-    "source": "api",
-    "topic": ""
-   },
-   "b": {
-    "video_id": "PSIjaj2EtUI",
-    "title": "우주에서 울면 눈물이 안 흐른다? 물방울이 눈에 붙는 이유 | 1분 잡지식 #shorts",
-    "at": "2026-11-27T18:16:02Z",
-    "source": "api",
-    "topic": ""
-   },
-   "key": [
-    "자막",
-    "주아체",
-    "폰트"
-   ],
-   "channel": "knowledge"
-  },
-  {
-   "a": {
-    "video_id": "MvaSio6liuM",
-    "title": "사하라에서 하마 뼈가 쏟아졌습니다, 6000년 전 초록 초원의 흔적 | 1분 잡지식 #shorts",
-    "at": "2026-12-01T22:00:21Z",
-    "source": "api",
-    "topic": ""
-   },
-   "b": {
-    "video_id": "SL6s1AtgQ5A",
-    "title": "땅에 한 번도 안 닿는 32,090km 바닷길 vs 시차 21시간 3.8km 바다 #shorts",
-    "at": "2026-11-26T22:08:24Z",
-    "source": "api",
-    "topic": ""
-   },
-   "key": [
-    "자체",
-    "폰트",
-    "합성"
-   ],
-   "channel": "knowledge"
-  },
-  {
-   "a": {
-    "video_id": "0n3hpuvlCvI",
-    "title": "달이 매년 3.8cm 멀어진다? 하루가 길어지는 진짜 이유 | 1분 잡지식",
-    "at": "2026-12-01T08:00:04Z",
-    "source": "api",
-    "topic": ""
-   },
-   "b": {
-    "video_id": "KJrGo4gJGgs",
-    "title": "바닷물 1리터에 바이러스 100억 개, 바다의 진짜 주인 | 1분 잡지식 #shorts",
-    "at": "2026-11-30T22:00:39Z",
-    "source": "api",
-    "topic": ""
-   },
-   "key": [
-    "edge",
-    "나레이션",
-    "음성",
-    "직접"
-   ],
-   "channel": "knowledge"
-  },
-  {
-   "a": {
-    "video_id": "0n3hpuvlCvI",
-    "title": "달이 매년 3.8cm 멀어진다? 하루가 길어지는 진짜 이유 | 1분 잡지식",
-    "at": "2026-12-01T08:00:04Z",
-    "source": "api",
-    "topic": ""
-   },
-   "b": {
-    "video_id": "F-X9KX9cCqs",
-    "title": "바다보다 낮은 땅 26%, 네덜란드는 어떻게 버텼나 | 1분 잡지식 #shorts",
-    "at": "2026-11-29T22:00:24Z",
-    "source": "api",
-    "topic": ""
-   },
-   "key": [
-    "나레이션",
-    "뒤에",
-    "음성",
-    "합성"
-   ],
-   "channel": "knowledge"
-  },
-  {
-   "a": {
-    "video_id": "0n3hpuvlCvI",
-    "title": "달이 매년 3.8cm 멀어진다? 하루가 길어지는 진짜 이유 | 1분 잡지식",
-    "at": "2026-12-01T08:00:04Z",
-    "source": "api",
-    "topic": ""
-   },
-   "b": {
-    "video_id": "A0CMiU3_i80",
-    "title": "에스컬레이터만 3분? 세계에서 가장 깊은 지하철역 | 1분 잡지식",
-    "at": "2026-11-27T02:20:26Z",
-    "source": "api",
-    "topic": ""
-   },
-   "key": [
-    "있습니다",
-    "지구"
-   ],
-   "channel": "knowledge"
-  },
-  {
-   "a": {
-    "video_id": "0n3hpuvlCvI",
-    "title": "달이 매년 3.8cm 멀어진다? 하루가 길어지는 진짜 이유 | 1분 잡지식",
-    "at": "2026-12-01T08:00:04Z",
-    "source": "api",
-    "topic": ""
-   },
-   "b": {
-    "video_id": "SL6s1AtgQ5A",
-    "title": "땅에 한 번도 안 닿는 32,090km 바닷길 vs 시차 21시간 3.8km 바다 #shorts",
-    "at": "2026-11-26T22:08:24Z",
-    "source": "api",
-    "topic": ""
-   },
-   "key": [
-    "지구",
-    "합성"
-   ],
-   "channel": "knowledge"
-  },
-  {
-   "a": {
-    "video_id": "KJrGo4gJGgs",
-    "title": "바닷물 1리터에 바이러스 100억 개, 바다의 진짜 주인 | 1분 잡지식 #shorts",
-    "at": "2026-11-30T22:00:39Z",
-    "source": "api",
-    "topic": ""
-   },
-   "b": {
-    "video_id": "F-X9KX9cCqs",
-    "title": "바다보다 낮은 땅 26%, 네덜란드는 어떻게 버텼나 | 1분 잡지식 #shorts",
-    "at": "2026-11-29T22:00:24Z",
-    "source": "api",
-    "topic": ""
-   },
-   "key": [
-    "나레이션",
-    "음성",
-    "주아체",
-    "폰트"
-   ],
-   "channel": "knowledge"
-  },
-  {
-   "a": {
-    "video_id": "KJrGo4gJGgs",
-    "title": "바닷물 1리터에 바이러스 100억 개, 바다의 진짜 주인 | 1분 잡지식 #shorts",
-    "at": "2026-11-30T22:00:39Z",
-    "source": "api",
-    "topic": ""
-   },
-   "b": {
-    "video_id": "PSIjaj2EtUI",
-    "title": "우주에서 울면 눈물이 안 흐른다? 물방울이 눈에 붙는 이유 | 1분 잡지식 #shorts",
-    "at": "2026-11-27T18:16:02Z",
-    "source": "api",
-    "topic": ""
-   },
-   "key": [
-    "주아체",
-    "직접",
-    "폰트",
-    "합성한"
-   ],
-   "channel": "knowledge"
-  },
-  {
-   "a": {
-    "video_id": "KJrGo4gJGgs",
-    "title": "바닷물 1리터에 바이러스 100억 개, 바다의 진짜 주인 | 1분 잡지식 #shorts",
-    "at": "2026-11-30T22:00:39Z",
-    "source": "api",
-    "topic": ""
-   },
-   "b": {
-    "video_id": "SL6s1AtgQ5A",
-    "title": "땅에 한 번도 안 닿는 32,090km 바닷길 vs 시차 21시간 3.8km 바다 #shorts",
-    "at": "2026-11-26T22:08:24Z",
-    "source": "api",
-    "topic": ""
-   },
-   "key": [
-    "폰트",
-    "합성"
-   ],
-   "channel": "knowledge"
-  },
-  {
-   "a": {
-    "video_id": "MoTfdnl1LPc",
-    "title": "2만 개 컨테이너, 왜 안 뒤집힐까 | 배 밑에 숨은 비밀 | 1분 잡지식 #shorts",
-    "at": "2026-11-30T08:00:09Z",
-    "source": "api",
-    "topic": ""
-   },
-   "b": {
-    "video_id": "F-X9KX9cCqs",
-    "title": "바다보다 낮은 땅 26%, 네덜란드는 어떻게 버텼나 | 1분 잡지식 #shorts",
-    "at": "2026-11-29T22:00:24Z",
-    "source": "api",
-    "topic": ""
-   },
-   "key": [
-    "구독",
-    "다음",
-    "됩니다",
-    "아래"
-   ],
-   "channel": "knowledge"
-  },
-  {
-   "a": {
-    "video_id": "F-X9KX9cCqs",
-    "title": "바다보다 낮은 땅 26%, 네덜란드는 어떻게 버텼나 | 1분 잡지식 #shorts",
-    "at": "2026-11-29T22:00:24Z",
-    "source": "api",
-    "topic": ""
-   },
-   "b": {
-    "video_id": "QBuRCyR1uC8",
-    "title": "손가락만 한 새우가 4,700도를 만든다? 태양 표면에 맞먹는 순간 | 1분 잡지식 #shorts",
-    "at": "2026-11-27T22:00:24Z",
-    "source": "api",
-    "topic": ""
-   },
-   "key": [
-    "닫는",
-    "됩니다"
    ],
    "channel": "knowledge"
   }

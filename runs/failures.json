@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-20T18:47:46+09:00",
+ "updated_at": "2026-12-26T19:08:36+09:00",
  "items": [
   {
    "at": "2026-12-11T18:49:57+09:00",
@@ -881,6 +881,76 @@
    "kind": "render",
    "reason": "게이트 반려(주제 재선정으로 해결) — 앱 알림 제외",
    "detail": "FactCheckError: 실화 근거 확인 실패 — 실제 사건으로 확인되지 않아 대본을 만들지 않았습니다(accident · 1937년 오하이오 강 대홍수) — 모델이 실화 근거를 확인하지 못했습니다: FACT SHEET와 수정 요청의 영문 아카이브 검색어가 서로 일치하지 않아 렌더를 진행할 수 없습니다.",
+   "popup": false
+  },
+  {
+   "at": "2026-12-26T18:48:41+09:00",
+   "channel": "knowledge",
+   "channel_name": "1분 잡지식",
+   "title": "뇌의 10퍼센트만 쓴다는 말의 출처",
+   "slot": "manual",
+   "job_id": "261226-184811-tuc6",
+   "kind": "render",
+   "reason": "게이트 반려(주제 재선정으로 해결) — 앱 알림 제외",
+   "detail": "GeminiError: 대본 생성 실패 — 지어낸 대본으로 대체하지 않습니다: http 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try a",
+   "popup": false
+  },
+  {
+   "at": "2026-12-26T18:48:44+09:00",
+   "channel": "knowledge",
+   "channel_name": "1분 잡지식",
+   "title": "뇌의 10퍼센트만 쓴다는 말의 출처",
+   "slot": "20261226-17:00",
+   "job_id": "",
+   "kind": "render",
+   "reason": "게이트 반려(주제 재선정으로 해결) — 앱 알림 제외",
+   "detail": "GeminiError: 대본 생성 실패 — 지어낸 대본으로 대체하지 않습니다: http 503: {",
+   "popup": false
+  },
+  {
+   "at": "2026-12-26T18:56:53+09:00",
+   "channel": "knowledge",
+   "channel_name": "1분 잡지식",
+   "title": "하루에 50만 개가 사라지는 몸 · 1982 인체 피부 각질 탈락 현상",
+   "job_id": "261226-184859-rzvq",
+   "kind": "cut",
+   "reason": "컷-내레이션 불일치",
+   "detail": "장면 0 — 장면 대상(experiment, research, study)이 화면에 없음 (visual: 알버트 클리그만의 1982년 피부 연구실 내부와 현미경 장치 / clip: Albert Kligman11.jpg)",
+   "message": "장면 화면이 대본의 visual 과 다릅니다 — 실제 자료 표기를 빼고 중립 컷으로 처리했습니다."
+  },
+  {
+   "at": "2026-12-26T18:56:53+09:00",
+   "channel": "knowledge",
+   "channel_name": "1분 잡지식",
+   "title": "하루에 50만 개가 사라지는 몸 · 1982 인체 피부 각질 탈락 현상",
+   "job_id": "261226-184859-rzvq",
+   "kind": "cut",
+   "reason": "컷-내레이션 불일치",
+   "detail": "장면 1 — 장면 대상(document, experiment, file, headshot)이 화면에 없음 (visual: 알버트 클리그만 박사의 연구실 초상 사진과 기록 문서 / clip: Albert Kligman111.jpg)",
+   "message": "장면 화면이 대본의 visual 과 다릅니다 — 실제 자료 표기를 빼고 중립 컷으로 처리했습니다."
+  },
+  {
+   "at": "2026-12-26T19:08:33+09:00",
+   "channel": "issue",
+   "channel_name": "1분 이슈",
+   "title": "26조 3천억 원으로 불어난 빚투 열기 · 2026년 국내 증시 신용거래융자 잔고 증가 사안",
+   "slot": "manual",
+   "job_id": "261226-190439-po01",
+   "kind": "render",
+   "reason": "할당량 초과 — 자동 재시도 대기(사용자 조치 불필요)",
+   "detail": "RuntimeError: 모든 후보 실패: pixabay:191304: 다운로드 실패: 429 Client Error: Too Many Requests for url: https://cdn.pixabay.com/video/2023/11/29/191304-889685064_small.mp4 | pixabay:24602: 다운로드 실패: 429 Client Error: Too Many Requests for url: https://cdn.pixabay.com/video/2019/06/23/24602-344986228_small.mp4 | pixabay:3080",
+   "popup": false
+  },
+  {
+   "at": "2026-12-26T19:08:36+09:00",
+   "channel": "issue",
+   "channel_name": "1분 이슈",
+   "title": "빚투 열기, 다시 불 붙는다 반도체·기술주 대신 이 업종",
+   "slot": "20261226-07:00",
+   "job_id": "",
+   "kind": "render",
+   "reason": "할당량 초과 — 자동 재시도 대기(사용자 조치 불필요)",
+   "detail": "RuntimeError: 모든 후보 실패: pixabay:191304: 다운로드 실패: 429 Client Error: Too Many Requests for url: https://cdn.pixabay.com/video/2023/11/29/191304-889685064_small.mp4 | pixabay:24602: 다운로드 실패: 429 Client Error: Too Many Requests for url: https://cdn.pixabay.com/video/2019/06/23/24602-344986228_small.mp4 | pixabay:3080",
    "popup": false
   }
  ]
