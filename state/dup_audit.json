@@ -1,10 +1,10 @@
 {
- "at": "2026-12-26T18:47:26+09:00",
- "total_pairs": 198,
+ "at": "2026-12-27T17:40:35+09:00",
+ "total_pairs": 177,
  "channels": {
   "knowledge": 92,
-  "crime": 94,
-  "issue": 68,
+  "crime": 93,
+  "issue": 67,
   "accident": 66,
   "just5s": 13
  },
@@ -157,6 +157,69 @@
   },
   {
    "a": {
+    "video_id": "SS_O2P6kt4g",
+    "title": "1900년 파리, 5천만 명이 전기궁전을 보러 왔다 · 파리 만국박람회",
+    "at": "2026-12-27T08:00:12Z",
+    "source": "api",
+    "topic": ""
+   },
+   "b": {
+    "video_id": "i6vtUU37_Ng",
+    "title": "18시간 안 내림, 싱가포르→뉴욕 15,349km 직항 | 1분 잡지식 #shorts",
+    "at": "2026-11-29T11:35:32Z",
+    "source": "api",
+    "topic": ""
+   },
+   "key": [
+    "거리",
+    "넘는"
+   ],
+   "channel": "knowledge"
+  },
+  {
+   "a": {
+    "video_id": "h390uorintc",
+    "title": "달에 첫 자동차를 몰고 나갔다 · 1971 아폴로 15호",
+    "at": "2026-12-26T22:00:25Z",
+    "source": "api",
+    "topic": ""
+   },
+   "b": {
+    "video_id": "0n3hpuvlCvI",
+    "title": "달이 매년 3.8cm 멀어진다? 하루가 길어지는 진짜 이유 | 1분 잡지식",
+    "at": "2026-12-01T08:00:04Z",
+    "source": "api",
+    "topic": ""
+   },
+   "key": [
+    "달에",
+    "아폴"
+   ],
+   "channel": "knowledge"
+  },
+  {
+   "a": {
+    "video_id": "h390uorintc",
+    "title": "달에 첫 자동차를 몰고 나갔다 · 1971 아폴로 15호",
+    "at": "2026-12-26T22:00:25Z",
+    "source": "api",
+    "topic": ""
+   },
+   "b": {
+    "video_id": "QBuRCyR1uC8",
+    "title": "손가락만 한 새우가 4,700도를 만든다? 태양 표면에 맞먹는 순간 | 1분 잡지식 #shorts",
+    "at": "2026-11-27T22:00:24Z",
+    "source": "api",
+    "topic": ""
+   },
+   "key": [
+    "시속",
+    "표면"
+   ],
+   "channel": "knowledge"
+  },
+  {
+   "a": {
     "video_id": "2KtvmYQVneM",
     "title": "1933년, 미국은 강 하나를 통째로 바꾸기로 했다 · TVA",
     "at": "2026-12-21T17:01:48Z",
@@ -242,48 +305,6 @@
   },
   {
    "a": {
-    "video_id": "3sIUKWkYxaQ",
-    "title": "대공황 한복판, 4,800만 명이 '미래'를 보러 왔다 · 1933 시카고 만국박람회",
-    "at": "2026-12-21T17:01:32Z",
-    "source": "api",
-    "topic": ""
-   },
-   "b": {
-    "video_id": "eMLDeiEM4Ok",
-    "title": "개통일 하루에 20만 명이 걸어서 건넜다 · 1937 골든 게이트 브리지",
-    "at": "2026-12-21T17:01:14Z",
-    "source": "api",
-    "topic": ""
-   },
-   "key": [
-    "동안",
-    "명이"
-   ],
-   "channel": "knowledge"
-  },
-  {
-   "a": {
-    "video_id": "05JL6fq9qMw",
-    "title": "두 바다 사이 82킬로미터, 10년 동안 파냈다 · 1914 파나마 운하",
-    "at": "2026-12-21T17:01:23Z",
-    "source": "api",
-    "topic": ""
-   },
-   "b": {
-    "video_id": "MoTfdnl1LPc",
-    "title": "2만 개 컨테이너, 왜 안 뒤집힐까 | 배 밑에 숨은 비밀 | 1분 잡지식 #shorts",
-    "at": "2026-11-30T08:00:09Z",
-    "source": "api",
-    "topic": ""
-   },
-   "key": [
-    "길이",
-    "배는"
-   ],
-   "channel": "knowledge"
-  },
-  {
-   "a": {
     "video_id": "e26zYtDST-Q",
     "title": "우주왕복선이 보잉 747 등에 얹혀 날았다 · 1977 엔터프라이즈",
     "at": "2026-12-20T22:00:33Z",
@@ -343,69 +364,6 @@
    "key": [
     "달에",
     "아폴"
-   ],
-   "channel": "knowledge"
-  },
-  {
-   "a": {
-    "video_id": "SS_O2P6kt4g",
-    "title": "1900년 파리, 5천만 명이 전기궁전을 보러 왔다 · 파리 만국박람회",
-    "at": "2026-12-20T16:19:30Z",
-    "source": "api",
-    "topic": ""
-   },
-   "b": {
-    "video_id": "i6vtUU37_Ng",
-    "title": "18시간 안 내림, 싱가포르→뉴욕 15,349km 직항 | 1분 잡지식 #shorts",
-    "at": "2026-11-29T11:35:32Z",
-    "source": "api",
-    "topic": ""
-   },
-   "key": [
-    "거리",
-    "넘는"
-   ],
-   "channel": "knowledge"
-  },
-  {
-   "a": {
-    "video_id": "h390uorintc",
-    "title": "달에 첫 자동차를 몰고 나갔다 · 1971 아폴로 15호",
-    "at": "2026-12-20T16:19:27Z",
-    "source": "api",
-    "topic": ""
-   },
-   "b": {
-    "video_id": "0n3hpuvlCvI",
-    "title": "달이 매년 3.8cm 멀어진다? 하루가 길어지는 진짜 이유 | 1분 잡지식",
-    "at": "2026-12-01T08:00:04Z",
-    "source": "api",
-    "topic": ""
-   },
-   "key": [
-    "달에",
-    "아폴"
-   ],
-   "channel": "knowledge"
-  },
-  {
-   "a": {
-    "video_id": "h390uorintc",
-    "title": "달에 첫 자동차를 몰고 나갔다 · 1971 아폴로 15호",
-    "at": "2026-12-20T16:19:27Z",
-    "source": "api",
-    "topic": ""
-   },
-   "b": {
-    "video_id": "QBuRCyR1uC8",
-    "title": "손가락만 한 새우가 4,700도를 만든다? 태양 표면에 맞먹는 순간 | 1분 잡지식 #shorts",
-    "at": "2026-11-27T22:00:24Z",
-    "source": "api",
-    "topic": ""
-   },
-   "key": [
-    "시속",
-    "표면"
    ],
    "channel": "knowledge"
   },
@@ -866,6 +824,50 @@
     "자체",
     "주아체",
     "폰트"
+   ],
+   "channel": "knowledge"
+  },
+  {
+   "a": {
+    "video_id": "MvaSio6liuM",
+    "title": "사하라에서 하마 뼈가 쏟아졌습니다, 6000년 전 초록 초원의 흔적 | 1분 잡지식 #shorts",
+    "at": "2026-12-01T22:00:21Z",
+    "source": "api",
+    "topic": ""
+   },
+   "b": {
+    "video_id": "PSIjaj2EtUI",
+    "title": "우주에서 울면 눈물이 안 흐른다? 물방울이 눈에 붙는 이유 | 1분 잡지식 #shorts",
+    "at": "2026-11-27T18:16:02Z",
+    "source": "api",
+    "topic": ""
+   },
+   "key": [
+    "자막",
+    "주아체",
+    "폰트"
+   ],
+   "channel": "knowledge"
+  },
+  {
+   "a": {
+    "video_id": "MvaSio6liuM",
+    "title": "사하라에서 하마 뼈가 쏟아졌습니다, 6000년 전 초록 초원의 흔적 | 1분 잡지식 #shorts",
+    "at": "2026-12-01T22:00:21Z",
+    "source": "api",
+    "topic": ""
+   },
+   "b": {
+    "video_id": "SL6s1AtgQ5A",
+    "title": "땅에 한 번도 안 닿는 32,090km 바닷길 vs 시차 21시간 3.8km 바다 #shorts",
+    "at": "2026-11-26T22:08:24Z",
+    "source": "api",
+    "topic": ""
+   },
+   "key": [
+    "자체",
+    "폰트",
+    "합성"
    ],
    "channel": "knowledge"
   }

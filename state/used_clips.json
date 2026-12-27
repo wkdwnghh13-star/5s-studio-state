@@ -1,11 +1,109 @@
 {
- "updated_at": "2026-12-27T08:56:03+00:00",
+ "updated_at": "2026-12-27T09:08:46+00:00",
  "count": {
-  "clips": 1616,
-  "topics": 272,
+  "clips": 1630,
+  "topics": 274,
   "youtube": 0
  },
  "clips": [
+  {
+   "id": "real_commons_4b1bd82c23",
+   "source": "real",
+   "query": "Hanshin Awaji earthquake",
+   "times": 1,
+   "used_at": "2026-12-27T18:03:53+09:00"
+  },
+  {
+   "id": "real_commons_26569e4396",
+   "source": "real",
+   "query": "Hanshin Awaji earthquake",
+   "times": 1,
+   "used_at": "2026-12-27T18:03:32+09:00"
+  },
+  {
+   "id": "real_commons_652e2a402e",
+   "source": "real",
+   "query": "Great Hanshin earthquake",
+   "times": 1,
+   "used_at": "2026-12-27T18:03:20+09:00"
+  },
+  {
+   "id": "real_commons_68f604876a",
+   "source": "real",
+   "query": "Kobe earthquake 1995",
+   "times": 1,
+   "used_at": "2026-12-27T18:03:10+09:00"
+  },
+  {
+   "id": "real_commons_1d5b4cdf73",
+   "source": "real",
+   "query": "Hanshin Expressway",
+   "times": 1,
+   "used_at": "2026-12-27T18:03:04+09:00"
+  },
+  {
+   "id": "real_commons_3754ae5146",
+   "source": "real",
+   "query": "Hanshin Expressway",
+   "times": 1,
+   "used_at": "2026-12-27T18:02:57+09:00"
+  },
+  {
+   "id": "real_commons_f9e168ac9d",
+   "source": "real",
+   "query": "Hanshin Awaji earthquake",
+   "times": 1,
+   "used_at": "2026-12-27T18:02:47+09:00"
+  },
+  {
+   "id": "real_commons_234ef7f6cc",
+   "source": "real",
+   "query": "Great Hanshin earthquake",
+   "times": 1,
+   "used_at": "2026-12-27T18:02:36+09:00"
+  },
+  {
+   "id": "wmi_d4185f019e",
+   "source": "commons",
+   "query": "Kobe earthquake 1995",
+   "times": 1,
+   "used_at": "2026-12-27T18:02:23+09:00"
+  },
+  {
+   "id": "wmv_b923ea25fd",
+   "source": "commons_video",
+   "query": "Norwegian police emblem",
+   "times": 1,
+   "used_at": "2026-12-27T17:57:46+09:00"
+  },
+  {
+   "id": "real_commons_9308782642",
+   "source": "real",
+   "query": "Utøya camp landscape",
+   "times": 1,
+   "used_at": "2026-12-27T17:57:32+09:00"
+  },
+  {
+   "id": "real_commons_028fb2c87d",
+   "source": "real",
+   "query": "Anders Behring Breivik arrest photo",
+   "times": 1,
+   "used_at": "2026-12-27T17:57:20+09:00"
+  },
+  {
+   "id": "real_commons_2799ef0adc",
+   "source": "real",
+   "query": "Oslo government quarter 2011 damage",
+   "times": 1,
+   "used_at": "2026-12-27T17:57:10+09:00"
+  },
+  {
+   "id": "real_commons_d94f3f7870",
+   "source": "real",
+   "query": "Utøya island 2011 aerial view",
+   "times": 1,
+   "used_at": "2026-12-27T17:56:56+09:00"
+  },
   {
    "id": "wmv_e881978017",
    "source": "commons_video",
@@ -14601,6 +14699,14 @@
   {
    "title": "비어 있던 캔버스 · 2010 파리 현대미술관 도난 사건",
    "channel": "crime"
+  },
+  {
+   "title": "77명이 사라진 90분 · 2011 노르웨이 우퇴위아 섬 총기 난사 · 2011년 노르웨이 우퇴위아 섬 총기 난사",
+   "channel": "crime"
+  },
+  {
+   "title": "1995년 고베 대지진",
+   "channel": "accident"
   }
  ],
  "keywords": [

@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-27T17:51:35+09:00",
+ "updated_at": "2026-12-27T17:59:06+09:00",
  "items": [
   {
    "id": "crime:20261227174831",
@@ -15,21 +15,21 @@
    "detail": "RuntimeError: 모든 후보 실패: pixabay:109146: 디스크 공간 부족: [WinError 87] 매개 변수가 틀립니다: 'C:\\\\actions-runner\\\\_work\\\\5s-studio-cloud\\\\5s-studio-cloud\\\\data\\\\clips\\\\pixabay:109146.mp4.part' -> 'C:\\\\actions-runner\\\\_work\\\\5s-studio-cloud\\\\5s-studio-cloud\\\\data\\\\clips\\\\pixabay:109146.mp4' | pixabay:50628: 디스크 공간 부족: [WinError ",
    "job_id": "261227-174131-esmw",
    "seen": false,
-   "repeat": 1,
-   "last_at": "2026-12-27T17:51:33+09:00"
+   "repeat": 2,
+   "last_at": "2026-12-27T17:59:03+09:00"
   },
   {
-   "id": "crime:20261227175135",
+   "id": "crime:20261227175906",
    "channel": "crime",
    "channel_name": "그날의 범죄",
    "slot": "20261227-07:00",
    "slot_at": "20261227 07:00",
-   "at": "2026-12-27T17:51:35+09:00",
-   "title": "2010 파리 현대미술관 도난 사건",
+   "at": "2026-12-27T17:59:06+09:00",
+   "title": "2011년 노르웨이 우퇴위아 섬 총기 난사",
    "kind": "render",
-   "reason": "RuntimeError: 모든 후보 실패: pixabay:137358: 디스크 공간 부족: [WinError 87] 매개 변수가 틀립니다: 'C:\\\\actions-runner\\\\_work\\\\5s-studio-cloud\\\\5s-studio-cloud\\\\data\\\\clips\\\\pixabay",
+   "reason": "RuntimeError: 모든 후보 실패: pixabay:236316: 디스크 공간 부족: [WinError 87] 매개 변수가 틀립니다: 'C:\\\\actions-runner\\\\_work\\\\5s-studio-cloud\\\\5s-studio-cloud\\\\data\\\\clips\\\\pixabay",
    "fp": "runtimeerror:모든후보실패:pixabay::디스크공간부족:[winerror]매개변수가틀립니다:'c:\\\\actions-runner\\\\_work\\\\s-studio-cloud\\\\s-studio-cloud\\\\data\\\\clips\\\\pixabay:.mp.part'->'c:\\\\action",
-   "detail": "RuntimeError: 모든 후보 실패: pixabay:137358: 디스크 공간 부족: [WinError 87] 매개 변수가 틀립니다: 'C:\\\\actions-runner\\\\_work\\\\5s-studio-cloud\\\\5s-studio-cloud\\\\data\\\\clips\\\\pixabay:137358.mp4.part' -> 'C:\\\\actions-runner\\\\_work\\\\5s-studio-cloud\\\\5s-studio-cloud\\\\data\\\\clips\\\\pixabay:137358.mp4' | pixabay:125254: 디스크 공간 부족: [WinError",
+   "detail": "RuntimeError: 모든 후보 실패: pixabay:236316: 디스크 공간 부족: [WinError 87] 매개 변수가 틀립니다: 'C:\\\\actions-runner\\\\_work\\\\5s-studio-cloud\\\\5s-studio-cloud\\\\data\\\\clips\\\\pixabay:236316.mp4.part' -> 'C:\\\\actions-runner\\\\_work\\\\5s-studio-cloud\\\\5s-studio-cloud\\\\data\\\\clips\\\\pixabay:236316.mp4' | pixabay:36084: 디스크 공간 부족: [WinError",
    "job_id": "",
    "seen": false
   }

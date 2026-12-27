@@ -1,32 +1,58 @@
 {
- "at": "2026-12-27T17:56:03+09:00",
- "topic": "2004 뭉크 박물관 절규 도난 사건",
- "title": "2004 뭉크 박물관 절규 도난 사건",
- "job_id": "261227-175148-4csf",
- "status": "failed",
+ "at": "2026-12-27T18:08:58+09:00",
+ "topic": "1995년 고베 대지진",
+ "title": "1995년 고베 대지진",
+ "job_id": "261227-180136-5zn5",
+ "status": "done",
  "mode": "full",
- "channel": "crime",
+ "channel": "accident",
  "channel_name": null,
- "duration": null,
- "elapsed_seconds": 254.7,
- "audio": null,
- "files": {},
- "artifact": "5s-render-261227-175148-4csf",
+ "duration": 38.14,
+ "elapsed_seconds": 430.8,
+ "audio": {
+  "lufs": -14.1,
+  "true_peak": -3.1
+ },
+ "files": {
+  "final.mp4": {
+   "size": 13594102
+  },
+  "sheet.jpg": {
+   "size": 479147
+  },
+  "cover.jpg": {
+   "size": 20882
+  }
+ },
+ "artifact": "5s-render-261227-180136-5zn5",
  "run_url": "https://github.com/wkdwnghh13-star/5s-studio-cloud/actions/runs/52082795873",
- "preview": "",
- "preview_files": {},
- "error": "InsufficientMaterial: 렌더 전 자료 부족 — '방탄차의 방패는 뚫렸다 · 1963 존 F. 케네디 암살 사건' 장면 절반 이상에 실제 자료가 없습니다(1/5). 다음 주제로 넘어갑니다.",
- "story_source": null,
- "hook": null,
+ "preview": "https://gofile.io/d/iesxZsUz",
+ "preview_files": {
+  "final.mp4": "https://gofile.io/d/iesxZsUz",
+  "sheet.jpg": "https://gofile.io/d/9MGkZDNJ",
+  "cover.jpg": "https://gofile.io/d/ju0tnJlY"
+ },
+ "error": null,
+ "story_source": "gemini",
+ "hook": "효고현 남부를 진앙으로 지진이 일어났습니다.",
  "next_title": null,
  "fact": null,
- "description": null,
- "tags": null,
- "comment": null,
- "news_cards": null,
- "news_cards_kind": null,
- "direct_match_pct": null,
- "direct_match_cuts": null,
- "total_cuts": null,
- "direct_match_label": ""
+ "description": "1995년 효고현 고베를 덮친 6.9 지진의 기록. 그날의 아픔과 남겨진 변화를 기록합니다.\n\n[이미지 출처 · 실제 자료]\n- File:Hanshin-Awaji earthquake 1995 Chuo-ku Kobe city Hyogo prefecture 001.jpg, commons (https://commons.wikimedia.org/wiki/File:Hanshin-Awaji_earthquake_1995_Chuo-ku_Kobe_city_Hyogo_prefecture_001.jpg)\n- Hanshin-Awaji earthquake 1995 Kashiwai-building 001.jpg, 松岡明芳, Wikimedia Commons, CC BY-SA 3.0 (https://commons.wikimedia.org/wiki/File:Hanshin-Awaji_earthquake_1995_Kashiwai-building_001.jpg)\n- Hanshin Expressway Hamadera Entrance １.jpg, Ebiebi2, Wikimedia Commons, CC BY-SA 4.0 (https://commons.wikimedia.org/wiki/File:Hanshin_Expressway_Hamadera_Entrance_%EF%BC%91.jpg)\n- Images from The Great Hanshin-Awaji Earthquake-a001.jpg, 神戸市(Kōbe city), Wikimedia Commons, CC BY 2.1 jp (https://commons.wikimedia.org/wiki/File:Images_from_The_Great_Hanshin-Awaji_Earthquake-a001.jpg)\n- Images from The Great Hanshin-Awaji Earthquake-a004.jpg, 神戸市(Kōbe city), Wikimedia Commons, CC BY 2.1 jp (https://commons.wikimedia.org/wiki/File:Images_from_The_Great_Hanshin-Awaji_Earthquake-a004.jpg)",
+ "tags": [
+  "고베대지진",
+  "1995",
+  "지진",
+  "일본",
+  "재난기록"
+ ],
+ "comment": "거대한 흔들림 앞에서 우리가 기억해야 할 기록은 무엇일까요.",
+ "news_cards": 0,
+ "news_cards_kind": {
+  "news": 0,
+  "community": 0
+ },
+ "direct_match_pct": 75,
+ "direct_match_cuts": 6,
+ "total_cuts": 8,
+ "direct_match_label": "직결 75% (6/8컷)"
 }

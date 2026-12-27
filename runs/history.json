@@ -1,5 +1,159 @@
 [
  {
+  "at": "2026-12-27T18:08:58+09:00",
+  "topic": "1995년 고베 대지진",
+  "title": "1995년 고베 대지진",
+  "job_id": "261227-180136-5zn5",
+  "status": "done",
+  "mode": "full",
+  "channel": "accident",
+  "channel_name": null,
+  "duration": 38.14,
+  "elapsed_seconds": 430.8,
+  "audio": {
+   "lufs": -14.1,
+   "true_peak": -3.1
+  },
+  "files": {
+   "final.mp4": {
+    "size": 13594102
+   },
+   "sheet.jpg": {
+    "size": 479147
+   },
+   "cover.jpg": {
+    "size": 20882
+   }
+  },
+  "artifact": "5s-render-261227-180136-5zn5",
+  "run_url": "https://github.com/wkdwnghh13-star/5s-studio-cloud/actions/runs/52082795873",
+  "preview": "https://gofile.io/d/iesxZsUz",
+  "preview_files": {
+   "final.mp4": "https://gofile.io/d/iesxZsUz",
+   "sheet.jpg": "https://gofile.io/d/9MGkZDNJ",
+   "cover.jpg": "https://gofile.io/d/ju0tnJlY"
+  },
+  "error": null,
+  "story_source": "gemini",
+  "hook": "효고현 남부를 진앙으로 지진이 일어났습니다.",
+  "next_title": null,
+  "fact": null,
+  "description": "1995년 효고현 고베를 덮친 6.9 지진의 기록. 그날의 아픔과 남겨진 변화를 기록합니다.\n\n[이미지 출처 · 실제 자료]\n- File:Hanshin-Awaji earthquake 1995 Chuo-ku Kobe city Hyogo prefecture 001.jpg, commons (https://commons.wikimedia.org/wiki/File:Hanshin-Awaji_earthquake_1995_Chuo-ku_Kobe_city_Hyogo_prefecture_001.jpg)\n- Hanshin-Awaji earthquake 1995 Kashiwai-building 001.jpg, 松岡明芳, Wikimedia Commons, CC BY-SA 3.0 (https://commons.wikimedia.org/wiki/File:Hanshin-Awaji_earthquake_1995_Kashiwai-building_001.jpg)\n- Hanshin Expressway Hamadera Entrance １.jpg, Ebiebi2, Wikimedia Commons, CC BY-SA 4.0 (https://commons.wikimedia.org/wiki/File:Hanshin_Expressway_Hamadera_Entrance_%EF%BC%91.jpg)\n- Images from The Great Hanshin-Awaji Earthquake-a001.jpg, 神戸市(Kōbe city), Wikimedia Commons, CC BY 2.1 jp (https://commons.wikimedia.org/wiki/File:Images_from_The_Great_Hanshin-Awaji_Earthquake-a001.jpg)\n- Images from The Great Hanshin-Awaji Earthquake-a004.jpg, 神戸市(Kōbe city), Wikimedia Commons, CC BY 2.1 jp (https://commons.wikimedia.org/wiki/File:Images_from_The_Great_Hanshin-Awaji_Earthquake-a004.jpg)",
+  "tags": [
+   "고베대지진",
+   "1995",
+   "지진",
+   "일본",
+   "재난기록"
+  ],
+  "comment": "거대한 흔들림 앞에서 우리가 기억해야 할 기록은 무엇일까요.",
+  "news_cards": 0,
+  "news_cards_kind": {
+   "news": 0,
+   "community": 0
+  },
+  "direct_match_pct": 75,
+  "direct_match_cuts": 6,
+  "total_cuts": 8,
+  "direct_match_label": "직결 75% (6/8컷)"
+ },
+ {
+  "at": "2026-12-27T18:01:23+09:00",
+  "topic": "1953년 북해 대홍수",
+  "title": "1953년 북해 대홍수",
+  "job_id": "261227-180026-7bjr",
+  "status": "failed",
+  "mode": "full",
+  "channel": "accident",
+  "channel_name": null,
+  "duration": null,
+  "elapsed_seconds": 56.3,
+  "audio": null,
+  "files": {},
+  "artifact": "5s-render-261227-180026-7bjr",
+  "run_url": "https://github.com/wkdwnghh13-star/5s-studio-cloud/actions/runs/52082795873",
+  "preview": "",
+  "preview_files": {},
+  "error": "FactCheckError: 실화 근거 확인 실패 — 실제 사건으로 확인되지 않아 대본을 만들지 않았습니다(accident · 2011년 도호쿠 지진과 쓰나미) — 모델이 실화 근거를 확인하지 못했습니다: FACT SHEET의 사건은 2011년 도호쿠 지진과 쓰나미이나, 수정 요청에 제공된 영문 아카이브 검색어는 1953년 북해 대홍수(North Sea flood of 1953) 관련 자료여서 사실 출처와 검색어가 일치하지 않습니다.",
+  "story_source": null,
+  "hook": null,
+  "next_title": null,
+  "fact": null,
+  "description": null,
+  "tags": null,
+  "comment": null,
+  "news_cards": null,
+  "news_cards_kind": null,
+  "direct_match_pct": null,
+  "direct_match_cuts": null,
+  "total_cuts": null,
+  "direct_match_label": ""
+ },
+ {
+  "at": "2026-12-27T18:00:09+09:00",
+  "topic": "1989년 엑손 발데즈 원유 유출",
+  "title": "1989년 엑손 발데즈 원유 유출",
+  "job_id": "261227-175936-gb5o",
+  "status": "failed",
+  "mode": "full",
+  "channel": "accident",
+  "channel_name": null,
+  "duration": null,
+  "elapsed_seconds": 33.1,
+  "audio": null,
+  "files": {},
+  "artifact": "5s-render-261227-175936-gb5o",
+  "run_url": "https://github.com/wkdwnghh13-star/5s-studio-cloud/actions/runs/52082795873",
+  "preview": "",
+  "preview_files": {},
+  "error": "InsufficientMaterial: 렌더 전 자료 부족 — '1989년 엑손 발데즈 원유 유출' 장면 절반 이상에 실제 자료가 없습니다(3/4). 다음 주제로 넘어갑니다.",
+  "story_source": null,
+  "hook": null,
+  "next_title": null,
+  "fact": null,
+  "description": null,
+  "tags": null,
+  "comment": null,
+  "news_cards": null,
+  "news_cards_kind": null,
+  "direct_match_pct": null,
+  "direct_match_cuts": null,
+  "total_cuts": null,
+  "direct_match_label": ""
+ },
+ {
+  "at": "2026-12-27T17:59:04+09:00",
+  "topic": "2011년 노르웨이 우퇴위아 섬 총기 난사",
+  "title": "77명이 사라진 90분 · 2011 노르웨이 우퇴위아 섬 총기 난사 · 2011년 노르웨이 우퇴위아 섬 총기 난사",
+  "job_id": "261227-175615-q4ol",
+  "status": "failed",
+  "mode": "full",
+  "channel": "crime",
+  "channel_name": null,
+  "duration": null,
+  "elapsed_seconds": 168.1,
+  "audio": null,
+  "files": {},
+  "artifact": "5s-render-261227-175615-q4ol",
+  "run_url": "https://github.com/wkdwnghh13-star/5s-studio-cloud/actions/runs/52082795873",
+  "preview": "",
+  "preview_files": {},
+  "error": "RuntimeError: 모든 후보 실패: pixabay:236316: 디스크 공간 부족: [WinError 87] 매개 변수가 틀립니다: 'C:\\\\actions-runner\\\\_work\\\\5s-studio-cloud\\\\5s-studio-cloud\\\\data\\\\clips\\\\pixabay:236316.mp4.part' -> 'C:\\\\actions-runner\\\\_work\\\\5s-studio-cloud\\\\5s-studio-cloud\\\\data\\\\clips\\\\pixabay:236316.mp4' | pixabay:36084: 디스크 공간 부족: [WinError ",
+  "story_source": "gemini",
+  "hook": null,
+  "next_title": null,
+  "fact": null,
+  "description": null,
+  "tags": null,
+  "comment": null,
+  "news_cards": null,
+  "news_cards_kind": null,
+  "direct_match_pct": null,
+  "direct_match_cuts": null,
+  "total_cuts": null,
+  "direct_match_label": ""
+ },
+ {
   "at": "2026-12-27T17:56:03+09:00",
   "topic": "2004 뭉크 박물관 절규 도난 사건",
   "title": "2004 뭉크 박물관 절규 도난 사건",
@@ -560,185 +714,5 @@
   "direct_match_cuts": null,
   "total_cuts": null,
   "direct_match_label": ""
- },
- {
-  "at": "2026-12-20T18:06:48+09:00",
-  "topic": "명품은 시계 딱 하나…200억 기부한 장나라, 정작 내 집 대출은 23년 걸렸다",
-  "title": "200억 기부한 장나라, 정작 내 집 대출 23년 · 2024 배우 장나라 자산 관리 및 기부 보도",
-  "job_id": "261220-180512-k6al",
-  "status": "failed",
-  "mode": "full",
-  "channel": "issue",
-  "channel_name": null,
-  "duration": null,
-  "elapsed_seconds": 96.0,
-  "audio": null,
-  "files": {},
-  "artifact": "5s-render-261220-180512-k6al",
-  "run_url": "https://github.com/wkdwnghh13-star/5s-studio-cloud/actions/runs/50602956931",
-  "preview": "",
-  "preview_files": {},
-  "error": "RuntimeError: 모든 후보 실패: pixabay:536: 디스크 공간 부족: [WinError 87] 매개 변수가 틀립니다: 'C:\\\\actions-runner\\\\_work\\\\5s-studio-cloud\\\\5s-studio-cloud\\\\data\\\\clips\\\\pixabay:536.mp4.part' -> 'C:\\\\actions-runner\\\\_work\\\\5s-studio-cloud\\\\5s-studio-cloud\\\\data\\\\clips\\\\pixabay:536.mp4' | pixabay:3019: 디스크 공간 부족: [WinError 87] 매개 변수가",
-  "story_source": "gemini_qc_partial",
-  "hook": null,
-  "next_title": null,
-  "fact": null,
-  "description": null,
-  "tags": null,
-  "comment": null,
-  "news_cards": null,
-  "news_cards_kind": null,
-  "direct_match_pct": null,
-  "direct_match_cuts": null,
-  "total_cuts": null,
-  "direct_match_label": ""
- },
- {
-  "at": "2026-12-20T18:04:14+09:00",
-  "topic": "공포를 즐기는 사람의 뇌는 따로 반응한다",
-  "title": "1964 키티 제노비스 살인 사건의 기록",
-  "job_id": "261220-175239-wwkb",
-  "status": "done",
-  "mode": "full",
-  "channel": "knowledge",
-  "channel_name": null,
-  "duration": 46.07,
-  "elapsed_seconds": 684.2,
-  "audio": {
-   "lufs": -14.1,
-   "true_peak": -3.0
-  },
-  "files": {
-   "final.mp4": {
-    "size": 23298265
-   },
-   "sheet.jpg": {
-    "size": 577109
-   },
-   "cover.jpg": {
-    "size": 19235
-   }
-  },
-  "artifact": "5s-render-261220-175239-wwkb",
-  "run_url": "https://github.com/wkdwnghh13-star/5s-studio-cloud/actions/runs/50602956931",
-  "preview": "https://gofile.io/d/IbHgdqNI",
-  "preview_files": {
-   "final.mp4": "https://gofile.io/d/IbHgdqNI",
-   "sheet.jpg": "https://gofile.io/d/3g7LXw0X",
-   "cover.jpg": "https://gofile.io/d/dvUOfEdr"
-  },
-  "error": null,
-  "story_source": "gemini",
-  "hook": "이 사건은 공식 기록에 없습니다.",
-  "next_title": null,
-  "fact": null,
-  "description": "1964년 큐가든스에서 벌어진 키티 제노비스 살인 사건과 방관자 효과의 실체를 파헤칩니다.\n#심리학 #키티제노비스 #큐가든스 #방관자효과 #역사\n\n[이미지 출처 · 실제 자료]\n- 200LibertyStreet.jpg, Ken Lund, Wikimedia Commons, Public domain (https://commons.wikimedia.org/wiki/File:200LibertyStreet.jpg)\n- Queens Bl 38th St td (2022-04-13) 02 - McDonald's.jpg, Tdorante10, Wikimedia Commons, CC BY-SA 4.0 (https://commons.wikimedia.org/wiki/File:Queens_Bl_38th_St_td_(2022-04-13)_02_-_McDonald%27s.jpg)\n- Kitty Genovese in her 1961 mugshot.jpg, New York Police Department, Wikimedia Commons, Public domain (https://commons.wikimedia.org/wiki/File:Kitty_Genovese_in_her_1961_mugshot.jpg)\n- Apartment Building 099.jpg, Amuzujoe, Wikimedia Commons, CC BY-SA 4.0 (https://commons.wikimedia.org/wiki/File:Apartment_Building_099.jpg)\n- File:Using a plate compactor to settle a countersunk steel plate on 8th Avenue and 43rd Street in Manhattan=PXL 20261008 012104035.webm, commons_video\n- RIAN archive 608409 Issue of newspaper \"Battle Red Army\" of 52nd Army from June 17, 1944.j, RIA Novosti / РИА Новости, Wikimedia Commons, CC BY-SA 3.0 (https://commons.wikimedia.org/wiki/File:RIAN_archive_608409_Issue_of_newspaper_%22Battle_Red_Army%22_of_52nd_Army_from_June_17,_1944.jpg)\n- Panorama of United States Supreme Court Building at Dusk.jpg, Joe Ravi, Wikimedia Commons, CC BY-SA 3.0 (https://commons.wikimedia.org/wiki/File:Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg)",
-  "tags": [
-   "키티제노비스",
-   "방관자효과",
-   "심리학",
-   "1964년",
-   "뉴욕사건"
-  ],
-  "comment": "목격자가 많을수록 도움은 멀어지는 이유가 무엇일까요?",
-  "news_cards": 0,
-  "news_cards_kind": {
-   "news": 0,
-   "community": 0
-  },
-  "direct_match_pct": 50,
-  "direct_match_cuts": 4,
-  "total_cuts": 8,
-  "direct_match_label": "직결 50% (4/8컷)"
- },
- {
-  "at": "2026-12-20T17:52:28+09:00",
-  "topic": "중세 사람들은 지구가 평평하다 믿지 않았다",
-  "title": "중세 사람들은 지구가 평평하다 믿지 않았다",
-  "job_id": "261220-175212-uwxq",
-  "status": "failed",
-  "mode": "full",
-  "channel": "knowledge",
-  "channel_name": null,
-  "duration": null,
-  "elapsed_seconds": 15.7,
-  "audio": null,
-  "files": {},
-  "artifact": "5s-render-261220-175212-uwxq",
-  "run_url": "https://github.com/wkdwnghh13-star/5s-studio-cloud/actions/runs/50602956931",
-  "preview": "",
-  "preview_files": {},
-  "error": "FactCheckError: 실화 근거 확인 실패 — 실제 사건으로 확인되지 않아 대본을 만들지 않았습니다(knowledge · 중세 사람들은 지구가 평평하다 믿지 않았다) — 기관 '역사학계 및 미국역사학회'이(가) 본문에 나오지 않습니다 / 사건이 일어난 연도가 대본에 없습니다 / 실존 인물 실명이 본문에 나오지 않습니다: 토마스 아퀴나스, 단테 알리기에리",
-  "story_source": null,
-  "hook": null,
-  "next_title": null,
-  "fact": null,
-  "description": null,
-  "tags": null,
-  "comment": null,
-  "news_cards": null,
-  "news_cards_kind": null,
-  "direct_match_pct": null,
-  "direct_match_cuts": null,
-  "total_cuts": null,
-  "direct_match_label": ""
- },
- {
-  "at": "2026-12-20T17:51:49+09:00",
-  "topic": "사람의 침에는 통증을 지우는 성분이 있다",
-  "title": "사람의 침 속에 숨겨진 천연 진통제 오피르핀 · 2006년 오피르핀 발견 사건",
-  "job_id": "261220-173956-7xs6",
-  "status": "done",
-  "mode": "full",
-  "channel": "knowledge",
-  "channel_name": null,
-  "duration": 51.37,
-  "elapsed_seconds": 703.8,
-  "audio": {
-   "lufs": -14.2,
-   "true_peak": -2.6
-  },
-  "files": {
-   "final.mp4": {
-    "size": 16041145
-   },
-   "sheet.jpg": {
-    "size": 630444
-   },
-   "cover.jpg": {
-    "size": 19359
-   }
-  },
-  "artifact": "5s-render-261220-173956-7xs6",
-  "run_url": "https://github.com/wkdwnghh13-star/5s-studio-cloud/actions/runs/50602956931",
-  "preview": "https://gofile.io/d/ljqgj4G4",
-  "preview_files": {
-   "final.mp4": "https://gofile.io/d/ljqgj4G4",
-   "sheet.jpg": "https://gofile.io/d/Eiip0AwW",
-   "cover.jpg": "https://gofile.io/d/bBBz1JVe"
-  },
-  "error": null,
-  "story_source": "gemini",
-  "hook": "1999년 프랑스 파리 페르맹 라퐁 연구소에서 침 속에 든 놀라운 물질이 처음 발견됐습니다.",
-  "next_title": null,
-  "fact": null,
-  "description": "인간의 침 속에 모르핀보다 6배 강한 진통 성분 오피르핀이 존재한다는 사실을 2006년 프랑스 연구진의 실제 발견을 통해 알아봅니다.\n#과학 #인체미스터리 #오피르핀 #1분잡지식\n\n[이미지 출처 · 실제 자료]\n- PSM V72 D024 Laboratory of dr roux at the pasteur institute.png, Unknown author, Wikimedia Commons, Public domain (https://commons.wikimedia.org/wiki/File:PSM_V72_D024_Laboratory_of_dr_roux_at_the_pasteur_institute.png)\n- Plastic Test Tube Rack.JPG, Sth.niv, Wikimedia Commons, CC BY-SA 4.0 (https://commons.wikimedia.org/wiki/File:Plastic_Test_Tube_Rack.JPG)\n- Scientific-and-technical-journal-articles.png, MDWiki(from Our World In Data), Wikimedia Commons, CC BY 4.0 (https://commons.wikimedia.org/wiki/File:Scientific-and-technical-journal-articles.png)\n- Splints (laboratory equipment).jpg, Anxietycello, Wikimedia Commons, CC BY-SA 4.0 (https://commons.wikimedia.org/wiki/File:Splints_(laboratory_equipment).jpg)\n- Vintage laboratory glassware, Chemical Faculty, Gdansk University of Technology Poland.jpg, LukaszKatlewa, Wikimedia Commons, CC BY-SA 4.0 (https://commons.wikimedia.org/wiki/File:Vintage_laboratory_glassware,_Chemical_Faculty,_Gdansk_University_of_Technology_Poland.jpg)\n- Micro schematic diagram of human anatomy in Lego minifigure.jpg, Brett Jordan, Wikimedia Commons, CC BY 2.0 (https://commons.wikimedia.org/wiki/File:Micro_schematic_diagram_of_human_anatomy_in_Lego_minifigure.jpg)\n- Gaetan Algoet in an archaeological storage room (2009).jpg, HistoricusBen, Wikimedia Commons, CC BY-SA 4.0 (https://commons.wikimedia.org/wiki/File:Gaetan_Algoet_in_an_archaeological_storage_room_(2009).jpg)",
-  "tags": [
-   "오피르핀",
-   "인체비밀",
-   "진통제",
-   "과학",
-   "1분잡지식"
-  ],
-  "comment": "내 몸속에 이런 진통제가 있다는 사실을 알고 계셨나요?",
-  "news_cards": 0,
-  "news_cards_kind": {
-   "news": 0,
-   "community": 0
-  },
-  "direct_match_pct": 50,
-  "direct_match_cuts": 4,
-  "total_cuts": 8,
-  "direct_match_label": "직결 50% (4/8컷)"
  }
 ]

@@ -1,113 +1,6 @@
 {
- "updated_at": "2026-12-26T19:08:36+09:00",
+ "updated_at": "2026-12-27T18:03:53+09:00",
  "items": [
-  {
-   "at": "2026-12-11T18:49:57+09:00",
-   "channel": "knowledge",
-   "channel_name": "1분 잡지식",
-   "title": "모르는 척하는 목소리가 먼저 흔들린다",
-   "slot": "manual",
-   "job_id": "261211-094934-myz3",
-   "kind": "render",
-   "reason": "게이트 반려(주제 재선정으로 해결) — 앱 알림 제외",
-   "detail": "InsufficientMaterial: 렌더 전 자료 부족 — '1978년 마크 그린필드의 거짓말 탐지 실험 · 1978년 마크 그린필드의 음성 분석 실험' 장면 절반 이상에 실제 자료가 없습니다(0/4). 다음 주제로 넘어갑니다.",
-   "popup": false
-  },
-  {
-   "at": "2026-12-11T18:50:00+09:00",
-   "channel": "knowledge",
-   "channel_name": "1분 잡지식",
-   "title": "모르는 척하는 목소리가 먼저 흔들린다",
-   "slot": "20261212-17:00",
-   "job_id": "",
-   "kind": "render",
-   "reason": "게이트 반려(주제 재선정으로 해결) — 앱 알림 제외",
-   "detail": "InsufficientMaterial: 렌더 전 자료 부족 — '1978년 마크 그린필드의 거짓말 탐지 실험 · 1978년 마크 그린필드의 음성 분석 실험' 장면 절반 이상에 실제 자료가 없습니다(0/4). 다음 주제로 넘어갑니다.",
-   "popup": false
-  },
-  {
-   "at": "2026-12-11T18:50:26+09:00",
-   "channel": "knowledge",
-   "channel_name": "1분 잡지식",
-   "title": "돈을 태운 난로가 남긴 재 한 줌",
-   "slot": "manual",
-   "job_id": "261211-095008-3lv9",
-   "kind": "render",
-   "reason": "게이트 반려(주제 재선정으로 해결) — 앱 알림 제외",
-   "detail": "InsufficientMaterial: 렌더 전 자료 부족 — '로저 프리드리히가 난로에 태운 5만 달러 · 1989 로저 프리드리히의 난로 현금 소각 사건' 장면 절반 이상에 실제 자료가 없습니다(0/4). 다음 주제로 넘어갑니다.",
-   "popup": false
-  },
-  {
-   "at": "2026-12-11T18:50:28+09:00",
-   "channel": "knowledge",
-   "channel_name": "1분 잡지식",
-   "title": "돈을 태운 난로가 남긴 재 한 줌",
-   "slot": "20261212-17:00",
-   "job_id": "",
-   "kind": "render",
-   "reason": "게이트 반려(주제 재선정으로 해결) — 앱 알림 제외",
-   "detail": "InsufficientMaterial: 렌더 전 자료 부족 — '로저 프리드리히가 난로에 태운 5만 달러 · 1989 로저 프리드리히의 난로 현금 소각 사건' 장면 절반 이상에 실제 자료가 없습니다(0/4). 다음 주제로 넘어갑니다.",
-   "popup": false
-  },
-  {
-   "at": "2026-12-11T18:50:52+09:00",
-   "channel": "knowledge",
-   "channel_name": "1분 잡지식",
-   "title": "달은 지구를 따라오지 않는다",
-   "slot": "manual",
-   "job_id": "261211-095034-7inn",
-   "kind": "render",
-   "reason": "게이트 반려(주제 재선정으로 해결) — 앱 알림 제외",
-   "detail": "GeminiError: 대본 생성 실패 — 지어낸 대본으로 대체하지 않습니다: http 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try a",
-   "popup": false
-  },
-  {
-   "at": "2026-12-11T18:50:54+09:00",
-   "channel": "knowledge",
-   "channel_name": "1분 잡지식",
-   "title": "달은 지구를 따라오지 않는다",
-   "slot": "20261212-17:00",
-   "job_id": "",
-   "kind": "render",
-   "reason": "게이트 반려(주제 재선정으로 해결) — 앱 알림 제외",
-   "detail": "GeminiError: 대본 생성 실패 — 지어낸 대본으로 대체하지 않습니다: http 503: {",
-   "popup": false
-  },
-  {
-   "at": "2026-12-11T15:39:29+00:00",
-   "channel": "issue",
-   "channel_name": "1분 이슈",
-   "title": "AI 논란 속 2027 수능 만점자 4명 공개 · 2026 2027학년도 대학수학능력시험",
-   "job_id": "261211-153443-n4x4",
-   "kind": "cut",
-   "reason": "컷-내레이션 불일치",
-   "detail": "장면 0 — 장면 대상(building, photograph, press)이 화면에 없음 (visual: 광주 문성고등학교 전경과 언론 보도 사진 / clip: Changwon Munseong High School.jpg)",
-   "message": "장면 화면이 대본의 visual 과 다릅니다 — 실제 자료 표기를 빼고 중립 컷으로 처리했습니다."
-  },
-  {
-   "at": "2026-12-12T00:45:05+09:00",
-   "channel": "issue",
-   "channel_name": "1분 이슈",
-   "title": "얼굴 드러낸 수능만점 박준혁 군…서로 믿지 못하는 AI시대 씁쓸",
-   "slot": "manual",
-   "job_id": "261211-154415-002p",
-   "kind": "render",
-   "reason": "게이트 반려(주제 재선정으로 해결) — 앱 알림 제외",
-   "detail": "GeminiError: 대본 생성 실패 — 지어낸 대본으로 대체하지 않습니다: http 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try a",
-   "popup": false
-  },
-  {
-   "at": "2026-12-12T00:45:07+09:00",
-   "channel": "issue",
-   "channel_name": "1분 이슈",
-   "title": "얼굴 드러낸 수능만점 박준혁 군…서로 믿지 못하는 AI시대 씁쓸",
-   "slot": "20261212-07:00",
-   "job_id": "",
-   "kind": "render",
-   "reason": "게이트 반려(주제 재선정으로 해결) — 앱 알림 제외",
-   "detail": "GeminiError: 대본 생성 실패 — 지어낸 대본으로 대체하지 않습니다: http 503: {",
-   "popup": false
-  },
   {
    "at": "2026-12-12T00:47:04+09:00",
    "channel": "issue",
@@ -952,6 +845,100 @@
    "reason": "할당량 초과 — 자동 재시도 대기(사용자 조치 불필요)",
    "detail": "RuntimeError: 모든 후보 실패: pixabay:191304: 다운로드 실패: 429 Client Error: Too Many Requests for url: https://cdn.pixabay.com/video/2023/11/29/191304-889685064_small.mp4 | pixabay:24602: 다운로드 실패: 429 Client Error: Too Many Requests for url: https://cdn.pixabay.com/video/2019/06/23/24602-344986228_small.mp4 | pixabay:3080",
    "popup": false
+  },
+  {
+   "at": "2026-12-27T17:56:03+09:00",
+   "channel": "crime",
+   "channel_name": "그날의 범죄",
+   "title": "2004 뭉크 박물관 절규 도난 사건",
+   "slot": "manual",
+   "job_id": "261227-175148-4csf",
+   "kind": "render",
+   "reason": "게이트 반려(주제 재선정으로 해결) — 앱 알림 제외",
+   "detail": "InsufficientMaterial: 렌더 전 자료 부족 — '방탄차의 방패는 뚫렸다 · 1963 존 F. 케네디 암살 사건' 장면 절반 이상에 실제 자료가 없습니다(1/5). 다음 주제로 넘어갑니다.",
+   "popup": false
+  },
+  {
+   "at": "2026-12-27T17:56:05+09:00",
+   "channel": "crime",
+   "channel_name": "그날의 범죄",
+   "title": "2004 뭉크 박물관 절규 도난 사건",
+   "slot": "20261227-07:00",
+   "job_id": "",
+   "kind": "render",
+   "reason": "게이트 반려(주제 재선정으로 해결) — 앱 알림 제외",
+   "detail": "InsufficientMaterial: 렌더 전 자료 부족 — '방탄차의 방패는 뚫렸다 · 1963 존 F. 케네디 암살 사건' 장면 절반 이상에 실제 자료가 없습니다(1/5). 다음 주제로 넘어갑니다.",
+   "popup": false
+  },
+  {
+   "at": "2026-12-27T18:00:09+09:00",
+   "channel": "accident",
+   "channel_name": "그날의 사고",
+   "title": "1989년 엑손 발데즈 원유 유출",
+   "slot": "manual",
+   "job_id": "261227-175936-gb5o",
+   "kind": "render",
+   "reason": "게이트 반려(주제 재선정으로 해결) — 앱 알림 제외",
+   "detail": "InsufficientMaterial: 렌더 전 자료 부족 — '1989년 엑손 발데즈 원유 유출' 장면 절반 이상에 실제 자료가 없습니다(3/4). 다음 주제로 넘어갑니다.",
+   "popup": false
+  },
+  {
+   "at": "2026-12-27T18:00:12+09:00",
+   "channel": "accident",
+   "channel_name": "그날의 사고",
+   "title": "1989년 엑손 발데즈 원유 유출",
+   "slot": "20261227-07:00",
+   "job_id": "",
+   "kind": "render",
+   "reason": "게이트 반려(주제 재선정으로 해결) — 앱 알림 제외",
+   "detail": "InsufficientMaterial: 렌더 전 자료 부족 — '1989년 엑손 발데즈 원유 유출' 장면 절반 이상에 실제 자료가 없습니다(3/4). 다음 주제로 넘어갑니다.",
+   "popup": false
+  },
+  {
+   "at": "2026-12-27T18:01:23+09:00",
+   "channel": "accident",
+   "channel_name": "그날의 사고",
+   "title": "1953년 북해 대홍수",
+   "slot": "manual",
+   "job_id": "261227-180026-7bjr",
+   "kind": "render",
+   "reason": "게이트 반려(주제 재선정으로 해결) — 앱 알림 제외",
+   "detail": "FactCheckError: 실화 근거 확인 실패 — 실제 사건으로 확인되지 않아 대본을 만들지 않았습니다(accident · 2011년 도호쿠 지진과 쓰나미) — 모델이 실화 근거를 확인하지 못했습니다: FACT SHEET의 사건은 2011년 도호쿠 지진과 쓰나미이나, 수정 요청에 제공된 영문 아카이브 검색어는 1953년 북해 대홍수(North Sea flood of 1953) 관련 자료여서 사실 출처와 검색어가 일치하지 않습니다.",
+   "popup": false
+  },
+  {
+   "at": "2026-12-27T18:01:25+09:00",
+   "channel": "accident",
+   "channel_name": "그날의 사고",
+   "title": "1953년 북해 대홍수",
+   "slot": "20261227-07:00",
+   "job_id": "",
+   "kind": "render",
+   "reason": "게이트 반려(주제 재선정으로 해결) — 앱 알림 제외",
+   "detail": "FactCheckError: 실화 근거 확인 실패 — 실제 사건으로 확인되지 않아 대본을 만들지 않았습니다(accident · 2011년 도호쿠 지진과 쓰나미) — 모델이 실화 근거를 확인하지 못했습니다: FACT SHEET의 사건은 2011년 도호쿠 지진과 쓰나미이나, 수정 요청에 제공된 영문 아카이브 검색어는 1953년 북해 대홍수(North Sea flood of 1953) 관련 자료여서 사실 출처와 검색어가 일치하지 않습니다.",
+   "popup": false
+  },
+  {
+   "at": "2026-12-27T18:03:53+09:00",
+   "channel": "accident",
+   "channel_name": "그날의 사고",
+   "title": "1995년 고베 대지진",
+   "job_id": "261227-180136-5zn5",
+   "kind": "cut",
+   "reason": "컷-내레이션 불일치",
+   "detail": "장면 1 — 장면 대상(building, house, location, scene)이 화면에 없음 (visual: 고베 지역의 지진 직후 파괴된 건물 현장 사진 / clip: Fire of Great Hanshin earthquake Seen from Portisland.jpg)",
+   "message": "장면 화면이 대본의 visual 과 다릅니다 — 실제 자료 표기를 빼고 중립 컷으로 처리했습니다."
+  },
+  {
+   "at": "2026-12-27T18:03:53+09:00",
+   "channel": "accident",
+   "channel_name": "그날의 사고",
+   "title": "1995년 고베 대지진",
+   "job_id": "261227-180136-5zn5",
+   "kind": "cut",
+   "reason": "컷-내레이션 불일치",
+   "detail": "장면 3 — 장면 대상(burning, collapse, collapsed, debris)이 화면에 없음 (visual: 붕괴된 고가도로와 불에 탄 고베 도심의 잔해 / clip: Construction site of Hanshin Expressway Route 6-02.jpg)",
+   "message": "장면 화면이 대본의 visual 과 다릅니다 — 실제 자료 표기를 빼고 중립 컷으로 처리했습니다."
   }
  ]
 }

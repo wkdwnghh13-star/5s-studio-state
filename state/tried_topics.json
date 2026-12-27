@@ -1,18 +1,6 @@
 {
- "updated_at": "2026-12-26T18:48:44+09:00",
+ "updated_at": "2026-12-27T18:01:25+09:00",
  "items": [
-  {
-   "channel": "knowledge",
-   "topic": "사람의 침에는 통증을 지우는 성분이 있다",
-   "at": "2026-12-20T17:52:00+09:00",
-   "reason": "업로드되지 않음(중복 제목 차단 등): duplicate"
-  },
-  {
-   "channel": "knowledge",
-   "topic": "중세 사람들은 지구가 평평하다 믿지 않았다",
-   "at": "2026-12-20T17:52:30+09:00",
-   "reason": "FactCheckError: 실화 근거 확인 실패 — 실제 사건으로 확인되지 않아 대본을 만들지 않았습니다(knowledge · 중세 사람들은 지구가 평평하다 믿지 않았다) — 기관 '역사학계 및 미국역사학회'이(가) 본문에 나오지 않습니다 / 사건이 일어난 연도가 대본에 없습니다 / 실존 인물 실명이 본문에 나오지 않습니다: 토마스 아퀴나스, 단테 알리기"
-  },
   {
    "channel": "issue",
    "topic": "명품은 시계 딱 하나…200억 기부한 장나라, 정작 내 집 대출은 23년 걸렸다",
@@ -72,6 +60,42 @@
    "topic": "뇌의 10퍼센트만 쓴다는 말의 출처",
    "at": "2026-12-26T18:48:44+09:00",
    "reason": "GeminiError: 대본 생성 실패 — 지어낸 대본으로 대체하지 않습니다: http 503: {"
+  },
+  {
+   "channel": "crime",
+   "topic": "1995 도쿄 지하철 사린 사건",
+   "at": "2026-12-27T17:48:34+09:00",
+   "reason": "RuntimeError: 모든 후보 실패: pixabay:109146: 디스크 공간 부족: [WinError 87] 매개 변수가 틀립니다: 'C:\\\\actions-runner\\\\_work\\\\5s-studio-cloud\\\\5s-studio-cloud\\\\data\\\\clips\\\\pixabay:109146.mp4.part' -> 'C:\\\\actions-runner"
+  },
+  {
+   "channel": "crime",
+   "topic": "2010 파리 현대미술관 도난 사건",
+   "at": "2026-12-27T17:51:35+09:00",
+   "reason": "RuntimeError: 모든 후보 실패: pixabay:137358: 디스크 공간 부족: [WinError 87] 매개 변수가 틀립니다: 'C:\\\\actions-runner\\\\_work\\\\5s-studio-cloud\\\\5s-studio-cloud\\\\data\\\\clips\\\\pixabay:137358.mp4.part' -> 'C:\\\\actions-runner"
+  },
+  {
+   "channel": "crime",
+   "topic": "2004 뭉크 박물관 절규 도난 사건",
+   "at": "2026-12-27T17:56:05+09:00",
+   "reason": "InsufficientMaterial: 렌더 전 자료 부족 — '방탄차의 방패는 뚫렸다 · 1963 존 F. 케네디 암살 사건' 장면 절반 이상에 실제 자료가 없습니다(1/5). 다음 주제로 넘어갑니다."
+  },
+  {
+   "channel": "crime",
+   "topic": "2011년 노르웨이 우퇴위아 섬 총기 난사",
+   "at": "2026-12-27T17:59:06+09:00",
+   "reason": "RuntimeError: 모든 후보 실패: pixabay:236316: 디스크 공간 부족: [WinError 87] 매개 변수가 틀립니다: 'C:\\\\actions-runner\\\\_work\\\\5s-studio-cloud\\\\5s-studio-cloud\\\\data\\\\clips\\\\pixabay:236316.mp4.part' -> 'C:\\\\actions-runner"
+  },
+  {
+   "channel": "accident",
+   "topic": "1989년 엑손 발데즈 원유 유출",
+   "at": "2026-12-27T18:00:12+09:00",
+   "reason": "InsufficientMaterial: 렌더 전 자료 부족 — '1989년 엑손 발데즈 원유 유출' 장면 절반 이상에 실제 자료가 없습니다(3/4). 다음 주제로 넘어갑니다."
+  },
+  {
+   "channel": "accident",
+   "topic": "1953년 북해 대홍수",
+   "at": "2026-12-27T18:01:25+09:00",
+   "reason": "FactCheckError: 실화 근거 확인 실패 — 실제 사건으로 확인되지 않아 대본을 만들지 않았습니다(accident · 2011년 도호쿠 지진과 쓰나미) — 모델이 실화 근거를 확인하지 못했습니다: FACT SHEET의 사건은 2011년 도호쿠 지진과 쓰나미이나, 수정 요청에 제공된 영문 아카이브 검색어는 1953년 북해 대홍수(North Sea f"
   }
  ]
 }
