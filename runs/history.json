@@ -1,5 +1,101 @@
 [
  {
+  "at": "2026-12-27T17:56:03+09:00",
+  "topic": "2004 뭉크 박물관 절규 도난 사건",
+  "title": "2004 뭉크 박물관 절규 도난 사건",
+  "job_id": "261227-175148-4csf",
+  "status": "failed",
+  "mode": "full",
+  "channel": "crime",
+  "channel_name": null,
+  "duration": null,
+  "elapsed_seconds": 254.7,
+  "audio": null,
+  "files": {},
+  "artifact": "5s-render-261227-175148-4csf",
+  "run_url": "https://github.com/wkdwnghh13-star/5s-studio-cloud/actions/runs/52082795873",
+  "preview": "",
+  "preview_files": {},
+  "error": "InsufficientMaterial: 렌더 전 자료 부족 — '방탄차의 방패는 뚫렸다 · 1963 존 F. 케네디 암살 사건' 장면 절반 이상에 실제 자료가 없습니다(1/5). 다음 주제로 넘어갑니다.",
+  "story_source": null,
+  "hook": null,
+  "next_title": null,
+  "fact": null,
+  "description": null,
+  "tags": null,
+  "comment": null,
+  "news_cards": null,
+  "news_cards_kind": null,
+  "direct_match_pct": null,
+  "direct_match_cuts": null,
+  "total_cuts": null,
+  "direct_match_label": ""
+ },
+ {
+  "at": "2026-12-27T17:51:33+09:00",
+  "topic": "2010 파리 현대미술관 도난 사건",
+  "title": "비어 있던 캔버스 · 2010 파리 현대미술관 도난 사건",
+  "job_id": "261227-174847-fzn3",
+  "status": "failed",
+  "mode": "full",
+  "channel": "crime",
+  "channel_name": null,
+  "duration": null,
+  "elapsed_seconds": 165.4,
+  "audio": null,
+  "files": {},
+  "artifact": "5s-render-261227-174847-fzn3",
+  "run_url": "https://github.com/wkdwnghh13-star/5s-studio-cloud/actions/runs/52082795873",
+  "preview": "",
+  "preview_files": {},
+  "error": "RuntimeError: 모든 후보 실패: pixabay:137358: 디스크 공간 부족: [WinError 87] 매개 변수가 틀립니다: 'C:\\\\actions-runner\\\\_work\\\\5s-studio-cloud\\\\5s-studio-cloud\\\\data\\\\clips\\\\pixabay:137358.mp4.part' -> 'C:\\\\actions-runner\\\\_work\\\\5s-studio-cloud\\\\5s-studio-cloud\\\\data\\\\clips\\\\pixabay:137358.mp4' | pixabay:125254: 디스크 공간 부족: [WinError",
+  "story_source": "gemini",
+  "hook": null,
+  "next_title": null,
+  "fact": null,
+  "description": null,
+  "tags": null,
+  "comment": null,
+  "news_cards": null,
+  "news_cards_kind": null,
+  "direct_match_pct": null,
+  "direct_match_cuts": null,
+  "total_cuts": null,
+  "direct_match_label": ""
+ },
+ {
+  "at": "2026-12-27T17:48:31+09:00",
+  "topic": "1995 도쿄 지하철 사린 사건",
+  "title": "보스턴 브링크스 금고 강도 · 1950",
+  "job_id": "261227-174131-esmw",
+  "status": "failed",
+  "mode": "full",
+  "channel": "crime",
+  "channel_name": null,
+  "duration": null,
+  "elapsed_seconds": 420.2,
+  "audio": null,
+  "files": {},
+  "artifact": "5s-render-261227-174131-esmw",
+  "run_url": "https://github.com/wkdwnghh13-star/5s-studio-cloud/actions/runs/52082795873",
+  "preview": "",
+  "preview_files": {},
+  "error": "RuntimeError: 모든 후보 실패: pixabay:109146: 디스크 공간 부족: [WinError 87] 매개 변수가 틀립니다: 'C:\\\\actions-runner\\\\_work\\\\5s-studio-cloud\\\\5s-studio-cloud\\\\data\\\\clips\\\\pixabay:109146.mp4.part' -> 'C:\\\\actions-runner\\\\_work\\\\5s-studio-cloud\\\\5s-studio-cloud\\\\data\\\\clips\\\\pixabay:109146.mp4' | pixabay:50628: 디스크 공간 부족: [WinError ",
+  "story_source": "gemini",
+  "hook": null,
+  "next_title": null,
+  "fact": null,
+  "description": null,
+  "tags": null,
+  "comment": null,
+  "news_cards": null,
+  "news_cards_kind": null,
+  "direct_match_pct": null,
+  "direct_match_cuts": null,
+  "total_cuts": null,
+  "direct_match_label": ""
+ },
+ {
   "at": "2026-12-26T19:08:33+09:00",
   "topic": "빚투 열기, 다시 불 붙는다 반도체·기술주 대신 이 업종",
   "title": "26조 3천억 원으로 불어난 빚투 열기 · 2026년 국내 증시 신용거래융자 잔고 증가 사안",
@@ -644,152 +740,5 @@
   "direct_match_cuts": 4,
   "total_cuts": 8,
   "direct_match_label": "직결 50% (4/8컷)"
- },
- {
-  "at": "2026-12-19T14:16:46+09:00",
-  "topic": "1911 루브르 모나리자 도난",
-  "title": "모나리자는 어떻게 루브르를 빠져나갔을까 · 1911 모나리자 도난 사건",
-  "job_id": "261219-140718-attl",
-  "status": "failed",
-  "mode": "full",
-  "channel": "crime",
-  "channel_name": null,
-  "duration": null,
-  "elapsed_seconds": 567.9,
-  "audio": null,
-  "files": {},
-  "artifact": "5s-render-261219-140718-attl",
-  "run_url": "https://github.com/wkdwnghh13-star/5s-studio-cloud/actions/runs/50250401114",
-  "preview": "",
-  "preview_files": {},
-  "error": "RuntimeError: 사건 직결 자료 부족 — 사건과 직접 연결된 실제 자료(A등급)가 3/9컷(33%)뿐입니다 (기사·보도·현대 사진 같은 참고 자료 B는 직결 비율에 세지 않습니다). 경찰서·법원 같은 일반 기관 사진이나 다른 인물 사진으로 채우지 않고 렌더를 중단합니다. 그 사건을 실제로 다룬 기관·현장·인물·증거 사진이 확인되는 주제로 다시 만들어 주세요.",
-  "story_source": "gemini",
-  "hook": null,
-  "next_title": null,
-  "fact": null,
-  "description": null,
-  "tags": null,
-  "comment": null,
-  "news_cards": null,
-  "news_cards_kind": null,
-  "direct_match_pct": null,
-  "direct_match_cuts": null,
-  "total_cuts": null,
-  "direct_match_label": ""
- },
- {
-  "at": "2026-12-12T14:52:17+09:00",
-  "topic": "2004년 인도양 지진 해일",
-  "title": "2004년 인도양 지진 해일",
-  "job_id": "261212-143508-nag9",
-  "status": "done",
-  "mode": "full",
-  "channel": "accident",
-  "channel_name": null,
-  "duration": 41.73,
-  "elapsed_seconds": 1019.6,
-  "audio": {
-   "lufs": -14.1,
-   "true_peak": -3.0
-  },
-  "files": {
-   "final.mp4": {
-    "size": 11983210
-   },
-   "sheet.jpg": {
-    "size": 462506
-   },
-   "cover.jpg": {
-    "size": 11269
-   }
-  },
-  "artifact": "5s-render-261212-143508-nag9",
-  "run_url": "https://github.com/wkdwnghh13-star/5s-studio-cloud/actions/runs/48935000177",
-  "preview": "https://gofile.io/d/6dRmDd0h",
-  "preview_files": {
-   "final.mp4": "https://gofile.io/d/6dRmDd0h",
-   "sheet.jpg": "https://gofile.io/d/XZDIgnIZ",
-   "cover.jpg": "https://gofile.io/d/ETbQ7A8B"
-  },
-  "error": null,
-  "story_source": "gemini",
-  "hook": "사망자는 14개국에서 22만 명을 넘었습니다.",
-  "next_title": null,
-  "fact": null,
-  "description": "2004년 인도양 지진 해일의 기록과 피해 현황을 전합니다.\n#지진해일 #인도양 #역사사건 #그날의사고\n\n[이미지 출처 · 실제 자료]\n- 2007 Sumatra earthquake map.png, United States Geological Survey, Wikimedia Commons, Public domain (https://commons.wikimedia.org/wiki/File:2007_Sumatra_earthquake_map.png)\n- Reconstruction amid the ruins in banda Aceh after the 2004 Indian Ocean Tsunami. Indonesia, Department of Foreign Affairs and Trade, Wikimedia Commons, CC BY 2.0 (https://commons.wikimedia.org/wiki/File:Reconstruction_amid_the_ruins_in_banda_Aceh_after_the_2004_Indian_Ocean_Tsunami._Indonesia_2005._Photo-_AusAID_(10716869603).jpg)\n- Kristen Bauer hosts a reception to reflect on life in Aceh after the 2004 Indian Ocean ear, USAID Indonesia, Wikimedia Commons, Public domain (https://commons.wikimedia.org/wiki/File:Kristen_Bauer_hosts_a_reception_to_reflect_on_life_in_Aceh_after_the_2004_Indian_Ocean_earthquake_and_tsunami_disaster;_December_2014_(3).jpg)\n- Bodies in Banda Aceh after 2004 tsunami DD-SD-06-07373.JPEG, Michael L. Bak, Wikimedia Commons, Public domain (https://commons.wikimedia.org/wiki/File:Bodies_in_Banda_Aceh_after_2004_tsunami_DD-SD-06-07373.JPEG)\n- File:Kristen Bauer hosts a reception to reflect on life in Aceh after the 2004 Indian Ocean earthquake and tsunami disaster; December 2014 (1).jpg, commons (https://commons.wikimedia.org/wiki/File:Kristen_Bauer_hosts_a_reception_to_reflect_on_life_in_Aceh_after_the_2004_Indian_Ocean_earthquake_and_tsunami_disaster;_December_2014_(1).jpg)",
-  "tags": [
-   "인도양지진해일",
-   "2004년",
-   "수마트라",
-   "해일",
-   "역사기록"
-  ],
-  "comment": "경보 체계가 없었던 그날, 바다는 모든 것을 삼켰습니다.",
-  "news_cards": 0,
-  "news_cards_kind": {
-   "news": 0,
-   "community": 0
-  },
-  "direct_match_pct": 50,
-  "direct_match_cuts": 4,
-  "total_cuts": 8,
-  "direct_match_label": "직결 50% (4/8컷)"
- },
- {
-  "at": "2026-12-12T14:34:29+09:00",
-  "topic": "1979년 이란 미국 대사관 인질 사건",
-  "title": "테헤란 대사관 인질 사건 · 1979 · 1979 이란 미국 대사관 인질 사건",
-  "job_id": "261212-141418-8h2w",
-  "status": "done",
-  "mode": "full",
-  "channel": "crime",
-  "channel_name": null,
-  "duration": 41.12,
-  "elapsed_seconds": 1201.1,
-  "audio": {
-   "lufs": -14.1,
-   "true_peak": -3.1
-  },
-  "files": {
-   "final.mp4": {
-    "size": 12954250
-   },
-   "sheet.jpg": {
-    "size": 496586
-   },
-   "cover.jpg": {
-    "size": 15950
-   }
-  },
-  "artifact": "5s-render-261212-141418-8h2w",
-  "run_url": "https://github.com/wkdwnghh13-star/5s-studio-cloud/actions/runs/48935000177",
-  "preview": "https://gofile.io/d/JRqroCL3",
-  "preview_files": {
-   "final.mp4": "https://gofile.io/d/JRqroCL3",
-   "sheet.jpg": "https://gofile.io/d/cPcnwSlp",
-   "cover.jpg": "https://gofile.io/d/otg2J0yw"
-  },
-  "error": null,
-  "story_source": "gemini",
-  "hook": "그 대사관 철문이 무너지던 날, 52명의 삶이 444일 동안 멈췄어.",
-  "next_title": null,
-  "fact": null,
-  "description": "1979년 이란 테헤란 미국 대사관에서 벌어진 인질 사건의 444일간의 기록.\n\n[이미지 출처 · 실제 자료]\n- Iran Hostage Crisis student demonstration 1979.png, Trikosko, Marion S., photographer., Wikimedia Commons, Public domain (https://commons.wikimedia.org/wiki/File:Iran_Hostage_Crisis_student_demonstration_1979.png)\n- Iran hostage crisis - November 1979.jpg, Government of Islamic Republic, Wikimedia Commons, Public domain (https://commons.wikimedia.org/wiki/File:Iran_hostage_crisis_-_November_1979.jpg)\n- Former US Embassy in Tehran, now museum (40630312910).jpg, Ninara from Helsinki, Finland, Wikimedia Commons, CC BY 2.0 (https://commons.wikimedia.org/wiki/File:Former_US_Embassy_in_Tehran,_now_museum_(40630312910).jpg)",
-  "tags": [
-   "그날의범죄",
-   "범죄썰",
-   "미스터리",
-   "shorts"
-  ],
-  "comment": "",
-  "news_cards": 0,
-  "news_cards_kind": {
-   "news": 0,
-   "community": 0
-  },
-  "direct_match_pct": 67,
-  "direct_match_cuts": 6,
-  "total_cuts": 9,
-  "direct_match_label": "직결 67% (6/9컷)"
  }
 ]

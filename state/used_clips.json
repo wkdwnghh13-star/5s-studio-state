@@ -1,11 +1,53 @@
 {
- "updated_at": "2026-12-26T10:08:33+00:00",
+ "updated_at": "2026-12-27T08:56:03+00:00",
  "count": {
-  "clips": 1610,
-  "topics": 270,
+  "clips": 1616,
+  "topics": 272,
   "youtube": 0
  },
  "clips": [
+  {
+   "id": "wmv_e881978017",
+   "source": "commons_video",
+   "query": "museum window frame broken",
+   "times": 1,
+   "used_at": "2026-12-27T17:50:11+09:00"
+  },
+  {
+   "id": "real_commons_2041d96748",
+   "source": "real",
+   "query": "Paris Museum of Modern Art exterior",
+   "times": 1,
+   "used_at": "2026-12-27T17:50:02+09:00"
+  },
+  {
+   "id": "real_commons_e6e0fe72fc",
+   "source": "real",
+   "query": "historic police investigation room",
+   "times": 1,
+   "used_at": "2026-12-27T17:47:24+09:00"
+  },
+  {
+   "id": "real_commons_821a90521c",
+   "source": "real",
+   "query": "historic safe lock mechanism",
+   "times": 1,
+   "used_at": "2026-12-27T17:46:38+09:00"
+  },
+  {
+   "id": "real_commons_4f35ed97b7",
+   "source": "real",
+   "query": "Brinks armored car headquarters Boston",
+   "times": 1,
+   "used_at": "2026-12-27T17:45:22+09:00"
+  },
+  {
+   "id": "real_commons_1a02c02931",
+   "source": "real",
+   "query": "Boston Massachusetts street 1950",
+   "times": 1,
+   "used_at": "2026-12-27T17:45:01+09:00"
+  },
   {
    "id": "real_commons_31045ea268",
    "source": "real",
@@ -14551,6 +14593,14 @@
   {
    "title": "26조 3천억 원으로 불어난 빚투 열기 · 2026년 국내 증시 신용거래융자 잔고 증가 사안",
    "channel": "issue"
+  },
+  {
+   "title": "보스턴 브링크스 금고 강도 · 1950",
+   "channel": "crime"
+  },
+  {
+   "title": "비어 있던 캔버스 · 2010 파리 현대미술관 도난 사건",
+   "channel": "crime"
   }
  ],
  "keywords": [
@@ -14713,7 +14763,7 @@
   "흐른다"
  ],
  "youtube": {
-  "updated_at": "2026-12-26T09:47:28+00:00",
+  "updated_at": "2026-12-27T08:40:36+00:00",
   "total": 0,
   "channels": {
    "just5s": {
