@@ -1,9 +1,9 @@
 {
-  "last_seen": "2026-12-27T10:13:13Z",
+  "last_seen": "2026-12-27T10:39:08Z",
   "online": true,
-  "checked_at": "2026-12-27T10:13:13Z",
+  "checked_at": "2026-12-27T10:39:08Z",
   "runner": "5s-pc",
   "host": "주호",
   "source": "runner-heartbeat",
-  "run_id": "52092502846"
+  "run_id": "52096160634"
 }

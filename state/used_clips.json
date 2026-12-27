@@ -1,11 +1,88 @@
 {
- "updated_at": "2026-12-27T09:58:13+00:00",
+ "updated_at": "2026-12-27T10:11:58+00:00",
  "count": {
-  "clips": 1640,
-  "topics": 275,
+  "clips": 1651,
+  "topics": 276,
   "youtube": 0
  },
  "clips": [
+  {
+   "id": "real_commons_0ac738c4f9",
+   "source": "real",
+   "query": "Landgericht Berlin",
+   "times": 1,
+   "used_at": "2026-12-27T19:05:15+09:00"
+  },
+  {
+   "id": "real_commons_af25262f60",
+   "source": "real",
+   "query": "Grünes Gewölbe exhibition",
+   "times": 1,
+   "used_at": "2026-12-27T19:04:03+09:00"
+  },
+  {
+   "id": "real_commons_7a712c25ef",
+   "source": "real",
+   "query": "Dresden city skyline night",
+   "times": 1,
+   "used_at": "2026-12-27T19:03:01+09:00"
+  },
+  {
+   "id": "real_commons_b190088c87",
+   "source": "real",
+   "query": "Dresden courtroom trial",
+   "times": 1,
+   "used_at": "2026-12-27T19:02:46+09:00"
+  },
+  {
+   "id": "real_commons_ee80a07e8f",
+   "source": "real",
+   "query": "Berlin court building exterior",
+   "times": 1,
+   "used_at": "2026-12-27T19:02:27+09:00"
+  },
+  {
+   "id": "real_commons_d851d4baea",
+   "source": "real",
+   "query": "police investigation map Dresden",
+   "times": 1,
+   "used_at": "2026-12-27T19:02:03+09:00"
+  },
+  {
+   "id": "real_commons_c74fb76510",
+   "source": "real",
+   "query": "burned power substation outside",
+   "times": 1,
+   "used_at": "2026-12-27T19:01:42+09:00"
+  },
+  {
+   "id": "real_commons_1b629eff88",
+   "source": "real",
+   "query": "historic diamond jewels collection",
+   "times": 1,
+   "used_at": "2026-12-27T19:01:04+09:00"
+  },
+  {
+   "id": "real_commons_faa1222bfe",
+   "source": "real",
+   "query": "broken glass museum case",
+   "times": 1,
+   "used_at": "2026-12-27T19:00:17+09:00"
+  },
+  {
+   "id": "real_commons_c8d71d744a",
+   "source": "real",
+   "query": "Dresden royal palace exterior",
+   "times": 1,
+   "used_at": "2026-12-27T18:59:50+09:00"
+  },
+  {
+   "id": "real_commons_f91e8ed4ff",
+   "source": "real",
+   "query": "Green Vault Dresden museum room",
+   "times": 1,
+   "used_at": "2026-12-27T18:59:36+09:00"
+  },
   {
    "id": "real_commons_a04f4f47fa",
    "source": "real",
@@ -14781,6 +14858,10 @@
   {
    "title": "1928년 알렉산더 플레밍의 페니실린 발견",
    "channel": "knowledge"
+  },
+  {
+   "title": "사라진 보석 4300점 · 2019 드레스덴 그린 볼트 도난 사건",
+   "channel": "crime"
   }
  ],
  "keywords": [

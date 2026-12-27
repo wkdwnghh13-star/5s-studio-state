@@ -1,60 +1,6 @@
 {
- "updated_at": "2026-12-27T18:01:25+09:00",
+ "updated_at": "2026-12-27T18:58:16+09:00",
  "items": [
-  {
-   "channel": "issue",
-   "topic": "명품은 시계 딱 하나…200억 기부한 장나라, 정작 내 집 대출은 23년 걸렸다",
-   "at": "2026-12-20T18:06:51+09:00",
-   "reason": "RuntimeError: 모든 후보 실패: pixabay:536: 디스크 공간 부족: [WinError 87] 매개 변수가 틀립니다: 'C:\\\\actions-runner\\\\_work\\\\5s-studio-cloud\\\\5s-studio-cloud\\\\data\\\\clips\\\\pixabay:536.mp4.part' -> 'C:\\\\actions-runner\\\\_wor"
-  },
-  {
-   "channel": "issue",
-   "topic": "내년 실손보험료 8~9% 오를 듯…자동차보험료 인상도 검토",
-   "at": "2026-12-20T18:08:27+09:00",
-   "reason": "RuntimeError: 모든 후보 실패: pixabay:123535: 디스크 공간 부족: [WinError 87] 매개 변수가 틀립니다: 'C:\\\\actions-runner\\\\_work\\\\5s-studio-cloud\\\\5s-studio-cloud\\\\data\\\\clips\\\\pixabay:123535.mp4.part' -> 'C:\\\\actions-runner"
-  },
-  {
-   "channel": "issue",
-   "topic": "중간고사 1·2등, 감독 강화하자 기말고사 꼴찌…연세대 AI 커닝 의혹",
-   "at": "2026-12-20T18:10:10+09:00",
-   "reason": "RuntimeError: 모든 후보 실패: pixabay:134872: 디스크 공간 부족: [WinError 87] 매개 변수가 틀립니다: 'C:\\\\actions-runner\\\\_work\\\\5s-studio-cloud\\\\5s-studio-cloud\\\\data\\\\clips\\\\pixabay:134872.mp4.part' -> 'C:\\\\actions-runner"
-  },
-  {
-   "channel": "crime",
-   "topic": "1964 미시시피 자유여름 살인 사건",
-   "at": "2026-12-20T18:36:33+09:00",
-   "reason": "GeminiError: 대본 생성 실패 — 지어낸 대본으로 대체하지 않습니다: http 503: {"
-  },
-  {
-   "channel": "crime",
-   "topic": "1993 세계무역센터 폭탄 테러",
-   "at": "2026-12-20T18:38:34+09:00",
-   "reason": "FactCheckError: 실화 근거 확인 실패 — 실제 사건으로 확인되지 않아 대본을 만들지 않았습니다(crime · 2004 마드리드 열차 폭탄 테러) — 결과 '사망자 191명, 부상자 1800여 명, 주'이(가) 본문에 나오지 않습니다 / 실존 인물 실명이 본문에 나오지 않습니다: 자말 아티크, 오스마 엘 모라비트"
-  },
-  {
-   "channel": "crime",
-   "topic": "2004 마드리드 열차 폭탄 테러",
-   "at": "2026-12-20T18:39:39+09:00",
-   "reason": "GeminiError: 대본 생성 실패 — 지어낸 대본으로 대체하지 않습니다: http 503: {"
-  },
-  {
-   "channel": "crime",
-   "topic": "1978 존스타운 집단 사망 사건",
-   "at": "2026-12-20T18:42:11+09:00",
-   "reason": "GeminiError: 대본 생성 실패 — 지어낸 대본으로 대체하지 않습니다: network:HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=45)"
-  },
-  {
-   "channel": "accident",
-   "topic": "2013년 태풍 하이옌",
-   "at": "2026-12-20T18:45:37+09:00",
-   "reason": "NameError: name '_write_fallback_note' is not defined"
-  },
-  {
-   "channel": "accident",
-   "topic": "2003년 컬럼비아 우주왕복선 사고",
-   "at": "2026-12-20T18:47:46+09:00",
-   "reason": "FactCheckError: 실화 근거 확인 실패 — 실제 사건으로 확인되지 않아 대본을 만들지 않았습니다(accident · 1937년 오하이오 강 대홍수) — 모델이 실화 근거를 확인하지 못했습니다: FACT SHEET와 수정 요청의 영문 아카이브 검색어가 서로 일치하지 않아 렌더를 진행할 수 없습니다."
-  },
   {
    "channel": "knowledge",
    "topic": "뇌의 10퍼센트만 쓴다는 말의 출처",
@@ -96,6 +42,24 @@
    "topic": "1953년 북해 대홍수",
    "at": "2026-12-27T18:01:25+09:00",
    "reason": "FactCheckError: 실화 근거 확인 실패 — 실제 사건으로 확인되지 않아 대본을 만들지 않았습니다(accident · 2011년 도호쿠 지진과 쓰나미) — 모델이 실화 근거를 확인하지 못했습니다: FACT SHEET의 사건은 2011년 도호쿠 지진과 쓰나미이나, 수정 요청에 제공된 영문 아카이브 검색어는 1953년 북해 대홍수(North Sea f"
+  },
+  {
+   "channel": "knowledge",
+   "topic": "중세 사람들은 지구가 평평하다 믿지 않았다",
+   "at": "2026-12-27T18:38:25+09:00",
+   "reason": "FactCheckError: 실화 근거 확인 실패 — 실제 사건으로 확인되지 않아 대본을 만들지 않았습니다(knowledge · 잠자는 동안 혀를 삼키지 않는 몸의 장치) — 결과 '수면 중 상기도 폐쇄 방지 기전 규명'이(가) 본문에 나오지 않습니다"
+  },
+  {
+   "channel": "knowledge",
+   "topic": "잠자는 동안 혀를 삼키지 않는 몸의 장치",
+   "at": "2026-12-27T18:39:22+09:00",
+   "reason": "GeminiError: 대본 생성 실패 — 지어낸 대본으로 대체하지 않습니다: http 503: {"
+  },
+  {
+   "channel": "crime",
+   "topic": "1982 시카고 타이레놀 사건",
+   "at": "2026-12-27T18:58:16+09:00",
+   "reason": "FactCheckError: 실화 근거 확인 실패 — 실제 사건으로 확인되지 않아 대본을 만들지 않았습니다(crime · 1994년 AMIA 폭탄 테러) — 실존 인물 실명이 본문에 나오지 않습니다: 알베르토니스만"
   }
  ]
 }

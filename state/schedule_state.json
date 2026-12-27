@@ -42,6 +42,25 @@
     "source": "youtube",
     "recovered": true,
     "verified_at": "2026-12-20T17:39:19+09:00"
+   },
+   "20261227-07:00": {
+    "slot": "20261227-07:00",
+    "video_id": "QGgWODdXMKE",
+    "url": "https://youtube.com/shorts/QGgWODdXMKE",
+    "title": "사라진 보석 4300점 · 2019 드레스덴 그린 볼트 도난 사건",
+    "topic": "2019 드레스덴 그린 볼트 도난 사건",
+    "topic_requested": "1982 시카고 타이레놀 사건",
+    "topic_swapped": true,
+    "publish_at": "2026-12-27T18:35:50+09:00",
+    "at": "2026-12-27T18:35:50+09:00",
+    "mode": "catchup",
+    "status": "published",
+    "verified_at": "2026-12-27T18:35:50+09:00",
+    "privacy_youtube": "public",
+    "title_youtube": "사라진 보석 4300점 · 2019 드레스덴 그린 볼트 도난 사건",
+    "late": true,
+    "late_min": 695,
+    "late_note": "※ 지연 업로드 — 원래 07:00 공개 예정이던 편을 18:35에 올립니다."
    }
   },
   "accident": {
@@ -378,6 +397,25 @@
     "source": "youtube",
     "recovered": true,
     "verified_at": "2026-12-27T17:40:35+09:00"
+   },
+   "20261227-07:00": {
+    "slot": "20261227-07:00",
+    "video_id": "JtyrbAoRXcI",
+    "url": "https://youtube.com/shorts/JtyrbAoRXcI",
+    "title": "1928년 알렉산더 플레밍의 페니실린 발견",
+    "topic": "1928 알렉산더 플레밍의 페니실린 발견",
+    "topic_requested": "중세 사람들은 지구가 평평하다 믿지 않았다",
+    "topic_swapped": true,
+    "publish_at": "2026-12-27T18:35:50+09:00",
+    "at": "2026-12-27T18:35:50+09:00",
+    "mode": "catchup",
+    "status": "published",
+    "verified_at": "2026-12-27T18:35:50+09:00",
+    "privacy_youtube": "public",
+    "title_youtube": "1928년 알렉산더 플레밍의 페니실린 발견",
+    "late": true,
+    "late_min": 695,
+    "late_note": "※ 지연 업로드 — 원래 07:00 공개 예정이던 편을 18:35에 올립니다."
    }
   },
   "issue": {
@@ -526,18 +564,20 @@
  "slots": {
   "crime": "20261227-07:00",
   "accident": "20261227-07:00",
-  "knowledge": "20261226-17:00",
+  "knowledge": "20261227-07:00",
   "issue": "20261226-07:00"
  },
  "auto_uploads": {
   "crime": [
    "2026-12-12T10:43:04+09:00",
-   "2026-12-12T14:34:57+09:00"
+   "2026-12-12T14:34:57+09:00",
+   "2026-12-27T19:12:54+09:00"
   ],
   "knowledge": [
    "2026-12-12T13:14:10+09:00",
    "2026-12-20T18:04:46+09:00",
-   "2026-12-26T19:04:08+09:00"
+   "2026-12-26T19:04:08+09:00",
+   "2026-12-27T18:56:30+09:00"
   ],
   "accident": [
    "2026-12-12T14:52:40+09:00",
@@ -548,8 +588,8 @@
  "produce_attempts": {
   "crime": {
    "date": "20261227",
-   "count": 1,
-   "at": "2026-12-27T17:40:35+09:00"
+   "count": 2,
+   "at": "2026-12-27T18:35:50+09:00"
   },
   "accident": {
    "date": "20261227",
@@ -557,9 +597,9 @@
    "at": "2026-12-27T17:40:35+09:00"
   },
   "knowledge": {
-   "date": "20261226",
+   "date": "20261227",
    "count": 1,
-   "at": "2026-12-26T18:47:26+09:00"
+   "at": "2026-12-27T18:35:50+09:00"
   },
   "issue": {
    "date": "20261226",
@@ -569,16 +609,23 @@
  },
  "channels": {
   "crime": {
-   "last_at": "2026-12-27T08:40:35+00:00",
-   "last_title": "",
-   "ok": false,
-   "url": null,
-   "error": "render rc=1",
-   "comment_status": null,
-   "comment_id": null,
-   "video_ratio": null,
-   "direct_match_label": "",
-   "grammar_fixes": []
+   "last_at": "2026-12-27T09:35:50+00:00",
+   "last_title": "사라진 보석 4300점 · 2019 드레스덴 그린 볼트 도난 사건",
+   "ok": true,
+   "url": "https://youtube.com/shorts/QGgWODdXMKE",
+   "error": null,
+   "comment_status": "posted",
+   "comment_id": "UgxMwyRdfVvBNhoqQnh4AaABAg",
+   "video_ratio": 0.0,
+   "direct_match_label": "직결 56% (5/9컷)",
+   "grammar_fixes": [
+    {
+     "where": "고정 댓글",
+     "kind": "문장부호·띄어쓰기",
+     "count": 1,
+     "sample": "철저한 보안을 자랑하던 박물관이 어떻게 속수무책으로 털렸을까 → 철저한 보안을 자랑하던 박물관이 어떻게 속수무책으로 털렸을까."
+    }
+   ]
   },
   "accident": {
    "last_at": "2026-12-27T08:40:35+00:00",
@@ -593,15 +640,15 @@
    "grammar_fixes": []
   },
   "knowledge": {
-   "last_at": "2026-12-26T09:47:26+00:00",
-   "last_title": "하루에 50만 개가 사라지는 몸 · 1982 인체 피부 각질 탈락 현상",
+   "last_at": "2026-12-27T09:35:50+00:00",
+   "last_title": "1928년 알렉산더 플레밍의 페니실린 발견",
    "ok": true,
-   "url": "https://youtube.com/shorts/lb9B93Le3OM",
+   "url": "https://youtube.com/shorts/JtyrbAoRXcI",
    "error": null,
    "comment_status": "posted",
-   "comment_id": "UgxUUU_xXVEQoj4CYYB4AaABAg",
+   "comment_id": "Ugwzscs9PB9Z9AKMEat4AaABAg",
    "video_ratio": 0.0,
-   "direct_match_label": "직결 63% (5/8컷)",
+   "direct_match_label": "직결 50% (4/8컷)",
    "grammar_fixes": []
   },
   "issue": {
@@ -659,7 +706,7 @@
   "published_at": "2026-12-04T17:01:00+09:00",
   "views": null,
   "source": "none",
-  "hours": 552.7,
+  "hours": 553.6,
   "samples": 4,
   "last12": [
    0,
@@ -671,7 +718,7 @@
   "ok": false,
   "reason": "조회수를 읽을 수 없어 확인 불가 — 올리지 않음",
   "reason_short": "조회수를 읽을 수 없어 확인 불가 — 올리지 않음",
-  "checked_at": "2026-12-27T17:40:35+09:00",
+  "checked_at": "2026-12-27T18:35:50+09:00",
   "gate_hours": 48,
   "gate_hourly_max": 100
  },

@@ -1,32 +1,59 @@
 {
- "at": "2026-12-27T18:58:13+09:00",
- "topic": "1982 시카고 타이레놀 사건",
- "title": "1982 시카고 타이레놀 사건",
- "job_id": "261227-185645-vuc0",
- "status": "failed",
+ "at": "2026-12-27T19:12:09+09:00",
+ "topic": "2019 드레스덴 그린 볼트 도난 사건",
+ "title": "사라진 보석 4300점 · 2019 드레스덴 그린 볼트 도난 사건",
+ "job_id": "261227-185829-v67f",
+ "status": "done",
  "mode": "full",
  "channel": "crime",
  "channel_name": null,
- "duration": null,
- "elapsed_seconds": 87.3,
- "audio": null,
- "files": {},
- "artifact": "5s-render-261227-185645-vuc0",
+ "duration": 47.76,
+ "elapsed_seconds": 808.5,
+ "audio": {
+  "lufs": -14.1,
+  "true_peak": -3.0
+ },
+ "files": {
+  "final.mp4": {
+   "size": 20071583
+  },
+  "sheet.jpg": {
+   "size": 557524
+  },
+  "cover.jpg": {
+   "size": 20632
+  }
+ },
+ "artifact": "5s-render-261227-185829-v67f",
  "run_url": "https://github.com/wkdwnghh13-star/5s-studio-cloud/actions/runs/52088980488",
- "preview": "",
- "preview_files": {},
- "error": "FactCheckError: 실화 근거 확인 실패 — 실제 사건으로 확인되지 않아 대본을 만들지 않았습니다(crime · 1994년 AMIA 폭탄 테러) — 실존 인물 실명이 본문에 나오지 않습니다: 알베르토니스만",
- "story_source": null,
- "hook": null,
+ "preview": "https://gofile.io/d/ZfK5jeMg",
+ "preview_files": {
+  "final.mp4": "https://gofile.io/d/ZfK5jeMg",
+  "sheet.jpg": "https://gofile.io/d/OIwaOEXW",
+  "cover.jpg": "https://gofile.io/d/wqlaOMEV"
+ },
+ "error": null,
+ "story_source": "gemini",
+ "hook": "금고 안에서 사라진 보석은 정확히 4300점이었어.",
  "next_title": null,
  "fact": null,
- "description": null,
- "tags": null,
- "comment": null,
- "news_cards": null,
- "news_cards_kind": null,
- "direct_match_pct": null,
- "direct_match_cuts": null,
- "total_cuts": null,
- "direct_match_label": ""
+ "description": "2019년 독일 드레스덴 그린 볼트 박물관에서 벌어진 세기 도난 사건의 전말과 결말.\n\n[이미지 출처 · 실제 자료]\n- 20070831130MDR Dresden-Neustadt Jägerhof Museum für Volkskunst.jpg, Jörg Blobelt, Wikimedia Commons, CC BY-SA 4.0 (https://commons.wikimedia.org/wiki/File:20070831130MDR_Dresden-Neustadt_J%C3%A4gerhof_Museum_f%C3%BCr_Volkskunst.jpg)\n- Organigramm der Landesbereitschaftspolizei Sachsen-Anhalt 2018.jpg, Landesbereitschaftspolizei Sachsen-Anhalt, Wikimedia Commons, CC BY 4.0 (https://commons.wikimedia.org/wiki/File:Organigramm_der_Landesbereitschaftspolizei_Sachsen-Anhalt_2018.jpg)\n- Berlin former residential building for court officials at Georgenstraße 45 with snow 20261, NutzerAusBerlin, Wikimedia Commons, CC0 (https://commons.wikimedia.org/wiki/File:Berlin_former_residential_building_for_court_officials_at_Georgenstra%C3%9Fe_45_with_snow_20261213.jpg)\n- Cross in memory of King Frederick III - Cathedral in Dresden Catholic Court Church - Pictu, Lupus in Saxonia, Wikimedia Commons, CC BY-SA 4.0 (https://commons.wikimedia.org/wiki/File:Cross_in_memory_of_King_Frederick_III_-_Cathedral_in_Dresden_Catholic_Court_Church_-_Picture_impressions_of_a_street_photographer_-_Image_001.jpg)",
+ "tags": [
+  "그린볼트",
+  "드레스덴",
+  "도난사건",
+  "미술품도난",
+  "실화",
+  "범죄다큐"
+ ],
+ "comment": "철저한 보안을 자랑하던 박물관이 어떻게 속수무책으로 털렸을까.",
+ "news_cards": 0,
+ "news_cards_kind": {
+  "news": 0,
+  "community": 0
+ },
+ "direct_match_pct": 56,
+ "direct_match_cuts": 5,
+ "total_cuts": 9,
+ "direct_match_label": "직결 56% (5/9컷)"
 }
