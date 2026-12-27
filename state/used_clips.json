@@ -1,11 +1,81 @@
 {
- "updated_at": "2026-12-27T09:08:46+00:00",
+ "updated_at": "2026-12-27T09:58:13+00:00",
  "count": {
-  "clips": 1630,
-  "topics": 274,
+  "clips": 1640,
+  "topics": 275,
   "youtube": 0
  },
  "clips": [
+  {
+   "id": "real_commons_a04f4f47fa",
+   "source": "real",
+   "query": "Alexander Fleming",
+   "times": 1,
+   "used_at": "2026-12-27T18:47:42+09:00"
+  },
+  {
+   "id": "real_commons_ebc4315d1b",
+   "source": "real",
+   "query": "Howard Florey",
+   "times": 1,
+   "used_at": "2026-12-27T18:46:18+09:00"
+  },
+  {
+   "id": "real_commons_dd676a6fa2",
+   "source": "real",
+   "query": "Alexander Fleming memorial",
+   "times": 1,
+   "used_at": "2026-12-27T18:43:46+09:00"
+  },
+  {
+   "id": "wmv_eec0293718",
+   "source": "commons_video",
+   "query": "Nobel Prize medal",
+   "times": 1,
+   "used_at": "2026-12-27T18:43:21+09:00"
+  },
+  {
+   "id": "real_commons_c4c664286c",
+   "source": "real",
+   "query": "Howard Florey laboratory",
+   "times": 1,
+   "used_at": "2026-12-27T18:43:10+09:00"
+  },
+  {
+   "id": "real_commons_51f7fc035e",
+   "source": "real",
+   "query": "penicillin production flask",
+   "times": 1,
+   "used_at": "2026-12-27T18:42:50+09:00"
+  },
+  {
+   "id": "real_commons_083133795d",
+   "source": "real",
+   "query": "Alexander Fleming microscope",
+   "times": 1,
+   "used_at": "2026-12-27T18:42:30+09:00"
+  },
+  {
+   "id": "real_commons_84760e52e6",
+   "source": "real",
+   "query": "penicillin mold agar plate",
+   "times": 1,
+   "used_at": "2026-12-27T18:42:08+09:00"
+  },
+  {
+   "id": "real_commons_481073f921",
+   "source": "real",
+   "query": "Alexander Fleming petri dish",
+   "times": 1,
+   "used_at": "2026-12-27T18:41:49+09:00"
+  },
+  {
+   "id": "real_commons_7dc741634a",
+   "source": "real",
+   "query": "Alexander Fleming laboratory",
+   "times": 1,
+   "used_at": "2026-12-27T18:41:30+09:00"
+  },
   {
    "id": "real_commons_4b1bd82c23",
    "source": "real",
@@ -14707,6 +14777,10 @@
   {
    "title": "1995년 고베 대지진",
    "channel": "accident"
+  },
+  {
+   "title": "1928년 알렉산더 플레밍의 페니실린 발견",
+   "channel": "knowledge"
   }
  ],
  "keywords": [
@@ -14869,7 +14943,7 @@
   "흐른다"
  ],
  "youtube": {
-  "updated_at": "2026-12-27T08:40:36+00:00",
+  "updated_at": "2026-12-27T09:35:51+00:00",
   "total": 0,
   "channels": {
    "just5s": {
