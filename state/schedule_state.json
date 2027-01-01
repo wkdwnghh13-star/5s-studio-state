@@ -1,213 +1,28 @@
 {
  "scheduled_slots": {
-  "crime": {
-   "20261226-07:00": {
-    "slot": "20261226-07:00",
-    "video_id": "TBswhMligiE",
-    "url": "https://youtube.com/shorts/TBswhMligiE",
-    "title": "팔아서 번 돈으로 다른 반군을 도왔다 · 1986 이란-콘트라 | 그날의 범죄",
-    "topic": "1986 이란-콘트라 | 그날의 범죄",
-    "publish_at": "2026-12-26T07:00:00+09:00",
-    "at": "2026-12-20T17:39:19+09:00",
-    "mode": "schedule",
-    "status": "scheduled",
-    "source": "youtube",
-    "recovered": true,
-    "verified_at": "2026-12-20T17:39:19+09:00"
-   },
-   "20261225-17:00": {
-    "slot": "20261225-17:00",
-    "video_id": "P_c7WFURROQ",
-    "url": "https://youtube.com/shorts/P_c7WFURROQ",
-    "title": "가짜 아랍 셰이크가 의원 7명을 잡았다 · 1980 FBI 압스캠 | 그날의 범죄",
-    "topic": "1980 FBI 압스캠 | 그날의 범죄",
-    "publish_at": "2026-12-25T17:00:00+09:00",
-    "at": "2026-12-20T17:39:19+09:00",
-    "mode": "schedule",
-    "status": "scheduled",
-    "source": "youtube",
-    "recovered": true,
-    "verified_at": "2026-12-20T17:39:19+09:00"
-   },
-   "20261225-07:00": {
-    "slot": "20261225-07:00",
-    "video_id": "HuS3xWtjHKA",
-    "url": "https://youtube.com/shorts/HuS3xWtjHKA",
-    "title": "한 장의 종이, 장교 한 사람의 삶을 부쉈다 · 1894 드레퓌스 사건 | 그날의 범죄",
-    "topic": "1894 드레퓌스 사건 | 그날의 범죄",
-    "publish_at": "2026-12-25T07:00:00+09:00",
-    "at": "2026-12-20T17:39:19+09:00",
-    "mode": "schedule",
-    "status": "scheduled",
-    "source": "youtube",
-    "recovered": true,
-    "verified_at": "2026-12-20T17:39:19+09:00"
-   },
-   "20261227-07:00": {
-    "slot": "20261227-07:00",
-    "video_id": "QGgWODdXMKE",
-    "url": "https://youtube.com/shorts/QGgWODdXMKE",
-    "title": "사라진 보석 4300점 · 2019 드레스덴 그린 볼트 도난 사건",
-    "topic": "2019 드레스덴 그린 볼트 도난 사건",
-    "topic_requested": "1982 시카고 타이레놀 사건",
-    "topic_swapped": true,
-    "publish_at": "2026-12-27T18:35:50+09:00",
-    "at": "2026-12-27T18:35:50+09:00",
-    "mode": "catchup",
-    "status": "published",
-    "verified_at": "2026-12-27T18:35:50+09:00",
-    "privacy_youtube": "public",
-    "title_youtube": "사라진 보석 4300점 · 2019 드레스덴 그린 볼트 도난 사건",
-    "late": true,
-    "late_min": 695,
-    "late_note": "※ 지연 업로드 — 원래 07:00 공개 예정이던 편을 18:35에 올립니다."
-   }
-  },
+  "crime": {},
   "accident": {
-   "20261226-07:00": {
-    "slot": "20261226-07:00",
-    "video_id": "P5aErA_-2KI",
-    "url": "https://youtube.com/shorts/P5aErA_-2KI",
-    "title": "3분 만에 두 엔진이 멈췄다 · 2009 허드슨강 불시착 | 그날의 사고",
-    "topic": "2009 허드슨강 불시착 | 그날의 사고",
-    "publish_at": "2026-12-26T07:00:00+09:00",
-    "at": "2026-12-20T17:39:19+09:00",
-    "mode": "schedule",
-    "status": "scheduled",
-    "source": "youtube",
-    "recovered": true,
-    "verified_at": "2026-12-20T17:39:19+09:00"
-   },
-   "20261225-17:00": {
-    "slot": "20261225-17:00",
-    "video_id": "jTh3-OiD6u0",
-    "url": "https://youtube.com/shorts/jTh3-OiD6u0",
-    "title": "오후 2시 46분, 바닷물이 마을을 삼켰다 · 2011 도호쿠 대지진 | 그날의 사고",
-    "topic": "2011 도호쿠 대지진 | 그날의 사고",
-    "publish_at": "2026-12-25T17:00:00+09:00",
-    "at": "2026-12-20T17:39:19+09:00",
-    "mode": "schedule",
-    "status": "scheduled",
-    "source": "youtube",
-    "recovered": true,
-    "verified_at": "2026-12-20T17:39:19+09:00"
-   },
-   "20261225-07:00": {
-    "slot": "20261225-07:00",
-    "video_id": "eywVx9yIYA8",
-    "url": "https://youtube.com/shorts/eywVx9yIYA8",
-    "title": "73초, 하늘에 갈라진 연기 · 1986 챌린저호 | 그날의 사고",
-    "topic": "1986 챌린저호 | 그날의 사고",
-    "publish_at": "2026-12-25T07:00:00+09:00",
-    "at": "2026-12-20T17:39:19+09:00",
-    "mode": "schedule",
-    "status": "scheduled",
-    "source": "youtube",
-    "recovered": true,
-    "verified_at": "2026-12-20T17:39:19+09:00"
-   },
-   "20261227-07:00": {
-    "slot": "20261227-07:00",
-    "video_id": "zx_FsOuAfC0",
-    "url": "https://youtube.com/shorts/zx_FsOuAfC0",
-    "title": "1995년 고베 대지진",
-    "topic": "1995년 고베 대지진",
-    "topic_requested": "1989년 엑손 발데즈 원유 유출",
+   "20261230-17:00": {
+    "slot": "20261230-17:00",
+    "video_id": "sOUKSJDYWKc",
+    "url": "https://youtube.com/shorts/sOUKSJDYWKc",
+    "title": "1871년 시카고 대화재",
+    "topic": "1871년 시카고 대화재",
+    "topic_requested": "1944년 봄베이 항만 폭발",
     "topic_swapped": true,
-    "publish_at": "2026-12-27T17:40:35+09:00",
-    "at": "2026-12-27T17:40:35+09:00",
+    "publish_at": "2026-12-30T22:57:51+09:00",
+    "at": "2026-12-30T22:57:51+09:00",
     "mode": "catchup",
     "status": "published",
-    "verified_at": "2026-12-27T17:40:35+09:00",
+    "verified_at": "2026-12-30T22:57:51+09:00",
     "privacy_youtube": "public",
-    "title_youtube": "1995년 고베 대지진",
+    "title_youtube": "1871년 시카고 대화재",
     "late": true,
-    "late_min": 640,
-    "late_note": "※ 지연 업로드 — 원래 07:00 공개 예정이던 편을 17:40에 올립니다."
+    "late_min": 357,
+    "late_note": "※ 지연 업로드 — 원래 17:00 공개 예정이던 편을 22:57에 올립니다."
    }
   },
-  "knowledge": {
-   "20261226-07:00": {
-    "slot": "20261226-07:00",
-    "video_id": "IwCMQFpUmZ8",
-    "url": "https://youtube.com/shorts/IwCMQFpUmZ8",
-    "title": "지구에서 가장 먼 물건을 만들었다 · 1977 보이저",
-    "topic": "1977 보이저",
-    "publish_at": "2026-12-26T07:00:00+09:00",
-    "at": "2026-12-20T17:39:19+09:00",
-    "mode": "schedule",
-    "status": "scheduled",
-    "source": "youtube",
-    "recovered": true,
-    "verified_at": "2026-12-20T17:39:19+09:00"
-   },
-   "20261225-17:00": {
-    "slot": "20261225-17:00",
-    "video_id": "o0Rap0EbXro",
-    "url": "https://youtube.com/shorts/o0Rap0EbXro",
-    "title": "고장 난 우주정거장을 사람이 고쳤다 · 1973 스카이랩",
-    "topic": "1973 스카이랩",
-    "publish_at": "2026-12-25T17:00:00+09:00",
-    "at": "2026-12-20T17:39:19+09:00",
-    "mode": "schedule",
-    "status": "scheduled",
-    "source": "youtube",
-    "recovered": true,
-    "verified_at": "2026-12-20T17:39:19+09:00"
-   },
-   "20261225-07:00": {
-    "slot": "20261225-07:00",
-    "video_id": "DTURRGw-Tfg",
-    "url": "https://youtube.com/shorts/DTURRGw-Tfg",
-    "title": "인류가 처음 달에서 지구를 봤다 · 1968 아폴로 8호",
-    "topic": "1968 아폴로 8호",
-    "publish_at": "2026-12-25T07:00:00+09:00",
-    "at": "2026-12-20T17:39:19+09:00",
-    "mode": "schedule",
-    "status": "scheduled",
-    "source": "youtube",
-    "recovered": true,
-    "verified_at": "2026-12-20T17:39:19+09:00"
-   },
-   "20261226-17:00": {
-    "slot": "20261226-17:00",
-    "video_id": "lb9B93Le3OM",
-    "url": "https://youtube.com/shorts/lb9B93Le3OM",
-    "title": "하루에 50만 개가 사라지는 몸 · 1982 인체 피부 각질 탈락 현상",
-    "topic": "피부는 하루에 50만 개를 버린다",
-    "topic_requested": "뇌의 10퍼센트만 쓴다는 말의 출처",
-    "topic_swapped": true,
-    "publish_at": "2026-12-26T18:47:26+09:00",
-    "at": "2026-12-26T18:47:26+09:00",
-    "mode": "catchup",
-    "status": "published",
-    "verified_at": "2026-12-26T18:47:26+09:00",
-    "privacy_youtube": "public",
-    "title_youtube": "하루에 50만 개가 사라지는 몸 · 1982 인체 피부 각질 탈락 현상",
-    "late": true,
-    "late_min": 107,
-    "late_note": "※ 지연 업로드 — 원래 17:00 공개 예정이던 편을 18:47에 올립니다."
-   },
-   "20261227-07:00": {
-    "slot": "20261227-07:00",
-    "video_id": "JtyrbAoRXcI",
-    "url": "https://youtube.com/shorts/JtyrbAoRXcI",
-    "title": "1928년 알렉산더 플레밍의 페니실린 발견",
-    "topic": "1928 알렉산더 플레밍의 페니실린 발견",
-    "topic_requested": "중세 사람들은 지구가 평평하다 믿지 않았다",
-    "topic_swapped": true,
-    "publish_at": "2026-12-27T18:35:50+09:00",
-    "at": "2026-12-27T18:35:50+09:00",
-    "mode": "catchup",
-    "status": "published",
-    "verified_at": "2026-12-27T18:35:50+09:00",
-    "privacy_youtube": "public",
-    "title_youtube": "1928년 알렉산더 플레밍의 페니실린 발견",
-    "late": true,
-    "late_min": 695,
-    "late_note": "※ 지연 업로드 — 원래 07:00 공개 예정이던 편을 18:35에 올립니다."
-   }
-  },
+  "knowledge": {},
   "issue": {
    "20261229-17:00": {
     "slot": "20261229-17:00",
@@ -264,42 +79,14 @@
     "source": "youtube",
     "recovered": true,
     "verified_at": "2026-12-26T18:47:26+09:00"
-   },
-   "20261227-17:00": {
-    "slot": "20261227-17:00",
-    "video_id": "OU7wbI-u94w",
-    "url": "https://youtube.com/shorts/OU7wbI-u94w",
-    "title": "1기 신도시 특별정비구역 9만 9천 호 · 일산 3만 1천·중동 2만 3천",
-    "topic": "일산 3만 1천·중동 2만 3천",
-    "publish_at": "2026-12-27T17:00:00+09:00",
-    "at": "2026-12-26T18:47:26+09:00",
-    "mode": "schedule",
-    "status": "scheduled",
-    "source": "youtube",
-    "recovered": true,
-    "verified_at": "2026-12-26T18:47:26+09:00"
-   },
-   "20261227-07:00": {
-    "slot": "20261227-07:00",
-    "video_id": "csS_OfP4mqc",
-    "url": "https://youtube.com/shorts/csS_OfP4mqc",
-    "title": "GTX 삼성역, 무정차 통과는 5~6월? · 철근 누락 기둥 80본",
-    "topic": "철근 누락 기둥 80본",
-    "publish_at": "2026-12-27T07:00:00+09:00",
-    "at": "2026-12-26T18:47:26+09:00",
-    "mode": "schedule",
-    "status": "scheduled",
-    "source": "youtube",
-    "recovered": true,
-    "verified_at": "2026-12-26T18:47:26+09:00"
    }
   }
  },
  "slots": {
   "crime": "20261227-07:00",
-  "accident": "20261227-07:00",
+  "accident": "20261230-17:00",
   "knowledge": "20261227-07:00",
-  "issue": "20261226-07:00"
+  "issue": "20261230-17:00"
  },
  "auto_uploads": {
   "crime": [
@@ -316,7 +103,8 @@
   "accident": [
    "2026-12-12T14:52:40+09:00",
    "2026-12-20T18:56:35+09:00",
-   "2026-12-27T18:09:24+09:00"
+   "2026-12-27T18:09:24+09:00",
+   "2026-12-30T23:22:26+09:00"
   ]
  },
  "produce_attempts": {
@@ -326,9 +114,9 @@
    "at": "2026-12-27T18:35:50+09:00"
   },
   "accident": {
-   "date": "20261227",
+   "date": "20261230",
    "count": 1,
-   "at": "2026-12-27T17:40:35+09:00"
+   "at": "2026-12-30T22:57:51+09:00"
   },
   "knowledge": {
    "date": "20261227",
@@ -336,9 +124,9 @@
    "at": "2026-12-27T18:35:50+09:00"
   },
   "issue": {
-   "date": "20261226",
+   "date": "20261230",
    "count": 1,
-   "at": "2026-12-26T18:47:26+09:00"
+   "at": "2026-12-30T22:57:51+09:00"
   }
  },
  "channels": {
@@ -362,15 +150,15 @@
    ]
   },
   "accident": {
-   "last_at": "2026-12-27T08:40:35+00:00",
-   "last_title": "1995년 고베 대지진",
+   "last_at": "2026-12-30T13:57:51+00:00",
+   "last_title": "1871년 시카고 대화재",
    "ok": true,
-   "url": "https://youtube.com/shorts/zx_FsOuAfC0",
+   "url": "https://youtube.com/shorts/sOUKSJDYWKc",
    "error": null,
    "comment_status": "posted",
-   "comment_id": "UgzzvyoHrz03h7ts7_R4AaABAg",
-   "video_ratio": 0.0,
-   "direct_match_label": "직결 75% (6/8컷)",
+   "comment_id": "UgybKkRAVesff1DQaUB4AaABAg",
+   "video_ratio": 0.25,
+   "direct_match_label": "직결 63% (5/8컷)",
    "grammar_fixes": []
   },
   "knowledge": {
@@ -386,7 +174,7 @@
    "grammar_fixes": []
   },
   "issue": {
-   "last_at": "2026-12-26T09:47:26+00:00",
+   "last_at": "2026-12-30T13:57:51+00:00",
    "last_title": "",
    "ok": false,
    "url": null,
@@ -397,10 +185,22 @@
    "direct_match_label": "",
    "grammar_fixes": [
     {
-     "where": "고정 댓글",
+     "where": "엔드카드 한 줄",
      "kind": "문장부호·띄어쓰기",
      "count": 1,
-     "sample": "여러분은 이 빚투 열기 속에서 어떤 전략이 필요하다고 보시는지 의견 남겨 → 여러분은 이 빚투 열기 속에서 어떤 전략이 필요하다고 보시는지 의견 남겨"
+     "sample": "반도체가 끌어올린 5177.80의 무게, 2026년의 증시는 그렇게 기록 → 반도체가 끌어올린 5177. 80의 무게, 2026년의 증시는 그렇게 기"
+    },
+    {
+     "where": "장면 2 나레이션",
+     "kind": "문장부호·띄어쓰기",
+     "count": 1,
+     "sample": "아이뉴스24 보도에 따르면 30일 코스피는 5177.80에 거래를 마쳤죠 → 아이뉴스24 보도에 따르면 30일 코스피는 5177. 80에 거래를 마쳤"
+    },
+    {
+     "where": "장면 2 자막",
+     "kind": "문장부호·띄어쓰기",
+     "count": 1,
+     "sample": "코스피 5177.80 마감 → 코스피 5177. 80 마감"
     }
    ]
   }
@@ -440,7 +240,7 @@
   "published_at": "2026-12-04T17:01:00+09:00",
   "views": null,
   "source": "none",
-  "hours": 553.6,
+  "hours": 629.9,
   "samples": 4,
   "last12": [
    0,
@@ -452,23 +252,17 @@
   "ok": false,
   "reason": "조회수를 읽을 수 없어 확인 불가 — 올리지 않음",
   "reason_short": "조회수를 읽을 수 없어 확인 불가 — 올리지 않음",
-  "checked_at": "2026-12-27T18:35:50+09:00",
+  "checked_at": "2026-12-30T22:57:51+09:00",
   "gate_hours": 48,
   "gate_hourly_max": 100
  },
  "schedule_attempts": {
-  "crime": {
-   "20261227-07:00": {
-    "count": 1,
-    "at": "2026-12-27T17:40:35+09:00",
-    "last_reason": "RuntimeError: 모든 후보 실패: pixabay:236316: 디스크 공간 부족: [WinError 87] 매개 변수가 틀립니다: 'C:\\\\actions-runner\\\\_work\\\\5s-studio-cloud\\\\5s-studio-cloud\\\\data\\\\clips\\\\pixabay"
-   }
-  },
+  "crime": {},
   "accident": {},
   "issue": {
-   "20261226-07:00": {
+   "20261230-17:00": {
     "count": 0,
-    "at": "2026-12-26T18:47:26+09:00",
+    "at": "2026-12-30T22:57:51+09:00",
     "quota": true
    }
   }

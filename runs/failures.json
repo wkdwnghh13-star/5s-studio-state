@@ -1,85 +1,6 @@
 {
- "updated_at": "2026-12-27T19:05:36+09:00",
+ "updated_at": "2026-12-30T23:15:21+09:00",
  "items": [
-  {
-   "at": "2026-12-12T07:11:28+09:00",
-   "channel": "crime",
-   "channel_name": "그날의 범죄",
-   "title": "1981년 레이건 대통령 저격 미수 사건",
-   "slot": "manual",
-   "job_id": "261211-221118-xjwh",
-   "kind": "render",
-   "reason": "게이트 반려(주제 재선정으로 해결) — 앱 알림 제외",
-   "detail": "InsufficientMaterial: 렌더 전 자료 부족 — '워싱턴 힐턴 호텔 앞의 총성 · 1981 레이건 저격 미수 사건 · 1981 레이건 대통령 저격 미수 사건' 장면 절반 이상에 실제 자료가 없습니다(1/5). 다음 주제로 넘어갑니다.",
-   "popup": false
-  },
-  {
-   "at": "2026-12-12T07:11:31+09:00",
-   "channel": "crime",
-   "channel_name": "그날의 범죄",
-   "title": "1981년 레이건 대통령 저격 미수 사건",
-   "slot": "20261212-07:00",
-   "job_id": "",
-   "kind": "render",
-   "reason": "게이트 반려(주제 재선정으로 해결) — 앱 알림 제외",
-   "detail": "InsufficientMaterial: 렌더 전 자료 부족 — '워싱턴 힐턴 호텔 앞의 총성 · 1981 레이건 저격 미수 사건 · 1981 레이건 대통령 저격 미수 사건' 장면 절반 이상에 실제 자료가 없습니다(1/5). 다음 주제로 넘어갑니다.",
-   "popup": false
-  },
-  {
-   "at": "2026-12-11T22:18:27+00:00",
-   "channel": "crime",
-   "channel_name": "그날의 범죄",
-   "title": "런던 지하철의 4분 · 2005 런던 폭탄 테러 · 2005년 런던 7·7 폭탄 테러",
-   "job_id": "261211-221136-5wg6",
-   "kind": "cut",
-   "reason": "컷-내레이션 불일치",
-   "detail": "장면 0 — 장면 대상(archive)이 화면에 없음 (visual: 2005년 당시 런던 지하철역 플랫폼의 실제 아카이브 전경 / clip: 7 July London bombings locations.png)",
-   "message": "장면 화면이 대본의 visual 과 다릅니다 — 실제 자료 표기를 빼고 중립 컷으로 처리했습니다."
-  },
-  {
-   "at": "2026-12-11T22:18:27+00:00",
-   "channel": "crime",
-   "channel_name": "그날의 범죄",
-   "title": "런던 지하철의 4분 · 2005 런던 폭탄 테러 · 2005년 런던 7·7 폭탄 테러",
-   "job_id": "261211-221136-5wg6",
-   "kind": "cut",
-   "reason": "컷-내레이션 불일치",
-   "detail": "장면 1 — 장면이 요구하지 않은 화면(field) (visual: 2005년 7월 런던 시내 거리의 실제 기록 사진 / clip: Amelia Street, London - geograph.org.uk - 326464.jpg)",
-   "message": "장면 화면이 대본의 visual 과 다릅니다 — 실제 자료 표기를 빼고 중립 컷으로 처리했습니다."
-  },
-  {
-   "at": "2026-12-11T22:18:27+00:00",
-   "channel": "crime",
-   "channel_name": "그날의 범죄",
-   "title": "런던 지하철의 4분 · 2005 런던 폭탄 테러 · 2005년 런던 7·7 폭탄 테러",
-   "job_id": "261211-221136-5wg6",
-   "kind": "cut",
-   "reason": "컷-내레이션 불일치",
-   "detail": "장면 2 — 장면 대상(e, l, n, t)이 화면에 없음 (visual: 런던 지하철 터널과 선로의 실제 기록 사진 / clip: Aldgate Station - April 2005.jpg)",
-   "message": "장면 화면이 대본의 visual 과 다릅니다 — 실제 자료 표기를 빼고 중립 컷으로 처리했습니다."
-  },
-  {
-   "at": "2026-12-11T22:18:27+00:00",
-   "channel": "crime",
-   "channel_name": "그날의 범죄",
-   "title": "런던 지하철의 4분 · 2005 런던 폭탄 테러 · 2005년 런던 7·7 폭탄 테러",
-   "job_id": "261211-221136-5wg6",
-   "kind": "cut",
-   "reason": "컷-내레이션 불일치",
-   "detail": "장면 4 — 장면이 요구하지 않은 화면(field) (visual: 사건 현장을 통제하는 영국 경찰과 구급대의 실제 기록 사진 / clip: Old 'New Scotland Yard' from the London Eye - geograph.org.uk - 229538)",
-   "message": "장면 화면이 대본의 visual 과 다릅니다 — 실제 자료 표기를 빼고 중립 컷으로 처리했습니다."
-  },
-  {
-   "at": "2026-12-11T22:19:03+00:00",
-   "channel": "crime",
-   "channel_name": "그날의 범죄",
-   "title": "런던 지하철의 4분 · 2005 런던 폭탄 테러 · 2005년 런던 7·7 폭탄 테러",
-   "job_id": "261211-221136-5wg6",
-   "kind": "render",
-   "reason": "사건 직결 자료 부족",
-   "detail": "사건 직결 A 1/9컷(11%) · B 1 · C 7 — 직결 부족 컷: [0, 1, 2, 3, 4, 5, 6, 8]",
-   "message": "사건 직결 자료 부족 — 사건과 직접 연결된 실제 자료(A등급)가 1/9컷(11%)뿐입니다 (기사·보도·현대 사진 같은 참고 자료 B는 직결 비율에 세지 않습니다). 경찰서·법원 같은 일반 기관 사진이나 다른 인물 사진으로 채우지 않고 렌더를 중단합니다. 그 사건을 실제로 다룬 기관·현장·인물·증거 사진이 확인되는 주제로 다시 만들어 주세요."
-  },
   {
    "at": "2026-12-12T07:19:03+09:00",
    "channel": "crime",
@@ -930,6 +851,89 @@
    "kind": "cut",
    "reason": "컷-내레이션 불일치",
    "detail": "장면 4 — 장면 대상(building, burning, fire, flames)이 화면에 없음 (visual: 사건 당시 화재로 그중 일부가 탄 변전소 건물 / clip: 2024-09-21 Zum Kraftwerk, Dresden, 02.jpg)",
+   "message": "장면 화면이 대본의 visual 과 다릅니다 — 실제 자료 표기를 빼고 중립 컷으로 처리했습니다."
+  },
+  {
+   "at": "2026-12-30T22:59:43+09:00",
+   "channel": "issue",
+   "channel_name": "1분 이슈",
+   "title": "K반도체도 5년뒤 중국에 잡힌다…기술분야 10개중 9개 뒤처져 [2027 신년기획]",
+   "slot": "manual",
+   "job_id": "261230-225845-6v7p",
+   "kind": "render",
+   "reason": "게이트 반려(주제 재선정으로 해결) — 앱 알림 제외",
+   "detail": "GeminiError: 대본 생성 실패 — 지어낸 대본으로 대체하지 않습니다: too few scenes (0)",
+   "popup": false
+  },
+  {
+   "at": "2026-12-30T22:59:48+09:00",
+   "channel": "issue",
+   "channel_name": "1분 이슈",
+   "title": "K반도체도 5년뒤 중국에 잡힌다…기술분야 10개중 9개 뒤처져 [2027 신년기획]",
+   "slot": "20261230-17:00",
+   "job_id": "",
+   "kind": "render",
+   "reason": "게이트 반려(주제 재선정으로 해결) — 앱 알림 제외",
+   "detail": "GeminiError: 대본 생성 실패 — 지어낸 대본으로 대체하지 않습니다: too few scenes (0)",
+   "popup": false
+  },
+  {
+   "at": "2026-12-30T23:07:52+09:00",
+   "channel": "issue",
+   "channel_name": "1분 이슈",
+   "title": "2026년 코스피 상승률 23%로 G20 1위 달성한 이유 · 2026년 코스피 연간 상승률 G20 1위",
+   "slot": "manual",
+   "job_id": "261230-230318-4ghr",
+   "kind": "render",
+   "reason": "할당량 초과 — 자동 재시도 대기(사용자 조치 불필요)",
+   "detail": "RuntimeError: 모든 후보 실패: pixabay:191304: 다운로드 실패: 429 Client Error: Too Many Requests for url: https://cdn.pixabay.com/video/2023/11/29/191304-889685064_small.mp4 | pixabay:308077: 다운로드 실패: 429 Client Error: Too Many Requests for url: https://cdn.pixabay.com/video/2025/10/05/308077_small.mp4 | pixabay_img:8450635:",
+   "popup": false
+  },
+  {
+   "at": "2026-12-30T23:07:55+09:00",
+   "channel": "issue",
+   "channel_name": "1분 이슈",
+   "title": "아듀 2026년 코스피 상승률 23% G20 1위⋯AI·반도체가 끌었다",
+   "slot": "20261230-17:00",
+   "job_id": "",
+   "kind": "render",
+   "reason": "할당량 초과 — 자동 재시도 대기(사용자 조치 불필요)",
+   "detail": "RuntimeError: 모든 후보 실패: pixabay:191304: 다운로드 실패: 429 Client Error: Too Many Requests for url: https://cdn.pixabay.com/video/2023/11/29/191304-889685064_small.mp4 | pixabay:308077: 다운로드 실패: 429 Client Error: Too Many Requests for url: https://cdn.pixabay.com/video/2025/10/05/308077_small.mp4 | pixabay_img:8450635:",
+   "popup": false
+  },
+  {
+   "at": "2026-12-30T23:11:34+09:00",
+   "channel": "accident",
+   "channel_name": "그날의 사고",
+   "title": "1944년 봄베이 항만 폭발",
+   "slot": "manual",
+   "job_id": "261230-230841-wjs2",
+   "kind": "render",
+   "reason": "게이트 반려(주제 재선정으로 해결) — 앱 알림 제외",
+   "detail": "InsufficientMaterial: 렌더 전 자료 부족 — '2011년 도호쿠 지진과 쓰나미' 장면 절반 이상에 실제 자료가 없습니다(3/4). 다음 주제로 넘어갑니다.",
+   "popup": false
+  },
+  {
+   "at": "2026-12-30T23:11:40+09:00",
+   "channel": "accident",
+   "channel_name": "그날의 사고",
+   "title": "1944년 봄베이 항만 폭발",
+   "slot": "20261230-17:00",
+   "job_id": "",
+   "kind": "render",
+   "reason": "게이트 반려(주제 재선정으로 해결) — 앱 알림 제외",
+   "detail": "InsufficientMaterial: 렌더 전 자료 부족 — '2011년 도호쿠 지진과 쓰나미' 장면 절반 이상에 실제 자료가 없습니다(3/4). 다음 주제로 넘어갑니다.",
+   "popup": false
+  },
+  {
+   "at": "2026-12-30T23:15:21+09:00",
+   "channel": "accident",
+   "channel_name": "그날의 사고",
+   "title": "1871년 시카고 대화재",
+   "job_id": "261230-231143-wbhs",
+   "kind": "cut",
+   "reason": "컷-내레이션 불일치",
+   "detail": "장면 2 — 장면 대상(document, file, paper, record)이 화면에 없음 (visual: 거리가 바짝 마른 당시의 기록 문서 / clip: AmCyc Chicago - after the Fire.jpg)",
    "message": "장면 화면이 대본의 visual 과 다릅니다 — 실제 자료 표기를 빼고 중립 컷으로 처리했습니다."
   }
  ]

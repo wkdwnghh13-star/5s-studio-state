@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-27T18:58:16+09:00",
+ "updated_at": "2026-12-30T23:11:40+09:00",
  "items": [
   {
    "channel": "knowledge",
@@ -60,6 +60,24 @@
    "topic": "1982 시카고 타이레놀 사건",
    "at": "2026-12-27T18:58:16+09:00",
    "reason": "FactCheckError: 실화 근거 확인 실패 — 실제 사건으로 확인되지 않아 대본을 만들지 않았습니다(crime · 1994년 AMIA 폭탄 테러) — 실존 인물 실명이 본문에 나오지 않습니다: 알베르토니스만"
+  },
+  {
+   "channel": "issue",
+   "topic": "K반도체도 5년뒤 중국에 잡힌다…기술분야 10개중 9개 뒤처져 [2027 신년기획]",
+   "at": "2026-12-30T22:59:48+09:00",
+   "reason": "GeminiError: 대본 생성 실패 — 지어낸 대본으로 대체하지 않습니다: too few scenes (0)"
+  },
+  {
+   "channel": "issue",
+   "topic": "내년 국민연금 보험료율 10%로… 직장인 매달 8000원 더 낸다",
+   "at": "2026-12-30T23:02:54+09:00",
+   "reason": "RuntimeError: 모든 후보 실패: pixabay:165790: 디스크 공간 부족: [WinError 87] 매개 변수가 틀립니다: 'C:\\\\actions-runner\\\\_work\\\\5s-studio-cloud\\\\5s-studio-cloud\\\\data\\\\clips\\\\pixabay:165790.mp4.part' -> 'C:\\\\actions-runner"
+  },
+  {
+   "channel": "accident",
+   "topic": "1944년 봄베이 항만 폭발",
+   "at": "2026-12-30T23:11:40+09:00",
+   "reason": "InsufficientMaterial: 렌더 전 자료 부족 — '2011년 도호쿠 지진과 쓰나미' 장면 절반 이상에 실제 자료가 없습니다(3/4). 다음 주제로 넘어갑니다."
   }
  ]
 }

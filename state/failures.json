@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-27T17:59:06+09:00",
+ "updated_at": "2026-12-30T23:02:54+09:00",
  "items": [
   {
    "id": "crime:20261227174831",
@@ -30,6 +30,36 @@
    "reason": "RuntimeError: 모든 후보 실패: pixabay:236316: 디스크 공간 부족: [WinError 87] 매개 변수가 틀립니다: 'C:\\\\actions-runner\\\\_work\\\\5s-studio-cloud\\\\5s-studio-cloud\\\\data\\\\clips\\\\pixabay",
    "fp": "runtimeerror:모든후보실패:pixabay::디스크공간부족:[winerror]매개변수가틀립니다:'c:\\\\actions-runner\\\\_work\\\\s-studio-cloud\\\\s-studio-cloud\\\\data\\\\clips\\\\pixabay:.mp.part'->'c:\\\\action",
    "detail": "RuntimeError: 모든 후보 실패: pixabay:236316: 디스크 공간 부족: [WinError 87] 매개 변수가 틀립니다: 'C:\\\\actions-runner\\\\_work\\\\5s-studio-cloud\\\\5s-studio-cloud\\\\data\\\\clips\\\\pixabay:236316.mp4.part' -> 'C:\\\\actions-runner\\\\_work\\\\5s-studio-cloud\\\\5s-studio-cloud\\\\data\\\\clips\\\\pixabay:236316.mp4' | pixabay:36084: 디스크 공간 부족: [WinError",
+   "job_id": "",
+   "seen": false
+  },
+  {
+   "id": "issue:20261230230251",
+   "channel": "issue",
+   "channel_name": "1분 이슈",
+   "slot": "manual",
+   "slot_at": "manual",
+   "at": "2026-12-30T23:02:51+09:00",
+   "title": "내년부터 국민연금 보험료율 10% 인상 · 2026 2027년 국민연금 제도 개편",
+   "kind": "render",
+   "reason": "RuntimeError: 모든 후보 실패: pixabay:165790: 디스크 공간 부족: [WinError 87] 매개 변수가 틀립니다: 'C:\\\\actions-runner\\\\_work\\\\5s-studio-cloud\\\\5s-studio-cloud\\\\data\\\\clips\\\\pixabay",
+   "fp": "runtimeerror:모든후보실패:pixabay::디스크공간부족:[winerror]매개변수가틀립니다:'c:\\\\actions-runner\\\\_work\\\\s-studio-cloud\\\\s-studio-cloud\\\\data\\\\clips\\\\pixabay:.mp.part'->'c:\\\\action",
+   "detail": "RuntimeError: 모든 후보 실패: pixabay:165790: 디스크 공간 부족: [WinError 87] 매개 변수가 틀립니다: 'C:\\\\actions-runner\\\\_work\\\\5s-studio-cloud\\\\5s-studio-cloud\\\\data\\\\clips\\\\pixabay:165790.mp4.part' -> 'C:\\\\actions-runner\\\\_work\\\\5s-studio-cloud\\\\5s-studio-cloud\\\\data\\\\clips\\\\pixabay:165790.mp4' | pixabay:27092: 디스크 공간 부족: [WinError ",
+   "job_id": "261230-230008-lot6",
+   "seen": false
+  },
+  {
+   "id": "issue:20261230230254",
+   "channel": "issue",
+   "channel_name": "1분 이슈",
+   "slot": "20261230-17:00",
+   "slot_at": "20261230 17:00",
+   "at": "2026-12-30T23:02:54+09:00",
+   "title": "내년 국민연금 보험료율 10%로… 직장인 매달 8000원 더 낸다",
+   "kind": "render",
+   "reason": "RuntimeError: 모든 후보 실패: pixabay:165790: 디스크 공간 부족: [WinError 87] 매개 변수가 틀립니다: 'C:\\\\actions-runner\\\\_work\\\\5s-studio-cloud\\\\5s-studio-cloud\\\\data\\\\clips\\\\pixabay",
+   "fp": "runtimeerror:모든후보실패:pixabay::디스크공간부족:[winerror]매개변수가틀립니다:'c:\\\\actions-runner\\\\_work\\\\s-studio-cloud\\\\s-studio-cloud\\\\data\\\\clips\\\\pixabay:.mp.part'->'c:\\\\action",
+   "detail": "RuntimeError: 모든 후보 실패: pixabay:165790: 디스크 공간 부족: [WinError 87] 매개 변수가 틀립니다: 'C:\\\\actions-runner\\\\_work\\\\5s-studio-cloud\\\\5s-studio-cloud\\\\data\\\\clips\\\\pixabay:165790.mp4.part' -> 'C:\\\\actions-runner\\\\_work\\\\5s-studio-cloud\\\\5s-studio-cloud\\\\data\\\\clips\\\\pixabay:165790.mp4' | pixabay:27092: 디스크 공간 부족: [WinError",
    "job_id": "",
    "seen": false
   }

@@ -1,59 +1,57 @@
 {
- "at": "2026-12-27T19:12:09+09:00",
- "topic": "2019 드레스덴 그린 볼트 도난 사건",
- "title": "사라진 보석 4300점 · 2019 드레스덴 그린 볼트 도난 사건",
- "job_id": "261227-185829-v67f",
+ "at": "2026-12-30T23:21:52+09:00",
+ "topic": "1871년 시카고 대화재",
+ "title": "1871년 시카고 대화재",
+ "job_id": "261230-231143-wbhs",
  "status": "done",
  "mode": "full",
- "channel": "crime",
+ "channel": "accident",
  "channel_name": null,
- "duration": 47.76,
- "elapsed_seconds": 808.5,
+ "duration": 56.78,
+ "elapsed_seconds": 599.3,
  "audio": {
-  "lufs": -14.1,
-  "true_peak": -3.0
+  "lufs": -14.2,
+  "true_peak": -3.1
  },
  "files": {
   "final.mp4": {
-   "size": 20071583
+   "size": 22841143
   },
   "sheet.jpg": {
-   "size": 557524
+   "size": 846733
   },
   "cover.jpg": {
-   "size": 20632
+   "size": 31004
   }
  },
- "artifact": "5s-render-261227-185829-v67f",
- "run_url": "https://github.com/wkdwnghh13-star/5s-studio-cloud/actions/runs/52088980488",
- "preview": "https://gofile.io/d/ZfK5jeMg",
+ "artifact": "5s-render-261230-231143-wbhs",
+ "run_url": "https://github.com/wkdwnghh13-star/5s-studio-cloud/actions/runs/52764445597",
+ "preview": "https://gofile.io/d/z3yXqTGI",
  "preview_files": {
-  "final.mp4": "https://gofile.io/d/ZfK5jeMg",
-  "sheet.jpg": "https://gofile.io/d/OIwaOEXW",
-  "cover.jpg": "https://gofile.io/d/wqlaOMEV"
+  "final.mp4": "https://gofile.io/d/z3yXqTGI",
+  "sheet.jpg": "https://gofile.io/d/l2cXa4J6",
+  "cover.jpg": "https://gofile.io/d/zvYJ7jdY"
  },
  "error": null,
  "story_source": "gemini",
- "hook": "금고 안에서 사라진 보석은 정확히 4300점이었어.",
+ "hook": "도시 전체가 타오르기까지 남은 시간은 단 이틀이었습니다.",
  "next_title": null,
  "fact": null,
- "description": "2019년 독일 드레스덴 그린 볼트 박물관에서 벌어진 세기 도난 사건의 전말과 결말.\n\n[이미지 출처 · 실제 자료]\n- 20070831130MDR Dresden-Neustadt Jägerhof Museum für Volkskunst.jpg, Jörg Blobelt, Wikimedia Commons, CC BY-SA 4.0 (https://commons.wikimedia.org/wiki/File:20070831130MDR_Dresden-Neustadt_J%C3%A4gerhof_Museum_f%C3%BCr_Volkskunst.jpg)\n- Organigramm der Landesbereitschaftspolizei Sachsen-Anhalt 2018.jpg, Landesbereitschaftspolizei Sachsen-Anhalt, Wikimedia Commons, CC BY 4.0 (https://commons.wikimedia.org/wiki/File:Organigramm_der_Landesbereitschaftspolizei_Sachsen-Anhalt_2018.jpg)\n- Berlin former residential building for court officials at Georgenstraße 45 with snow 20261, NutzerAusBerlin, Wikimedia Commons, CC0 (https://commons.wikimedia.org/wiki/File:Berlin_former_residential_building_for_court_officials_at_Georgenstra%C3%9Fe_45_with_snow_20261213.jpg)\n- Cross in memory of King Frederick III - Cathedral in Dresden Catholic Court Church - Pictu, Lupus in Saxonia, Wikimedia Commons, CC BY-SA 4.0 (https://commons.wikimedia.org/wiki/File:Cross_in_memory_of_King_Frederick_III_-_Cathedral_in_Dresden_Catholic_Court_Church_-_Picture_impressions_of_a_street_photographer_-_Image_001.jpg)",
+ "description": "1871년 10월 미국 일리노이주 시카고에서 발생한 대화재의 기록입니다.\n#시카고대화재 #1871년 #역사사건\n\n[이미지 출처 · 실제 자료]\n- Destruction of Crosby's Opera House (also Root & Cady's Music Store) in the Great Chicago , Harper's Weekly, Wikimedia Commons, Public domain (https://commons.wikimedia.org/wiki/File:Destruction_of_Crosby%27s_Opera_House_(also_Root_%26_Cady%27s_Music_Store)_in_the_Great_Chicago_Fire,_1871.png)\n- Great Chicago Fire cph.3b20287.jpg, The American Fine Art Co., Wikimedia Commons, Public domain (https://commons.wikimedia.org/wiki/File:Great_Chicago_Fire_cph.3b20287.jpg)\n- File:Chicago in Ruins after the Fire of 1871, New York Times.JPG, commons (https://commons.wikimedia.org/wiki/File:Chicago_in_Ruins_after_the_Fire_of_1871,_New_York_Times.JPG)\n- File:Chicago Fire of 1871, Interior of Post Office (NBY 1277)~3.jpg, commons (https://commons.wikimedia.org/wiki/File:Chicago_Fire_of_1871,_Interior_of_Post_Office_(NBY_1277)~3.jpg)",
  "tags": [
-  "그린볼트",
-  "드레스덴",
-  "도난사건",
-  "미술품도난",
-  "실화",
-  "범죄다큐"
+  "시카고대화재",
+  "1871년",
+  "미국역사",
+  "그날의사고"
  ],
- "comment": "철저한 보안을 자랑하던 박물관이 어떻게 속수무책으로 털렸을까.",
+ "comment": "디코번 거리에서 시작된 불은 왜 그렇게 빨리 번졌을까요.",
  "news_cards": 0,
  "news_cards_kind": {
   "news": 0,
   "community": 0
  },
- "direct_match_pct": 56,
+ "direct_match_pct": 63,
  "direct_match_cuts": 5,
- "total_cuts": 9,
- "direct_match_label": "직결 56% (5/9컷)"
+ "total_cuts": 8,
+ "direct_match_label": "직결 63% (5/8컷)"
 }
